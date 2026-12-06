@@ -32,7 +32,7 @@ def h1_html(h1):
     return f"{m.group(1)} <b>{m.group(2)}</b>" if m else h1
 
 
-GLASS = ("Particuliers &amp; professionnels", "Fenêtres, baies, vitrines"), ("Devis gratuit", "Réponse rapide")
+GLASS = ("Particuliers &amp; professionnels", "Fenêtres, baies, vitrines"), ("Intervention en Île-de-France", "Les 8 départements")
 
 
 def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS):
