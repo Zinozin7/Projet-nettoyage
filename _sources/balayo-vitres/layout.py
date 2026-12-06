@@ -197,14 +197,18 @@ def service_schema(name, area):
 
 # ---------------------------------------------------------------- navigation
 NAV_ZONES = [
-    ("Seine-et-Marne (77)", "/nettoyage-vitres-seine-et-marne"),
-    ("Val-de-Marne (94)", "/nettoyage-vitres-val-de-marne"),
     ("Paris (75)", "/nettoyage-vitres-paris"),
+    ("Seine-et-Marne (77)", "/nettoyage-vitres-seine-et-marne"),
+    ("Yvelines (78)", "/nettoyage-vitres-yvelines"),
+    ("Essonne (91)", "/nettoyage-vitres-essonne"),
+    ("Hauts-de-Seine (92)", "/nettoyage-vitres-hauts-de-seine"),
     ("Seine-Saint-Denis (93)", "/nettoyage-vitres-seine-saint-denis"),
+    ("Val-de-Marne (94)", "/nettoyage-vitres-val-de-marne"),
+    ("Val-d'Oise (95)", "/nettoyage-vitres-val-d-oise"),
     ("Toutes nos zones", "/zones-d-intervention"),
 ]
 
-LOGO = f'<img src="/assets/img/logo-balayo.jpg" alt="Balayo Vitres" width="96" height="48"><span class="logo-badge">Vitres</span>'
+LOGO = f'<img src="/assets/img/logo-balayo.jpg" alt="Balayo Vitres" width="48" height="48"><span class="logo-badge">Vitres</span>'
 
 
 def header():

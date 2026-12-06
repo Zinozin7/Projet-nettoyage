@@ -1734,3 +1734,9 @@ button:focus-visible {
 .building-card h3 { margin: 0 0 8px; font-size: 1.08rem; }
 .building-card p { margin: 0; color: var(--muted); }
 @media (max-width: 760px) { .building-grid { grid-template-columns: 1fr; } }
+
+html, body { overflow-x: clip; }
+.logo .logo-badge, .footer-brand .logo .logo-badge { color: #fff; }
+.city-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1024px) { .city-grid.cols-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .city-grid.cols-4 { grid-template-columns: 1fr; } }
