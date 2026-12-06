@@ -208,7 +208,7 @@ NAV_ZONES = [
     ("Toutes nos zones", "/zones-d-intervention"),
 ]
 
-LOGO = f'<img src="/assets/img/logo-balayo.jpg" alt="Balayo Vitres" width="48" height="48"><span class="logo-badge">Vitres</span>'
+LOGO = '<img src="/assets/img/logo-balayo.jpg" alt="" width="42" height="42"><span class="logo-name">Balayo<span>Vitres</span></span>'
 
 
 def header():
@@ -277,7 +277,7 @@ def footer():
   <div class="container">
     <div class="footer-grid footer-grid-4">
       <div class="footer-brand">
-        <a href="/" class="logo">Balayo<span class="logo-badge">Vitres</span></a>
+        <a href="/" class="logo">Balayo&nbsp;<span>Vitres</span></a>
         <p>Nettoyage de vitres pour les particuliers et les professionnels en Île-de-France. Fenêtres, baies vitrées, vérandas, vitrines et bureaux.</p>
         <p style="margin-top:12px;">Besoin d'un autre nettoyage (canapé, tapis, fin de chantier) dans le Val-de-Marne ? Rendez-vous sur <a href="https://nettoyage-94.fr" class="text-link" style="color:#fff;">nettoyage-94.fr</a>.</p>
       </div>
@@ -356,7 +356,7 @@ def page(path, title, description, body, schemas=(), og_desc=None, noindex=False
 <link rel="icon" href="/assets/img/logo-balayo.jpg" type="image/jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 {blocks}{extra_head}
 </head>

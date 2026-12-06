@@ -4,6 +4,7 @@ Usage : python3 build.py
 Les textes de chaque département et de chaque ville sont dans content_*.py.
 """
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -25,18 +26,28 @@ def write(path, html):
     print("écrit :", path)
 
 
-def hero(eyebrow, h1, lead, reassurance, image=True, alt=""):
+def h1_html(h1):
+    """Met en gras la partie locale du titre : « Nettoyage de vitres <b>à Lagny</b> »."""
+    m = re.match(r"(Nettoyage de vitres(?: pour les \w+)?)\s+(.*)", h1)
+    return f"{m.group(1)} <b>{m.group(2)}</b>" if m else h1
+
+
+GLASS = ("Particuliers &amp; professionnels", "Fenêtres, baies, vitrines"), ("Devis gratuit", "Réponse rapide")
+
+
+def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS):
     items = "\n".join(f"          <li>{icon(i)}{t}</li>" for i, t in reassurance)
     media = f"""
       <div class="hero-media">
         <img src="/assets/img/hero/hero-vitres.jpg" alt="{alt}" width="1125" height="2000">
+        <div class="glass-card"><span><strong>{glass[0][0]}</strong>{glass[0][1]}</span><span><strong>{glass[1][0]}</strong>{glass[1][1]}</span></div>
       </div>""" if image else ""
     solo = "" if image else " hero-grid-solo"
     return f"""  <section class="hero">
     <div class="container hero-grid{solo}">
       <div class="hero-text">
         <span class="eyebrow">{eyebrow}</span>
-        <h1>{h1}</h1>
+        <h1>{h1_html(h1)}</h1>
         <p class="lead">{lead}</p>
         <div class="cta-row">
           <a href="/contact" class="btn btn-primary">Demander un devis gratuit</a>
