@@ -100,7 +100,7 @@ PARIS = {
     "presence_eyebrow": "Notre présence à Paris",
     "presence_titre": "Un nettoyage de vitres pensé pour la ville dense",
     "presence": [
-        "À Paris, les vitres se salissent plus vite qu'ailleurs : particules de la circulation, poussière des chantiers, pluie chargée de pollution. Sur une rue passante, une vitrine peut perdre son éclat en quelques jours, et les fenêtres côté rue d'un appartement se couvrent d'un film gris que l'on ne retire pas avec un simple coup d'éponge.",
+        "À Paris, les vitres se salissent plus vite qu'ailleurs : particules de la circulation, poussière des chantiers, pluie chargée de pollution. Sur une rue passante, une vitrine peut perdre son éclat en quelques jours sans lavage de vitres régulier, et les fenêtres côté rue d'un appartement se couvrent d'un film gris que l'on ne retire pas avec un simple coup d'éponge.",
         "Nous venons depuis l'est parisien, par les grands axes et les transports, avec un matériel compact qui passe dans les escaliers étroits et les ascenseurs anciens. Notre organisation s'adapte aux contraintes de chaque immeuble : code d'accès, gardien, horaires de la copropriété, créneau de livraison ou d'ouverture du commerce.",
     ],
     "presence_points": [

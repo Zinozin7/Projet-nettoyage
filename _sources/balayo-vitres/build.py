@@ -267,3 +267,5 @@ if __name__ == "__main__":
         departement_page(d)
     for v in content_villes.VILLES:
         ville_page(v)
+    import pages
+    pages.all_pages()
