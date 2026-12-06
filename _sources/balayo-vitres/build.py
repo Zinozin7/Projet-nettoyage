@@ -106,6 +106,32 @@ def departement_page(d):
         </a>""" for v in d["villes"])
 
     autres = ", ".join(d["autres_communes"])
+    if d["villes"]:
+        villes_section = f"""  <section class="section-tint">
+    <div class="container">
+      {section_head("Nos villes", d['villes_titre'], d['villes_intro'])}
+      <div class="city-grid{' cols-4' if len(d['villes']) == 4 else ''}">
+{villes}
+      </div>
+      <div class="cross-link-box">
+        <p><strong>Autres communes desservies {d['dans']} :</strong> {autres}. {d['autres_note']}</p>
+      </div>
+    </div>
+  </section>"""
+    else:
+        chips = "\n".join(f"          <span>{c}</span>" for c in d["autres_communes"])
+        villes_section = f"""  <section>
+    <div class="container">
+      <div class="zone-box">
+        <h2>{d['villes_titre']}</h2>
+        <p>{d['villes_intro']}</p>
+        <div class="city-tags">
+{chips}
+        </div>
+        <p style="margin-top:22px;">{d['autres_note']}</p>
+      </div>
+    </div>
+  </section>"""
 
     body = f"""{breadcrumb_html(crumbs)}
 {hero(d['eyebrow'], d['h1'], d['lead'], d['reassurance'], alt=d['alt'])}
@@ -147,17 +173,7 @@ def departement_page(d):
 
 {audience_block(d['public_titre'], *d['public'])}
 
-  <section class="section-tint">
-    <div class="container">
-      {section_head("Nos villes", d['villes_titre'], d['villes_intro'])}
-      <div class="city-grid{' cols-4' if len(d['villes']) == 4 else ''}">
-{villes}
-      </div>
-      <div class="cross-link-box">
-        <p><strong>Autres communes desservies en {d['nom']} :</strong> {autres}. {d['autres_note']}</p>
-      </div>
-    </div>
-  </section>
+{villes_section}
 
 {faq_block(d['faq'], title=d['faq_titre'], tint=False)}
 
@@ -186,6 +202,7 @@ def ville_page(v):
 
     secteurs = "\n".join(f"          <span>{s}</span>" for s in v["secteurs"])
     voisines = "\n".join(f"          <span>{s}</span>" for s in v["voisines"])
+    liens = "".join(f' <a href="/nettoyage-vitres-{slug}" class="btn btn-outline" style="color:#fff;background:transparent;border-color:rgba(255,255,255,.4);margin-left:8px;">{label}</a>' for label, slug in v.get("liens", []))
 
     body = f"""{breadcrumb_html(crumbs)}
 {hero(v['eyebrow'], v['h1'], v['lead'], v['reassurance'], alt=v['alt'])}
@@ -225,7 +242,7 @@ def ville_page(v):
         <div class="city-tags">
 {voisines}
         </div>
-        <p style="margin-top:22px;"><a href="{dpath}" class="btn btn-light">Nettoyage de vitres en {v['dept_nom']}</a></p>
+        <p style="margin-top:22px;"><a href="{dpath}" class="btn btn-light">Nettoyage de vitres {v['dept_dans']}</a>{liens}</p>
       </div>
     </div>
   </section>
