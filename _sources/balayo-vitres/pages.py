@@ -77,7 +77,7 @@ def accueil():
         ("Comment obtenir un devis ?",
          "Appelez-nous ou remplissez le formulaire de contact en indiquant votre commune, le nombre et le type de vitres et leur accès. Le devis est gratuit et sans engagement."),
         ("Intervenez-vous sur les vitres en hauteur ?",
-         "Nous traitons les vitres accessibles depuis le sol, depuis l'intérieur, depuis un balcon ou avec un escabeau. Les façades en grande hauteur, qui demandent une nacelle ou des cordistes, ne font pas partie de nos prestations."),
+         "Oui, selon la configuration. Les vitres accessibles depuis le sol, l'intérieur, un balcon ou un escabeau sont traitées couramment. Pour les vitres en hauteur, les accès difficiles ou les vitrages complexes, nous étudions chaque situation au cas par cas lors du devis."),
         ("Proposez-vous des passages réguliers ?",
          "Oui, pour les particuliers (deux à quatre fois par an, par exemple) comme pour les professionnels (chaque semaine, chaque mois ou chaque trimestre). Le rythme est fixé ensemble lors du devis."),
     ]
@@ -95,12 +95,12 @@ def accueil():
         ("tag", "Devis gratuit", "Chaque intervention commence par un devis gratuit et sans engagement, adapté à vos vitres réelles."),
         ("users", "Particuliers et professionnels", "Une maison, un appartement, une vitrine ou un plateau de bureaux : l'organisation s'adapte."),
         ("calendar", "Passages réguliers", "Un seul passage ou un rythme fixé à l'avance, avec facture pour les professionnels."),
-        ("shield", "Des limites claires", "Pas de promesse intenable : ce qui n'est pas accessible en sécurité est signalé dès le devis."),
+        ("shield", "Chaque configuration étudiée", "Hauteur, accès, vitrages particuliers : chaque situation est examinée lors du devis, pour intervenir en sécurité."),
     ]
     body = f"""{hero("Spécialiste du nettoyage de vitres en Île-de-France", "Nettoyage de vitres en Île-de-France",
         "Fenêtres, baies vitrées, vérandas, vitrines et bureaux : Balayo Vitres intervient chez les particuliers et les professionnels dans toute l'Île-de-France, depuis son siège de Lagny-sur-Marne. Demandez votre devis gratuit.",
         [("check", "Devis gratuit"), ("pin", "Les 8 départements"), ("users", "Particuliers &amp; professionnels")],
-        alt="Nettoyage de vitres à la raclette sur une façade par Balayo Vitres")}
+        alt="Nettoyage de vitres à la raclette sur une façade par Balayo Vitres", path="/")}
 
 {trust_bar([("tag", "Devis gratuit", "Sans engagement"), ("pin", "Siège à Lagny-sur-Marne", "Seine-et-Marne"), ("window", "Île-de-France", "Les 8 départements"), ("users", "Particuliers &amp; pros", "Maisons, commerces, bureaux")])}
 
@@ -149,7 +149,7 @@ def accueil():
 """
     schemas = [business_schema([d["nom"] for d in DEPTS]), service_schema("Nettoyage de vitres en Île-de-France", "Île-de-France"), faq_schema(faq)]
     write("/", page("/", "Nettoyage de vitres en Île-de-France | Balayo Vitres",
-                    "Balayo Vitres, nettoyage de vitres pour particuliers et professionnels en Île-de-France : fenêtres, baies vitrées, vérandas, vitrines, bureaux. Siège à Lagny-sur-Marne. Devis gratuit.",
+                    "Nettoyage de vitres en Île-de-France pour particuliers et professionnels : fenêtres, baies vitrées, vérandas, vitrines, bureaux. Devis gratuit.",
                     body, schemas))
 
 
@@ -179,7 +179,7 @@ def particuliers():
 {hero("Particuliers · maisons et appartements", "Nettoyage de vitres pour les particuliers",
         "Fenêtres, baies vitrées, vérandas et fenêtres de toit : nous nettoyons vos vitres à l'intérieur et à l'extérieur, avec les cadres et les rails, partout en Île-de-France. Devis gratuit.",
         [("check", "Devis gratuit"), ("home", "Intérieur et extérieur"), ("pin", "Toute l'Île-de-France")],
-        alt="Nettoyage de vitres de fenêtres chez un particulier par Balayo Vitres")}
+        alt="Nettoyage de vitres de fenêtres chez un particulier par Balayo Vitres", path="/nettoyage-vitres-particuliers")}
 
   <section class="section-tint">
     <div class="container split">
@@ -224,7 +224,7 @@ def particuliers():
 """
     schemas = [business_schema(), service_schema("Nettoyage de vitres pour particuliers", "Île-de-France"), breadcrumb_schema(crumbs), faq_schema(faq)]
     write(path, page(path, "Fenêtres, baies vitrées et vérandas : nettoyage pour particuliers | Balayo Vitres",
-                     "Nettoyage de vitres pour particuliers en Île-de-France : fenêtres, baies vitrées, vérandas, fenêtres de toit, intérieur et extérieur, cadres et rails compris. Devis gratuit.",
+                     "Nettoyage de vitres pour particuliers en Île-de-France : fenêtres, baies vitrées, vérandas, intérieur et extérieur, cadres et rails compris. Devis gratuit.",
                      body, schemas))
 
 
@@ -239,8 +239,8 @@ def professionnels():
          "Oui : tôt le matin avant l'ouverture, en fin de journée ou le week-end selon vos contraintes et le règlement de votre immeuble."),
         ("Recevons-nous une facture ?",
          "Oui. Une facture est établie pour chaque intervention ponctuelle, ou pour chaque période dans le cadre d'un contrat régulier."),
-        ("Nettoyez-vous les façades vitrées en hauteur ?",
-         "Nous traitons les vitrages accessibles depuis le sol, l'intérieur, les terrasses et les balcons. Les façades qui nécessitent une nacelle ou des cordistes ne font pas partie de nos prestations."),
+        ("Intervenez-vous sur les façades vitrées en hauteur ?",
+         "Les vitrages accessibles depuis le sol, l'intérieur, les terrasses et les balcons sont traités en entretien courant. Pour les façades en hauteur et les vitrages complexes, la configuration est étudiée au cas par cas lors du devis."),
         ("Travaillez-vous pour les syndics de copropriété ?",
          "Oui, pour les portes vitrées, sas d'entrée et parties communes. Le passage est programmé aux heures creuses, avec un affichage possible pour prévenir les résidents."),
     ]
@@ -268,7 +268,7 @@ def professionnels():
 {hero("Professionnels · commerces, bureaux, copropriétés", "Nettoyage de vitres pour les professionnels",
         "Vitrines, halls d'accueil, bureaux et parties communes : nous entretenons les vitres des entreprises d'Île-de-France, en passage ponctuel ou en contrat régulier, à l'heure qui convient à votre activité. Devis gratuit.",
         [("check", "Devis gratuit"), ("clock", "Hors heures d'ouverture"), ("file", "Facture fournie")],
-        alt="Nettoyage de vitres de vitrine et de bureaux par Balayo Vitres")}
+        alt="Nettoyage de vitres de vitrine et de bureaux par Balayo Vitres", path="/nettoyage-vitres-professionnels")}
 
   <section class="section-tint">
     <div class="container split">
@@ -318,7 +318,7 @@ def professionnels():
 """
     schemas = [business_schema(), service_schema("Nettoyage de vitres pour professionnels", "Île-de-France"), breadcrumb_schema(crumbs), faq_schema(faq)]
     write(path, page(path, "Vitrines, bureaux et copropriétés : nettoyage de vitres pro | Balayo Vitres",
-                     "Nettoyage de vitres pour professionnels en Île-de-France : vitrines, halls, bureaux, cabinets, copropriétés, hôtels. Passage ponctuel ou contrat régulier, facture fournie. Devis gratuit.",
+                     "Nettoyage de vitres pour professionnels en Île-de-France : vitrines, bureaux, halls, copropriétés. Passage ponctuel ou contrat régulier. Devis gratuit.",
                      body, schemas))
 
 
@@ -376,7 +376,7 @@ def zones():
 """
     schemas = [business_schema([d["nom"] for d in DEPTS]), breadcrumb_schema(crumbs)]
     write(path, page(path, "Zones d'intervention en Île-de-France : 8 départements | Balayo Vitres",
-                     "Zones d'intervention de Balayo Vitres : nettoyage de vitres dans les 8 départements d'Île-de-France (Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Val-d'Oise).",
+                     "Nettoyage de vitres à Paris, en Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne et Val-d'Oise. Devis gratuit.",
                      body, schemas))
 
 
@@ -408,7 +408,11 @@ def contact():
         </ul>
         <div style="margin-top:36px;">
           <h3>Pour un devis précis, indiquez-nous</h3>
-          {check_list(["Votre commune et le type de bâtiment", "Le nombre de fenêtres, baies, vérandas ou vitrines", "L'étage et l'accès (balcon, jardin, escabeau)", "Pour les professionnels : la fréquence souhaitée"])}
+          {check_list(["Votre commune et le type de bâtiment", "Le nombre de fenêtres, baies, vérandas ou vitrines", "L'étage et l'accès (balcon, jardin, hauteur, vitrages particuliers)", "Pour les professionnels : la fréquence souhaitée"])}
+        </div>
+        <div style="margin-top:36px;">
+          <h3>Avant de nous écrire</h3>
+          <p>Retrouvez le détail de nos prestations de <a href="/nettoyage-vitres-particuliers" class="text-link">nettoyage de vitres pour les particuliers</a> (fenêtres, baies vitrées, vérandas) et de <a href="/nettoyage-vitres-professionnels" class="text-link">nettoyage de vitres pour les professionnels</a> (vitrines, bureaux, copropriétés). Vérifiez aussi que votre commune fait partie de nos <a href="/zones-d-intervention" class="text-link">zones d'intervention en Île-de-France</a>.</p>
         </div>
       </div>
 
@@ -475,12 +479,12 @@ def contact():
     extra = """
 <script>document.addEventListener('DOMContentLoaded',function(){if(/[?&]envoye=1/.test(location.search)){var m=document.getElementById('form-success');if(m){m.classList.add('is-visible');m.scrollIntoView({block:'center'});}}});</script>"""
     write(path, page(path, "Devis gratuit pour le nettoyage de vos vitres | Balayo Vitres",
-                     "Demandez votre devis gratuit pour le nettoyage de vos vitres en Île-de-France : formulaire, téléphone 07 86 43 80 05 ou e-mail. Réponse rapide, sans engagement.",
+                     "Devis gratuit pour le nettoyage de vos vitres en Île-de-France : formulaire, téléphone au 07 86 43 80 05 ou e-mail. Réponse rapide, sans engagement.",
                      body, [business_schema(), breadcrumb_schema(crumbs)], extra_head=extra))
 
 
 # ------------------------------------------------------------------ pages légales
-def legal(path, title, h1, content):
+def legal(path, title, h1, content, desc=None):
     crumbs = [("Accueil", "/"), (h1, path)]
     body = f"""{breadcrumb_html(crumbs)}
   <section>
@@ -490,7 +494,7 @@ def legal(path, title, h1, content):
     </div>
   </section>
 """
-    write(path, page(path, f"{title} | Balayo Vitres", f"{title} du site balayo-vitres.fr.", body, [breadcrumb_schema(crumbs)]))
+    write(path, page(path, f"{title} | Balayo Vitres", desc or f"{title} du site balayo-vitres.fr.", body, [breadcrumb_schema(crumbs)]))
 
 
 def mentions():
@@ -505,15 +509,20 @@ def mentions():
         E-mail : <a href="mailto:{EMAIL}" class="text-link">{EMAIL}</a>
       </p>
       <h2>Directeur de la publication</h2>
-      <p>[À COMPLÉTER]</p>
+      <p>[NOM PRÉNOM À RENSEIGNER]</p>
       <h2>Hébergement du site</h2>
-      <p>Hébergeur : [À COMPLÉTER]<br>Adresse : [À COMPLÉTER]</p>
+      <p>
+        Hébergeur : [NOM DE L'HÉBERGEUR À RENSEIGNER]<br>
+        Adresse : [ADRESSE À RENSEIGNER]<br>
+        Contact : [CONTACT À RENSEIGNER]
+      </p>
       <h2>Propriété intellectuelle</h2>
       <p>L'ensemble des contenus présents sur ce site (textes, mises en page, éléments graphiques, photographies) est la propriété de Balayo, sauf mention contraire. Toute reproduction, totale ou partielle, sans autorisation préalable est interdite.</p>
       <h2>Données personnelles</h2>
       <p>Les informations transmises via le formulaire de contact sont utilisées uniquement pour répondre à votre demande de devis ou de renseignement. Pour en savoir plus, consultez notre <a href="/politique-de-confidentialite" class="text-link">politique de confidentialité</a>.</p>
       <h2>Autre site de l'entreprise</h2>
-      <p>Balayo édite également le site <a href="https://nettoyage-94.fr" class="text-link">nettoyage-94.fr</a>, consacré à ses autres prestations de nettoyage dans le Val-de-Marne.</p>""")
+      <p>Balayo édite également le site <a href="https://nettoyage-94.fr" class="text-link">nettoyage-94.fr</a>, consacré à ses autres prestations de nettoyage (canapés, tapis, fins de chantier).</p>""",
+          "Mentions légales de balayo-vitres.fr : éditeur Balayo (Flow Digital Resell, SASU), siège à Lagny-sur-Marne, hébergement et propriété intellectuelle.")
 
 
 def confidentialite():
@@ -527,13 +536,16 @@ def confidentialite():
       <h2>Transmission du formulaire</h2>
       <p>Le formulaire est transmis par e-mail via le service FormSubmit (formsubmit.co), qui achemine votre message jusqu'à notre adresse.</p>
       <h2>Durée de conservation</h2>
-      <p>[À COMPLÉTER]</p>
+      <p>Les données transmises via le formulaire sont conservées pendant le temps nécessaire au traitement de votre demande de devis puis, si une prestation est réalisée, pendant toute la durée de la relation commerciale. Elles sont ensuite archivées pendant la durée imposée par les obligations légales et comptables.</p>
+      <p>Si votre demande n'aboutit pas à une prestation, vos données de prospect sont conservées au maximum 3 ans à compter de notre dernier contact, puis supprimées. Cette durée peut être ajustée sur simple demande de votre part.</p>
       <h2>Destinataires des données</h2>
       <p>Vos données sont destinées à Balayo et ne sont ni vendues ni transmises à des tiers à des fins commerciales.</p>
       <h2>Vos droits</h2>
       <p>Conformément à la réglementation en vigueur, vous disposez d'un droit d'accès, de rectification et de suppression de vos données personnelles. Pour exercer ces droits, contactez-nous au <a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a> ou à <a href="mailto:{EMAIL}" class="text-link">{EMAIL}</a>.</p>
       <h2>Cookies</h2>
-      <p>[À COMPLÉTER]</p>""")
+      <p>Ce site utilise uniquement des cookies techniques, nécessaires à son bon fonctionnement (affichage des pages, police de caractères, envoi du formulaire). Ces cookies ne nécessitent pas votre consentement.</p>
+      <p>Si des outils de mesure d'audience ou de publicité venaient à être ajoutés, ils ne seraient activés qu'après recueil de votre consentement, via un bandeau vous permettant de les accepter ou de les refuser. Cette page serait alors mise à jour.</p>""",
+          "Politique de confidentialité de Balayo Vitres : données du formulaire de devis, durée de conservation, cookies et exercice de vos droits.")
 
 
 def page_404():

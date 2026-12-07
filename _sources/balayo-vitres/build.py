@@ -12,6 +12,7 @@ from layout import (  # noqa: E402
     PHONE, PHONE_TEL, icon, check_list, section_head, faq_block, faq_schema,
     cta_final, breadcrumb_html, breadcrumb_schema, business_schema, service_schema, page,
 )
+from visuels import visuel  # noqa: E402
 import content_departements  # noqa: E402
 import content_villes  # noqa: E402
 
@@ -35,11 +36,12 @@ def h1_html(h1):
 GLASS = ("Particuliers &amp; professionnels", "Fenêtres, baies, vitrines"), ("Intervention en Île-de-France", "Les 8 départements")
 
 
-def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS):
+def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=None):
+    src, w, h, alt = visuel(path, alt)
     items = "\n".join(f"          <li>{icon(i)}{t}</li>" for i, t in reassurance)
     media = f"""
       <div class="hero-media">
-        <img src="/assets/img/hero/hero-vitres.jpg" alt="{alt}" width="1125" height="2000">
+        <img src="{src}" alt="{alt}" width="{w}" height="{h}">
         <div class="glass-card"><span><strong>{glass[0][0]}</strong>{glass[0][1]}</span><span><strong>{glass[1][0]}</strong>{glass[1][1]}</span></div>
       </div>""" if image else ""
     solo = "" if image else " hero-grid-solo"
@@ -65,24 +67,29 @@ def paragraphs(ps, style=""):
     return "\n".join(f"        <p{style}>{p}</p>" for p in ps)
 
 
-def audience_block(title, part_text, part_points, pro_text, pro_points, eyebrow="Particuliers et professionnels"):
+AUDIENCE_DEFAUT = ("Vos fenêtres, baies vitrées et vérandas", "Vos vitrines, bureaux et parties communes",
+                   "Nettoyage de vitres pour particuliers", "Nettoyage de vitres pour professionnels")
+
+
+def audience_block(title, part_text, part_points, pro_text, pro_points, eyebrow="Particuliers et professionnels", libelles=AUDIENCE_DEFAUT):
+    h_part, h_pro, b_part, b_pro = libelles
     return f"""  <section>
     <div class="container">
       {section_head(eyebrow, title)}
       <div class="audience-grid">
         <div class="audience-card">
           <span class="eyebrow">Particuliers</span>
-          <h3>Vos fenêtres, baies vitrées et vérandas</h3>
+          <h3>{h_part}</h3>
           <p>{part_text}</p>
           {check_list(part_points)}
-          <a href="/nettoyage-vitres-particuliers" class="btn btn-primary">Nettoyage de vitres pour particuliers</a>
+          <a href="/nettoyage-vitres-particuliers" class="btn btn-primary">{b_part}</a>
         </div>
         <div class="audience-card is-pro">
           <span class="eyebrow">Professionnels</span>
-          <h3>Vos vitrines, bureaux et parties communes</h3>
+          <h3>{h_pro}</h3>
           <p>{pro_text}</p>
           {check_list(pro_points)}
-          <a href="/nettoyage-vitres-professionnels" class="btn btn-light">Nettoyage de vitres pour professionnels</a>
+          <a href="/nettoyage-vitres-professionnels" class="btn btn-light">{b_pro}</a>
         </div>
       </div>
     </div>
@@ -134,7 +141,7 @@ def departement_page(d):
   </section>"""
 
     body = f"""{breadcrumb_html(crumbs)}
-{hero(d['eyebrow'], d['h1'], d['lead'], d['reassurance'], alt=d['alt'])}
+{hero(d['eyebrow'], d['h1'], d['lead'], d['reassurance'], alt=d['alt'], path=path)}
 
   <section class="section-tint">
     <div class="container split">
@@ -205,7 +212,7 @@ def ville_page(v):
     liens = "".join(f' <a href="/nettoyage-vitres-{slug}" class="btn btn-outline" style="color:#fff;background:transparent;border-color:rgba(255,255,255,.4);margin-left:8px;">{label}</a>' for label, slug in v.get("liens", []))
 
     body = f"""{breadcrumb_html(crumbs)}
-{hero(v['eyebrow'], v['h1'], v['lead'], v['reassurance'], alt=v['alt'])}
+{hero(v['eyebrow'], v['h1'], v['lead'], v['reassurance'], alt=v['alt'], path=path)}
 
   <section class="section-tint">
     <div class="container split">
@@ -247,7 +254,7 @@ def ville_page(v):
     </div>
   </section>
 
-{audience_block(v['public_titre'], *v['public'])}
+{audience_block(v['public_titre'], *v['public'], libelles=v['public_libelles'])}
 
 {faq_block(v['faq'], title=v['faq_titre'])}
 

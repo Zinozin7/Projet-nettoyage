@@ -1,0 +1,64 @@
+"""Emplacements d'images par page.
+
+Chaque page a son visuel (fichier attendu dans balayo-vitres/assets/img/visuels/)
+et un texte alternatif qui décrit précisément ce visuel : type de vitrage et de bâtiment.
+Tant que le fichier n'est pas déposé, la page affiche la photo générique
+hero-vitres.jpg avec son texte alternatif d'origine, pour que l'alt corresponde
+toujours à l'image réellement affichée.
+
+Pour ajouter une image : la nommer exactement comme ci-dessous (JPG paysage 4:3,
+1200 x 900 px conseillé) et relancer python3 build.py.
+"""
+import os
+
+DOSSIER = os.path.join(os.path.dirname(__file__), "..", "..", "balayo-vitres", "assets", "img", "visuels")
+
+# numéro du prompt -> nom du fichier
+FICHIERS = {
+    1: "01-raclette-grande-vitre.jpg",
+    2: "02-baie-vitree-salon.jpg",
+    3: "03-vitrine-boutique.jpg",
+    4: "04-maison-veranda.jpg",
+    5: "05-fenetres-haussmanniennes.jpg",
+    6: "06-fenetres-petits-carreaux.jpg",
+    7: "07-hall-bureaux-vitre.jpg",
+    8: "08-balcon-garde-corps-verre.jpg",
+    9: "09-residence-baies-vitrees.jpg",
+    10: "10-pavillon-baie-coulissante.jpg",
+}
+
+# chemin de la page -> (numéro du visuel, texte alternatif propre à la page)
+PAGES = {
+    "/": (1, "Laveur de vitres passant la raclette sur une grande baie vitrée en Île-de-France"),
+    "/nettoyage-vitres-particuliers": (2, "Salon lumineux avec de grandes baies vitrées coulissantes ouvertes sur le jardin, vitres propres"),
+    "/nettoyage-vitres-professionnels": (3, "Vitrine de boutique nettoyée tôt le matin, avant l'ouverture du commerce"),
+    "/nettoyage-vitres-seine-et-marne": (4, "Maison avec jardin et véranda aux parois vitrées nettoyées, en Seine-et-Marne"),
+    "/nettoyage-vitres-paris": (5, "Hautes fenêtres d'un immeuble haussmannien à balcon en fer forgé, vitres nettes, à Paris"),
+    "/nettoyage-vitres-yvelines": (6, "Maison ancienne en pierre aux fenêtres en bois à petits carreaux, dans les Yvelines"),
+    "/nettoyage-vitres-essonne": (10, "Pavillon avec grande baie coulissante et pelouse, vitres propres, dans l'Essonne"),
+    "/nettoyage-vitres-hauts-de-seine": (7, "Hall de bureaux aux parois vitrées du sol au plafond, dans les Hauts-de-Seine"),
+    "/nettoyage-vitres-seine-saint-denis": (10, "Maison de banlieue et sa baie vitrée coulissante après nettoyage, en Seine-Saint-Denis"),
+    "/nettoyage-vitres-val-de-marne": (8, "Balcon d'appartement avec garde-corps en verre et grande fenêtre, dans le Val-de-Marne"),
+    "/nettoyage-vitres-val-d-oise": (10, "Pavillon du Val-d'Oise avec baie vitrée coulissante donnant sur le jardin"),
+    "/nettoyage-vitres-lagny-sur-marne": (4, "Véranda vitrée d'une maison avec jardin à Lagny-sur-Marne"),
+    "/nettoyage-vitres-torcy": (4, "Maison de ville avec véranda et baies vitrées nettoyées, à Torcy"),
+    "/nettoyage-vitres-chessy": (9, "Résidence récente avec grandes baies vitrées et balcons, à Chessy"),
+    "/nettoyage-vitres-marne-la-vallee": (7, "Hall d'entreprise entièrement vitré, entretenu en contrat régulier à Marne-la-Vallée"),
+    "/nettoyage-vitres-vincennes": (8, "Fenêtre et garde-corps vitré d'un appartement donnant sur les arbres, à Vincennes"),
+    "/nettoyage-vitres-creteil": (8, "Balcon vitré d'un appartement avec vue sur le lac, à Créteil"),
+    "/nettoyage-vitres-saint-maur-des-fosses": (6, "Maison de maître aux fenêtres à petits carreaux, à Saint-Maur-des-Fossés"),
+    "/nettoyage-vitres-noisy-le-grand": (9, "Immeuble d'habitation très vitré avec baies et balcons, à Noisy-le-Grand"),
+}
+
+GENERIQUE = ("/assets/img/hero/hero-vitres.jpg", 1125, 2000)
+
+
+def visuel(path, alt_defaut):
+    """Renvoie (src, largeur, hauteur, alt) pour la page."""
+    if path in PAGES:
+        num, alt = PAGES[path]
+        nom = FICHIERS[num]
+        if os.path.exists(os.path.join(DOSSIER, nom)):
+            return f"/assets/img/visuels/{nom}", 1200, 900, alt
+    src, w, h = GENERIQUE
+    return src, w, h, alt_defaut
