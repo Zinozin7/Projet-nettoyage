@@ -18,7 +18,7 @@ DOSSIER = os.path.join(os.path.dirname(__file__), "..", "..", "balayo-vitres", "
 # numéro du prompt -> nom du fichier
 FICHIERS = {
     1: "01-raclette-grande-vitre.jpg",
-    2: "02-baie-vitree-salon.jpg",
+    2: "02-baie-vitree-maison-jardin.jpg",
     3: "03-vitrine-boutique.jpg",
     4: "04-maison-veranda.jpg",
     5: "05-vitrine-parisienne.jpg",
@@ -33,7 +33,7 @@ FICHIERS = {
 # chemin de la page -> (numéro du visuel, texte alternatif propre à la page)
 PAGES = {
     "/": (1, "Laveur de vitres en polo bleu marine passant la raclette sur la vitrine d'une boutique parisienne"),
-    "/nettoyage-vitres-particuliers": (2, "Salon lumineux avec de grandes baies vitrées coulissantes ouvertes sur le jardin, vitres propres"),
+    "/nettoyage-vitres-particuliers": (2, "Laveur de vitres nettoyant à la raclette la baie vitrée coulissante d'une maison avec jardin fleuri"),
     "/nettoyage-vitres-professionnels": (3, "Laveur de vitres nettoyant à la raclette les grandes baies vitrées du rez-de-chaussée d'un immeuble professionnel"),
     "/nettoyage-vitres-seine-et-marne": (4, "Laveur de vitres nettoyant la véranda d'une maison avec jardin, en Seine-et-Marne"),
     "/nettoyage-vitres-paris": (5, "Laveur de vitres nettoyant à la raclette la vitrine d'une boutique dans une rue haussmannienne de Paris"),
