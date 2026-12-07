@@ -46,7 +46,7 @@ PAGES = {
     "/nettoyage-vitres-lagny-sur-marne": (4, "Nettoyage des parois vitrées d'une véranda côté jardin, à Lagny-sur-Marne"),
     "/nettoyage-vitres-torcy": (4, "Lavage de vitres d'une véranda à toit vitré dans le jardin d'une maison, à Torcy"),
     "/nettoyage-vitres-chessy": (9, "Résidence récente avec grandes baies vitrées et balcons, à Chessy"),
-    "/nettoyage-vitres-marne-la-vallee": (7, "Hall d'entreprise entièrement vitré, entretenu en contrat régulier à Marne-la-Vallée"),
+    "/nettoyage-vitres-marne-la-vallee": (7, "Hall d'entreprise aux parois vitrées du sol au plafond, avec perche télescopique et seau de lavage de vitres, à Marne-la-Vallée"),
     "/nettoyage-vitres-vincennes": (8, "Fenêtre et garde-corps vitré d'un appartement donnant sur les arbres, à Vincennes"),
     "/nettoyage-vitres-creteil": (8, "Balcon vitré d'un appartement avec vue sur le lac, à Créteil"),
     "/nettoyage-vitres-saint-maur-des-fosses": (6, "Fenêtre à petits carreaux et volets en bois d'une maison ancienne, avant et après nettoyage, à Saint-Maur-des-Fossés"),
