@@ -6,10 +6,12 @@ Tant que le fichier n'est pas déposé, la page affiche la photo générique
 hero-vitres.jpg avec son texte alternatif d'origine, pour que l'alt corresponde
 toujours à l'image réellement affichée.
 
-Pour ajouter une image : la nommer exactement comme ci-dessous (JPG paysage 4:3,
-1200 x 900 px conseillé) et relancer python3 build.py.
+Pour ajouter une image : la nommer exactement comme ci-dessous (JPG paysage (4:3 ou 16:9),
+1200 à 1400 px de large conseillé) et relancer python3 build.py.
 """
 import os
+
+from PIL import Image
 
 DOSSIER = os.path.join(os.path.dirname(__file__), "..", "..", "balayo-vitres", "assets", "img", "visuels")
 
@@ -29,10 +31,10 @@ FICHIERS = {
 
 # chemin de la page -> (numéro du visuel, texte alternatif propre à la page)
 PAGES = {
-    "/": (1, "Laveur de vitres passant la raclette sur une grande baie vitrée en Île-de-France"),
+    "/": (1, "Laveur de vitres passant la raclette sur les grandes vitres d'un rez-de-chaussée commercial en Île-de-France"),
     "/nettoyage-vitres-particuliers": (2, "Salon lumineux avec de grandes baies vitrées coulissantes ouvertes sur le jardin, vitres propres"),
-    "/nettoyage-vitres-professionnels": (3, "Vitrine de boutique nettoyée tôt le matin, avant l'ouverture du commerce"),
-    "/nettoyage-vitres-seine-et-marne": (4, "Maison avec jardin et véranda aux parois vitrées nettoyées, en Seine-et-Marne"),
+    "/nettoyage-vitres-professionnels": (3, "Nettoyage de vitres à la raclette sur la vitrine d'un local professionnel, équipement à la ceinture"),
+    "/nettoyage-vitres-seine-et-marne": (4, "Laveur de vitres nettoyant la véranda d'une maison avec jardin, en Seine-et-Marne"),
     "/nettoyage-vitres-paris": (5, "Hautes fenêtres d'un immeuble haussmannien à balcon en fer forgé, vitres nettes, à Paris"),
     "/nettoyage-vitres-yvelines": (6, "Maison ancienne en pierre aux fenêtres en bois à petits carreaux, dans les Yvelines"),
     "/nettoyage-vitres-essonne": (10, "Pavillon avec grande baie coulissante et pelouse, vitres propres, dans l'Essonne"),
@@ -40,8 +42,8 @@ PAGES = {
     "/nettoyage-vitres-seine-saint-denis": (10, "Maison de banlieue et sa baie vitrée coulissante après nettoyage, en Seine-Saint-Denis"),
     "/nettoyage-vitres-val-de-marne": (8, "Balcon d'appartement avec garde-corps en verre et grande fenêtre, dans le Val-de-Marne"),
     "/nettoyage-vitres-val-d-oise": (10, "Pavillon du Val-d'Oise avec baie vitrée coulissante donnant sur le jardin"),
-    "/nettoyage-vitres-lagny-sur-marne": (4, "Véranda vitrée d'une maison avec jardin à Lagny-sur-Marne"),
-    "/nettoyage-vitres-torcy": (4, "Maison de ville avec véranda et baies vitrées nettoyées, à Torcy"),
+    "/nettoyage-vitres-lagny-sur-marne": (4, "Nettoyage des parois vitrées d'une véranda côté jardin, à Lagny-sur-Marne"),
+    "/nettoyage-vitres-torcy": (4, "Lavage de vitres d'une véranda à toit vitré dans le jardin d'une maison, à Torcy"),
     "/nettoyage-vitres-chessy": (9, "Résidence récente avec grandes baies vitrées et balcons, à Chessy"),
     "/nettoyage-vitres-marne-la-vallee": (7, "Hall d'entreprise entièrement vitré, entretenu en contrat régulier à Marne-la-Vallée"),
     "/nettoyage-vitres-vincennes": (8, "Fenêtre et garde-corps vitré d'un appartement donnant sur les arbres, à Vincennes"),
@@ -59,6 +61,7 @@ def visuel(path, alt_defaut):
         num, alt = PAGES[path]
         nom = FICHIERS[num]
         if os.path.exists(os.path.join(DOSSIER, nom)):
-            return f"/assets/img/visuels/{nom}", 1200, 900, alt
+            w, h = Image.open(os.path.join(DOSSIER, nom)).size
+            return f"/assets/img/visuels/{nom}", w, h, alt
     src, w, h = GENERIQUE
     return src, w, h, alt_defaut
