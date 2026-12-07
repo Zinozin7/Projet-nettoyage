@@ -27,6 +27,7 @@ FICHIERS = {
     8: "08-balcon-garde-corps-verre.jpg",
     9: "09-residence-baies-vitrees.jpg",
     10: "10-pavillon-baie-coulissante.jpg",
+    11: "11-perche-facade-bureaux.jpg",
 }
 
 # chemin de la page -> (numéro du visuel, texte alternatif propre à la page)
@@ -38,7 +39,7 @@ PAGES = {
     "/nettoyage-vitres-paris": (5, "Laveur de vitres nettoyant à la raclette la vitrine d'une boutique dans une rue haussmannienne de Paris"),
     "/nettoyage-vitres-yvelines": (6, "Maison ancienne en pierre aux fenêtres en bois à petits carreaux, dans les Yvelines"),
     "/nettoyage-vitres-essonne": (10, "Pavillon avec grande baie coulissante et pelouse, vitres propres, dans l'Essonne"),
-    "/nettoyage-vitres-hauts-de-seine": (7, "Hall de bureaux aux parois vitrées du sol au plafond, dans les Hauts-de-Seine"),
+    "/nettoyage-vitres-hauts-de-seine": (11, "Laveur de vitres utilisant une perche télescopique sur la façade vitrée d'un immeuble de bureaux, dans les Hauts-de-Seine"),
     "/nettoyage-vitres-seine-saint-denis": (10, "Maison de banlieue et sa baie vitrée coulissante après nettoyage, en Seine-Saint-Denis"),
     "/nettoyage-vitres-val-de-marne": (8, "Balcon d'appartement avec garde-corps en verre et grande fenêtre, dans le Val-de-Marne"),
     "/nettoyage-vitres-val-d-oise": (10, "Pavillon du Val-d'Oise avec baie vitrée coulissante donnant sur le jardin"),
