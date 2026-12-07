@@ -33,7 +33,7 @@ FICHIERS = {
 PAGES = {
     "/": (1, "Laveur de vitres en polo bleu marine passant la raclette sur la vitrine d'une boutique parisienne"),
     "/nettoyage-vitres-particuliers": (2, "Salon lumineux avec de grandes baies vitrées coulissantes ouvertes sur le jardin, vitres propres"),
-    "/nettoyage-vitres-professionnels": (3, "Nettoyage de vitres d'une devanture de commerce dans une rue d'immeubles haussmanniens"),
+    "/nettoyage-vitres-professionnels": (3, "Laveur de vitres nettoyant à la raclette les grandes baies vitrées du rez-de-chaussée d'un immeuble professionnel"),
     "/nettoyage-vitres-seine-et-marne": (4, "Laveur de vitres nettoyant la véranda d'une maison avec jardin, en Seine-et-Marne"),
     "/nettoyage-vitres-paris": (5, "Hautes fenêtres d'un immeuble haussmannien à balcon en fer forgé, vitres nettes, à Paris"),
     "/nettoyage-vitres-yvelines": (6, "Maison ancienne en pierre aux fenêtres en bois à petits carreaux, dans les Yvelines"),
