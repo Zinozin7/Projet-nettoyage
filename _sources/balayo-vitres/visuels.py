@@ -37,7 +37,7 @@ PAGES = {
     "/nettoyage-vitres-professionnels": (3, "Laveur de vitres nettoyant à la raclette les grandes baies vitrées du rez-de-chaussée d'un immeuble professionnel"),
     "/nettoyage-vitres-seine-et-marne": (4, "Laveur de vitres nettoyant la véranda d'une maison avec jardin, en Seine-et-Marne"),
     "/nettoyage-vitres-paris": (5, "Laveur de vitres nettoyant à la raclette la vitrine d'une boutique dans une rue haussmannienne de Paris"),
-    "/nettoyage-vitres-yvelines": (6, "Maison ancienne en pierre aux fenêtres en bois à petits carreaux, dans les Yvelines"),
+    "/nettoyage-vitres-yvelines": (6, "Fenêtre ancienne à petits carreaux d'une maison en pierre, carreaux nettoyés à gauche et encore ternes à droite, dans les Yvelines"),
     "/nettoyage-vitres-essonne": (10, "Pavillon avec grande baie coulissante et pelouse, vitres propres, dans l'Essonne"),
     "/nettoyage-vitres-hauts-de-seine": (11, "Laveur de vitres utilisant une perche télescopique sur la façade vitrée d'un immeuble de bureaux, dans les Hauts-de-Seine"),
     "/nettoyage-vitres-seine-saint-denis": (10, "Maison de banlieue et sa baie vitrée coulissante après nettoyage, en Seine-Saint-Denis"),
@@ -49,7 +49,7 @@ PAGES = {
     "/nettoyage-vitres-marne-la-vallee": (7, "Hall d'entreprise entièrement vitré, entretenu en contrat régulier à Marne-la-Vallée"),
     "/nettoyage-vitres-vincennes": (8, "Fenêtre et garde-corps vitré d'un appartement donnant sur les arbres, à Vincennes"),
     "/nettoyage-vitres-creteil": (8, "Balcon vitré d'un appartement avec vue sur le lac, à Créteil"),
-    "/nettoyage-vitres-saint-maur-des-fosses": (6, "Maison de maître aux fenêtres à petits carreaux, à Saint-Maur-des-Fossés"),
+    "/nettoyage-vitres-saint-maur-des-fosses": (6, "Fenêtre à petits carreaux et volets en bois d'une maison ancienne, avant et après nettoyage, à Saint-Maur-des-Fossés"),
     "/nettoyage-vitres-noisy-le-grand": (9, "Immeuble d'habitation très vitré avec baies et balcons, à Noisy-le-Grand"),
 }
 
