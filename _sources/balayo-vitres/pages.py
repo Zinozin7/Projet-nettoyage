@@ -519,9 +519,7 @@ def mentions():
       <h2>Propriété intellectuelle</h2>
       <p>L'ensemble des contenus présents sur ce site (textes, mises en page, éléments graphiques, photographies) est la propriété de Balayo, sauf mention contraire. Toute reproduction, totale ou partielle, sans autorisation préalable est interdite.</p>
       <h2>Données personnelles</h2>
-      <p>Les informations transmises via le formulaire de contact sont utilisées uniquement pour répondre à votre demande de devis ou de renseignement. Pour en savoir plus, consultez notre <a href="/politique-de-confidentialite" class="text-link">politique de confidentialité</a>.</p>
-      <h2>Autre site de l'entreprise</h2>
-      <p>Balayo édite également le site <a href="https://nettoyage-94.fr" class="text-link">nettoyage-94.fr</a>, consacré à ses autres prestations de nettoyage (canapés, tapis, fins de chantier).</p>""",
+      <p>Les informations transmises via le formulaire de contact sont utilisées uniquement pour répondre à votre demande de devis ou de renseignement. Pour en savoir plus, consultez notre <a href="/politique-de-confidentialite" class="text-link">politique de confidentialité</a>.</p>""",
           "Mentions légales de balayo-vitres.fr : éditeur Balayo (Flow Digital Resell, SASU), siège à Lagny-sur-Marne, hébergement et propriété intellectuelle.")
 
 

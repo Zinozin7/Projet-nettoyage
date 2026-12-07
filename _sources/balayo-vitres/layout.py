@@ -179,7 +179,6 @@ def business_schema(area=None):
             "addressCountry": "FR",
         },
         "areaServed": area or ["Île-de-France"],
-        "sameAs": ["https://nettoyage-94.fr"],
     }
 
 
@@ -279,7 +278,6 @@ def footer():
       <div class="footer-brand">
         <a href="/" class="logo">Balayo&nbsp;<span>Vitres</span></a>
         <p>Nettoyage de vitres pour les particuliers et les professionnels en Île-de-France. Fenêtres, baies vitrées, vérandas, vitrines et bureaux.</p>
-        <p style="margin-top:12px;">Balayo propose aussi d'autres prestations de nettoyage (canapés, tapis, fins de chantier), présentées sur <a href="https://nettoyage-94.fr" class="text-link" style="color:#fff;">nettoyage-94.fr</a>.</p>
       </div>
       <div>
         <h4>Nos services</h4>

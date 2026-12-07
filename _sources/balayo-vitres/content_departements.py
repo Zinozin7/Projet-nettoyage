@@ -493,8 +493,8 @@ VAL_DE_MARNE = {
     "faq": [
         ("Pourquoi mes vitres se salissent-elles si vite près de la Marne ?",
          "L'humidité de la rivière et les brumes du matin déposent un voile qui retient la poussière. Dans les communes des bords de Marne, un passage tous les trois ou quatre mois garde des vitres claires toute l'année."),
-        ("Balayo propose-t-il d'autres nettoyages dans le Val-de-Marne ?",
-         "Oui. Pour le nettoyage de canapés, tapis, matelas ou après travaux dans le Val-de-Marne, rendez-vous sur notre site généraliste nettoyage-94.fr. Ce site-ci est consacré au nettoyage de vitres."),
+        ("À quelle période prévoir un nettoyage de vitres dans le Val-de-Marne ?",
+         "Le printemps, après les pollens, et l'automne, avant l'hiver, sont les deux moments les plus demandés. Près du bois de Vincennes ou des bords de Marne, un passage supplémentaire en été garde des vitres nettes."),
         ("Nettoyez-vous l'extérieur des vitres en étage ?",
          "Oui, lorsque les fenêtres s'ouvrent et permettent d'atteindre la face extérieure depuis l'intérieur, ou depuis un balcon. Pour les vitres fixes ou difficiles d'accès, nous étudions la configuration au cas par cas lors du devis."),
     ],
