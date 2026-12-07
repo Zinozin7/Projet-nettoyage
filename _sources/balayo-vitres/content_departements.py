@@ -58,7 +58,7 @@ SEINE_ET_MARNE = {
         ["Vitrines et portes d'entrée", "Bureaux, accueils et cloisons vitrées", "Fréquence définie ensemble sur devis"],
     ),
 
-    "villes_titre": "Nos pages villes en Seine-et-Marne",
+    "villes_titre": "Votre laveur de vitres en Seine-et-Marne, ville par ville",
     "villes_intro": "Pour chaque secteur, une page dédiée détaille les bâtiments, les quartiers et les situations que nous rencontrons sur place.",
     "villes": [
         {"slug": "lagny-sur-marne", "nom": "Lagny-sur-Marne", "badge": "Notre siège · 77400", "carte_titre": "Nettoyage de vitres à Lagny-sur-Marne", "carte_texte": "Centre ancien, bords de Marne et quartiers pavillonnaires, au plus près de notre siège."},
@@ -136,7 +136,7 @@ PARIS = {
         "Boutiques, restaurants, agences, cabinets et bureaux parisiens : passage ponctuel ou entretien régulier de vos vitrines et vitrages intérieurs, avec facture.",
         ["Vitrines et portes d'entrée", "Cloisons vitrées et salles de réunion", "Fréquence fixée ensemble sur devis"],
     ),
-    "villes_titre": "Nous intervenons dans tout Paris",
+    "villes_titre": "Votre laveur de vitres dans tout Paris",
     "villes_intro": "Rive droite comme rive gauche, du centre aux arrondissements périphériques :",
     "villes": [],
     "autres_communes": ["1er au 4e arrondissement", "5e et 6e", "7e et 8e", "9e et 10e", "11e et 12e", "13e et 14e", "15e et 16e", "17e et 18e", "19e et 20e"],
@@ -171,7 +171,7 @@ YVELINES = {
     "presence_titre": "Un nettoyage de vitres attentif aux maisons de caractère",
     "presence": [
         "Les Yvelines comptent une part importante de maisons anciennes et de demeures bourgeoises, notamment autour de Versailles, du Chesnay-Rocquencourt et de Saint-Germain-en-Laye. Leurs fenêtres à petits bois, leurs portes-fenêtres sur jardin et leurs vérandas demandent du temps et de la méthode : on y travaille carreau par carreau.",
-        "Le département accueille aussi de grands pôles d'emploi, comme Saint-Quentin-en-Yvelines et ses parcs d'activités, ou la vallée de la Seine autour de Poissy. Nous y entretenons les vitrines, les halls d'accueil et les bureaux, sur des créneaux convenus avec les entreprises.",
+        "Le département accueille aussi de grands pôles d'emploi, comme Saint-Quentin-en-Yvelines et ses parcs d'activités, ou la vallée de la Seine autour de Poissy. Nous y assurons le lavage de vitres des vitrines, des halls d'accueil et des bureaux, sur des créneaux convenus avec les entreprises.",
     ],
     "presence_points": [
         "Versailles, Le Chesnay-Rocquencourt et Saint-Germain-en-Laye",
@@ -206,7 +206,7 @@ YVELINES = {
         "Commerces de centre-ville, agences, cabinets et bureaux des parcs d'activités : un entretien ponctuel ou régulier, avec facture.",
         ["Vitrines et halls d'accueil", "Bureaux et cloisons vitrées", "Fréquence fixée ensemble sur devis"],
     ),
-    "villes_titre": "Les communes où nous intervenons dans les Yvelines",
+    "villes_titre": "Votre laveur de vitres dans les Yvelines",
     "villes_intro": "Nous intervenons notamment dans les communes suivantes :",
     "villes": [],
     "autres_communes": ["Versailles", "Le Chesnay-Rocquencourt", "Saint-Germain-en-Laye", "Le Pecq", "Maisons-Laffitte", "Poissy", "Conflans-Sainte-Honorine", "Montigny-le-Bretonneux", "Guyancourt", "Vélizy-Villacoublay", "Rambouillet", "Mantes-la-Jolie"],
@@ -239,7 +239,7 @@ ESSONNE = {
     "presence_titre": "Un nettoyage de vitres entre quartiers pavillonnaires et pôles d'activité",
     "presence": [
         "L'Essonne est un département de pavillons : à Savigny-sur-Orge, Sainte-Geneviève-des-Bois, Brunoy ou Palaiseau, une grande partie de nos demandes concerne des maisons avec jardin, des baies coulissantes et des vérandas.",
-        "C'est aussi un département de grands sites d'activité : Massy et son quartier d'affaires, le parc de Courtabœuf aux Ulis, Évry-Courcouronnes, et le plateau de Saclay avec ses écoles, laboratoires et centres de recherche. Leurs bâtiments récents ont de grandes surfaces vitrées, qui demandent un entretien régulier.",
+        "C'est aussi un département de grands sites d'activité : Massy et son quartier d'affaires, le parc de Courtabœuf aux Ulis, Évry-Courcouronnes, et le plateau de Saclay avec ses écoles, laboratoires et centres de recherche. Leurs bâtiments récents ont de grandes surfaces vitrées, pour lesquelles un lavage de vitres régulier est indispensable.",
     ],
     "presence_points": [
         "Évry-Courcouronnes, Corbeil-Essonnes et la vallée de la Seine",
@@ -274,7 +274,7 @@ ESSONNE = {
         "Bureaux, commerces, sites d'activité et établissements d'enseignement : entretien ponctuel ou contrat régulier, avec facture.",
         ["Halls et façades vitrées accessibles", "Bureaux et salles de réunion", "Fréquence fixée ensemble sur devis"],
     ),
-    "villes_titre": "Les communes où nous intervenons dans l'Essonne",
+    "villes_titre": "Votre laveur de vitres dans l'Essonne",
     "villes_intro": "Nous intervenons notamment dans les communes suivantes :",
     "villes": [],
     "autres_communes": ["Évry-Courcouronnes", "Corbeil-Essonnes", "Massy", "Palaiseau", "Orsay", "Les Ulis", "Savigny-sur-Orge", "Sainte-Geneviève-des-Bois", "Viry-Châtillon", "Brunoy", "Yerres", "Draveil"],
@@ -306,7 +306,7 @@ HAUTS_DE_SEINE = {
     "presence_eyebrow": "Notre présence dans les Hauts-de-Seine",
     "presence_titre": "Un nettoyage de vitres pour le premier pôle tertiaire d'Île-de-France",
     "presence": [
-        "Les Hauts-de-Seine concentrent une grande partie des bureaux d'Île-de-France : La Défense, mais aussi Issy-les-Moulineaux, Boulogne-Billancourt, Rueil-Malmaison ou Levallois-Perret. Halls d'accueil, salles de réunion, cloisons vitrées et rez-de-chaussée commerciaux y sont nombreux, et leur propreté fait partie de l'image de l'entreprise.",
+        "Les Hauts-de-Seine concentrent une grande partie des bureaux d'Île-de-France : La Défense, mais aussi Issy-les-Moulineaux, Boulogne-Billancourt, Rueil-Malmaison ou Levallois-Perret. Halls d'accueil, salles de réunion, cloisons vitrées et rez-de-chaussée commerciaux y sont nombreux : leur lavage de vitres fait partie de l'image de l'entreprise.",
         "Le département compte aussi de nombreux logements haut de gamme, à Neuilly-sur-Seine, Saint-Cloud ou Sceaux : grands appartements, baies vitrées, vérandas et maisons avec jardin, pour lesquels nous intervenons chez les particuliers.",
     ],
     "presence_points": [
@@ -342,7 +342,7 @@ HAUTS_DE_SEINE = {
         "Entreprises, commerces, cabinets et sièges sociaux : entretien régulier de vos halls, vitrines et vitrages intérieurs, avec facture.",
         ["Halls d'accueil et portes d'entrée", "Bureaux et salles de réunion", "Fréquence fixée ensemble sur devis"],
     ),
-    "villes_titre": "Les communes où nous intervenons dans les Hauts-de-Seine",
+    "villes_titre": "Votre laveur de vitres dans les Hauts-de-Seine",
     "villes_intro": "Nous intervenons notamment dans les communes suivantes :",
     "villes": [],
     "autres_communes": ["Boulogne-Billancourt", "Issy-les-Moulineaux", "Levallois-Perret", "Neuilly-sur-Seine", "Courbevoie", "Puteaux", "Nanterre", "Rueil-Malmaison", "Saint-Cloud", "Clichy", "Montrouge", "Sceaux"],
@@ -405,12 +405,12 @@ SEINE_SAINT_DENIS = {
     ],
     "public_titre": "Un nettoyage de vitres adapté à votre situation en Seine-Saint-Denis",
     "public": (
-        "Pavillon, maison avec véranda ou appartement : nous nettoyons vos vitres à l'intérieur et à l'extérieur, avec les cadres, les rebords et les rails.",
+        "Pavillon, maison avec véranda ou appartement : nous nettoyons vos vitres sans traces, à l'intérieur et à l'extérieur, avec les cadres, les rebords et les rails.",
         ["Fenêtres et baies vitrées", "Vérandas et portes vitrées", "Passage ponctuel ou plusieurs fois par an"],
         "Bureaux, commerces, syndics et bailleurs : entretien ponctuel ou régulier de vos vitrages, avec facture.",
         ["Vitrines et halls d'entrée", "Parties communes de copropriétés", "Fréquence fixée ensemble sur devis"],
     ),
-    "villes_titre": "Nos pages villes en Seine-Saint-Denis",
+    "villes_titre": "Votre laveur de vitres en Seine-Saint-Denis",
     "villes_intro": "Une page dédiée détaille les bâtiments et les situations que nous rencontrons sur place.",
     "villes": [
         {"slug": "noisy-le-grand", "nom": "Noisy-le-Grand", "badge": "93160", "carte_titre": "Nettoyage de vitres à Noisy-le-Grand", "carte_texte": "Bureaux du Mont d'Est, ensembles très vitrés et pavillons des bords de Marne."},
@@ -445,7 +445,7 @@ VAL_DE_MARNE = {
     "presence_titre": "Un département où Balayo intervient au quotidien",
     "presence": [
         "Le Val-de-Marne est l'un des secteurs historiques de Balayo, qui y propose aussi d'autres prestations de nettoyage. Nous connaissons bien ses communes résidentielles de l'est parisien, de Saint-Mandé et Vincennes jusqu'à Nogent-sur-Marne et Le Perreux-sur-Marne, et ses villes plus denses comme Créteil, Vitry-sur-Seine ou Ivry-sur-Seine.",
-        "Le département suit la boucle de la Marne : maisons de maître, pavillons avec véranda et résidences en bord de rivière y sont nombreux. Plus au sud, Rungis, Orly et les pôles d'activité accueillent bureaux et commerces aux grandes surfaces vitrées.",
+        "Le département suit la boucle de la Marne : maisons de maître, pavillons avec véranda et résidences en bord de rivière y sont nombreux. Plus au sud, Rungis, Orly et les pôles d'activité accueillent bureaux et commerces aux grandes surfaces vitrées, où le lavage de vitres se fait sur contrat régulier.",
     ],
     "presence_points": [
         "Vincennes, Saint-Mandé, Fontenay-sous-Bois",
@@ -480,7 +480,7 @@ VAL_DE_MARNE = {
         "Commerces, cabinets, agences et bureaux : un entretien ponctuel ou régulier de vos vitrages, avec facture.",
         ["Vitrines et portes d'entrée", "Bureaux et cloisons vitrées", "Fréquence fixée ensemble sur devis"],
     ),
-    "villes_titre": "Nos pages villes dans le Val-de-Marne",
+    "villes_titre": "Votre laveur de vitres dans le Val-de-Marne, ville par ville",
     "villes_intro": "Pour chaque ville, une page dédiée détaille les bâtiments, les quartiers et les situations que nous rencontrons sur place.",
     "villes": [
         {"slug": "vincennes", "nom": "Vincennes", "badge": "94300", "carte_titre": "Nettoyage de vitres à Vincennes", "carte_texte": "Immeubles anciens à balcons, commerces du centre et pollen du bois."},
@@ -517,7 +517,7 @@ VAL_D_OISE = {
     "presence_titre": "Un nettoyage de vitres entre ville nouvelle et vallées résidentielles",
     "presence": [
         "Le Val-d'Oise réunit des paysages très différents : la ville nouvelle de Cergy-Pontoise, avec ses quartiers récents et ses bureaux ; la vallée de Montmorency et Enghien-les-Bains, avec leurs villas et maisons bourgeoises ; et les communes résidentielles d'Argenteuil, Ermont, Franconville ou Sarcelles.",
-        "À l'est, autour de Roissy et de Gonesse, de grands parcs d'activités accueillent bureaux, entrepôts et showrooms. Nous y intervenons pour les halls d'accueil, les vitrines et les bureaux accessibles du sol.",
+        "À l'est, autour de Roissy et de Gonesse, de grands parcs d'activités accueillent bureaux, entrepôts et showrooms. Nous y assurons le lavage de vitres des halls d'accueil, des vitrines et des bureaux accessibles du sol.",
     ],
     "presence_points": [
         "Cergy, Pontoise et l'agglomération de Cergy-Pontoise",
@@ -552,7 +552,7 @@ VAL_D_OISE = {
         "Commerces, bureaux, showrooms et sites d'activité : entretien ponctuel ou régulier de vos vitrages, avec facture.",
         ["Vitrines et halls d'accueil", "Bureaux et showrooms", "Fréquence fixée ensemble sur devis"],
     ),
-    "villes_titre": "Les communes où nous intervenons dans le Val-d'Oise",
+    "villes_titre": "Votre laveur de vitres dans le Val-d'Oise",
     "villes_intro": "Nous intervenons notamment dans les communes suivantes :",
     "villes": [],
     "autres_communes": ["Cergy", "Pontoise", "Saint-Ouen-l'Aumône", "Argenteuil", "Enghien-les-Bains", "Montmorency", "Saint-Gratien", "Ermont", "Franconville", "Sarcelles", "Gonesse", "L'Isle-Adam"],

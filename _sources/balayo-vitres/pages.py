@@ -72,6 +72,8 @@ def accueil():
          "Dans les huit départements d'Île-de-France : Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne et Val-d'Oise. Notre siège est à Lagny-sur-Marne, en Seine-et-Marne."),
         ("Nettoyez-vous l'intérieur et l'extérieur des vitres ?",
          "Oui. Nous nettoyons les deux faces de chaque vitre accessible, ainsi que les cadres, les rebords et les rails des baies coulissantes."),
+        ("Comment obtenez-vous des vitres sans traces ?",
+         "Par la méthode : dépoussiérage des cadres d'abord, puis mouilleur, raclette et microfibre propre, et enfin un contrôle de chaque vitre à contre-jour, bords compris. Les produits sont adaptés au verre et aux menuiseries."),
         ("Comment obtenir un devis ?",
          "Appelez-nous ou remplissez le formulaire de contact en indiquant votre commune, le nombre et le type de vitres et leur accès. Le devis est gratuit et sans engagement."),
         ("Intervenez-vous sur les vitres en hauteur ?",
@@ -103,7 +105,7 @@ def accueil():
 {trust_bar([("tag", "Devis gratuit", "Sans engagement"), ("pin", "Siège à Lagny-sur-Marne", "Seine-et-Marne"), ("window", "Île-de-France", "Les 8 départements"), ("users", "Particuliers &amp; pros", "Maisons, commerces, bureaux")])}
 
 {audience_block("Un nettoyage de vitres pour chaque situation",
-    "Maison, appartement ou résidence : nous nettoyons vos vitres à l'intérieur et à l'extérieur, avec les cadres, les rebords et les rails.",
+    "Maison, appartement ou résidence : nous laissons des vitres sans traces, à l'intérieur et à l'extérieur, avec les cadres, les rebords et les rails.",
     ["Fenêtres, baies vitrées et vérandas", "Fenêtres de toit accessibles", "Passage unique ou plusieurs fois par an"],
     "Commerces, bureaux, cabinets, hôtels et copropriétés : passage ponctuel ou entretien régulier, à l'heure qui convient à votre activité.",
     ["Vitrines et portes d'entrée", "Halls, bureaux et cloisons vitrées", "Fréquence fixée ensemble sur devis"])}
@@ -119,7 +121,7 @@ def accueil():
 
   <section>
     <div class="container">
-      {section_head("Pourquoi Balayo Vitres", "Une entreprise dédiée au nettoyage de vitres")}
+      {section_head("Pourquoi Balayo Vitres", "Un laveur de vitres professionnel, dédié au verre")}
       <div class="reasons-grid">
 {reasons(pourquoi)}
       </div>
@@ -183,9 +185,9 @@ def particuliers():
     <div class="container split">
       <div>
         <span class="eyebrow">Pourquoi faire appel à nous</span>
-        <h2>Des vitres claires, sans y passer votre week-end</h2>
+        <h2>Des vitres sans traces, sans y passer votre week-end</h2>
         <p>Nettoyer soi-même de grandes baies, une véranda ou des fenêtres à petits carreaux prend du temps, et le résultat déçoit souvent : traînées à contre-jour, coins oubliés, rails toujours encrassés. Sans le bon matériel, les vitres d'étage sont en plus difficiles à atteindre côté extérieur.</p>
-        <p>Nous venons avec un matériel professionnel (mouilleur, raclette, perche, microfibre) et une méthode éprouvée. Vous retrouvez des vitres sans traces et des pièces plus lumineuses, sans monter sur une chaise.</p>
+        <p>Nous venons avec un matériel professionnel (mouilleur, raclette, perche, microfibre) et une méthode éprouvée. Vous retrouvez des vitres nettes et des pièces plus lumineuses, sans monter sur une chaise.</p>
       </div>
       <div>
         {check_list(["Traînées et auréoles après un nettoyage maison", "Pollen, poussière et traces de pluie", "Rails de baies coulissantes encrassés", "Fenêtres d'étage difficiles à atteindre", "Vérandas ternies par les saisons", "Manque de temps"], kind="alert", extra_class="issue-list")}
@@ -206,7 +208,7 @@ def particuliers():
 
   <section>
     <div class="container">
-      {section_head("Le bon moment", "Quand faire nettoyer ses vitres ?")}
+      {section_head("Le bon moment", "Quand prévoir un lavage de vitres ?")}
       <div class="reasons-grid">
 {reasons(occasions)}
       </div>
@@ -284,7 +286,7 @@ def professionnels():
 
   <section>
     <div class="container">
-      {section_head("Nos clients professionnels", "Pour qui intervenons-nous ?")}
+      {section_head("Nos clients professionnels", "Un laveur de vitres pour les commerces, bureaux et copropriétés")}
       <div class="services-grid">
 {cards(clients)}
       </div>
@@ -293,7 +295,7 @@ def professionnels():
 
   <section class="section-tint">
     <div class="container">
-      {section_head("Nos formules", "Un nettoyage de vitres organisé autour de votre activité")}
+      {section_head("Nos formules", "Un lavage de vitres organisé autour de votre activité")}
       <div class="reasons-grid">
 {reasons(formules)}
       </div>
