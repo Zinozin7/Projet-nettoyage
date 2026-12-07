@@ -37,12 +37,12 @@ GLASS = ("Particuliers &amp; professionnels", "Fenêtres, baies, vitrines"), ("I
 
 
 def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=None):
-    src, w, h, alt = visuel(path, alt)
+    src, w, h, alt, large = visuel(path, alt)
+    carte = "" if large else f'\n        <div class="glass-card"><span><strong>{glass[0][0]}</strong>{glass[0][1]}</span><span><strong>{glass[1][0]}</strong>{glass[1][1]}</span></div>'
     items = "\n".join(f"          <li>{icon(i)}{t}</li>" for i, t in reassurance)
     media = f"""
-      <div class="hero-media">
-        <img src="{src}" alt="{alt}" width="{w}" height="{h}">
-        <div class="glass-card"><span><strong>{glass[0][0]}</strong>{glass[0][1]}</span><span><strong>{glass[1][0]}</strong>{glass[1][1]}</span></div>
+      <div class="hero-media{' is-wide' if large else ''}">
+        <img src="{src}" alt="{alt}" width="{w}" height="{h}">{carte}
       </div>""" if image else ""
     solo = "" if image else " hero-grid-solo"
     return f"""  <section class="hero">

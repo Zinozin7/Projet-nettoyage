@@ -22,7 +22,7 @@ FICHIERS = {
     3: "03-vitrine-boutique.jpg",
     4: "04-maison-veranda.jpg",
     5: "05-vitrine-parisienne.jpg",
-    6: "06-fenetres-petits-carreaux.jpg",
+    6: "06-avant-apres-petits-carreaux.jpg",
     7: "07-hall-bureaux-vitre.jpg",
     8: "08-balcon-garde-corps-verre.jpg",
     9: "09-residence-baies-vitrees.jpg",
@@ -37,7 +37,7 @@ PAGES = {
     "/nettoyage-vitres-professionnels": (3, "Laveur de vitres nettoyant à la raclette les grandes baies vitrées du rez-de-chaussée d'un immeuble professionnel"),
     "/nettoyage-vitres-seine-et-marne": (4, "Laveur de vitres nettoyant la véranda d'une maison avec jardin, en Seine-et-Marne"),
     "/nettoyage-vitres-paris": (5, "Laveur de vitres nettoyant à la raclette la vitrine d'une boutique dans une rue haussmannienne de Paris"),
-    "/nettoyage-vitres-yvelines": (6, "Fenêtre ancienne à petits carreaux d'une maison en pierre, carreaux nettoyés à gauche et encore ternes à droite, dans les Yvelines"),
+    "/nettoyage-vitres-yvelines": (6, "Avant et après le nettoyage des vitres d'une fenêtre ancienne à petits carreaux, maison en pierre des Yvelines"),
     "/nettoyage-vitres-essonne": (10, "Baie vitrée coulissante d'un pavillon couverte de produit de lavage avant le passage de la raclette, dans l'Essonne"),
     "/nettoyage-vitres-hauts-de-seine": (11, "Laveur de vitres utilisant une perche télescopique sur la façade vitrée d'un immeuble de bureaux, dans les Hauts-de-Seine"),
     "/nettoyage-vitres-seine-saint-denis": (3, "Laveur de vitres passant la raclette sur les vitrines du rez-de-chaussée d'un immeuble de bureaux, en Seine-Saint-Denis"),
@@ -49,20 +49,23 @@ PAGES = {
     "/nettoyage-vitres-marne-la-vallee": (7, "Hall d'entreprise aux parois vitrées du sol au plafond, avec perche télescopique et seau de lavage de vitres, à Marne-la-Vallée"),
     "/nettoyage-vitres-vincennes": (8, "Lavage de vitres d'une porte-fenêtre d'appartement avec vue sur les arbres et l'eau, à Vincennes"),
     "/nettoyage-vitres-creteil": (8, "Nettoyage à la raclette de la baie d'un appartement avec balcon vitré et vue sur le lac, à Créteil"),
-    "/nettoyage-vitres-saint-maur-des-fosses": (6, "Fenêtre à petits carreaux et volets en bois d'une maison ancienne, avant et après nettoyage, à Saint-Maur-des-Fossés"),
+    "/nettoyage-vitres-saint-maur-des-fosses": (6, "Fenêtre à petits carreaux d'une maison ancienne de Saint-Maur-des-Fossés, avant et après le lavage des vitres"),
     "/nettoyage-vitres-noisy-le-grand": (9, "Immeuble d'habitation très vitré avec baies et garde-corps en verre, nettoyage des vitres du rez-de-chaussée, à Noisy-le-Grand"),
 }
+
+# Images très larges (avant/après) : affichées en entier, sans encadré flottant.
+LARGES = {6}
 
 GENERIQUE = ("/assets/img/hero/hero-vitres.jpg", 1125, 2000)
 
 
 def visuel(path, alt_defaut):
-    """Renvoie (src, largeur, hauteur, alt) pour la page."""
+    """Renvoie (src, largeur, hauteur, alt, large) pour la page."""
     if path in PAGES:
         num, alt = PAGES[path]
         nom = FICHIERS[num]
         if os.path.exists(os.path.join(DOSSIER, nom)):
             w, h = Image.open(os.path.join(DOSSIER, nom)).size
-            return f"/assets/img/visuels/{nom}", w, h, alt
+            return f"/assets/img/visuels/{nom}", w, h, alt, num in LARGES
     src, w, h = GENERIQUE
-    return src, w, h, alt_defaut
+    return src, w, h, alt_defaut, False
