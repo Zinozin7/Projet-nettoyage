@@ -45,12 +45,12 @@ PAGES = {
     "/nettoyage-vitres-val-d-oise": (10, "Pavillon avec jardin et baie vitrée coulissante savonnée, seau et raclette posés sur la terrasse, dans le Val-d'Oise"),
     "/nettoyage-vitres-lagny-sur-marne": (4, "Nettoyage des parois vitrées d'une véranda côté jardin, à Lagny-sur-Marne"),
     "/nettoyage-vitres-torcy": (4, "Lavage de vitres d'une véranda à toit vitré dans le jardin d'une maison, à Torcy"),
-    "/nettoyage-vitres-chessy": (9, "Résidence récente avec grandes baies vitrées et balcons, à Chessy"),
+    "/nettoyage-vitres-chessy": (9, "Résidence récente aux grandes baies vitrées et balcons vitrés, laveur de vitres au rez-de-chaussée, à Chessy"),
     "/nettoyage-vitres-marne-la-vallee": (7, "Hall d'entreprise aux parois vitrées du sol au plafond, avec perche télescopique et seau de lavage de vitres, à Marne-la-Vallée"),
     "/nettoyage-vitres-vincennes": (8, "Lavage de vitres d'une porte-fenêtre d'appartement avec vue sur les arbres et l'eau, à Vincennes"),
     "/nettoyage-vitres-creteil": (8, "Nettoyage à la raclette de la baie d'un appartement avec balcon vitré et vue sur le lac, à Créteil"),
     "/nettoyage-vitres-saint-maur-des-fosses": (6, "Fenêtre à petits carreaux et volets en bois d'une maison ancienne, avant et après nettoyage, à Saint-Maur-des-Fossés"),
-    "/nettoyage-vitres-noisy-le-grand": (9, "Immeuble d'habitation très vitré avec baies et balcons, à Noisy-le-Grand"),
+    "/nettoyage-vitres-noisy-le-grand": (9, "Immeuble d'habitation très vitré avec baies et garde-corps en verre, nettoyage des vitres du rez-de-chaussée, à Noisy-le-Grand"),
 }
 
 GENERIQUE = ("/assets/img/hero/hero-vitres.jpg", 1125, 2000)
