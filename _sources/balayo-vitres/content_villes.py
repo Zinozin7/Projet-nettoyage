@@ -314,7 +314,7 @@ VINCENNES = {
         ("Comment gérez-vous le stationnement à Vincennes ?",
          "Nous organisons notre venue nous-mêmes, avec un matériel compact. Si vous disposez d'une place ou d'un parking, indiquez-le dans votre demande : cela facilite l'intervention."),
         ("Pouvez-vous nettoyer les vitres côté cour d'un immeuble ?",
-         "Oui, depuis l'intérieur de votre appartement, en ouvrant les fenêtres, ou depuis le balcon. Nous ne travaillons pas depuis l'extérieur en hauteur."),
+         "Oui, depuis l'intérieur de votre appartement, en ouvrant les fenêtres, ou depuis le balcon. Pour les vitres fixes ou difficiles d'accès en hauteur, la configuration est étudiée au cas par cas lors du devis."),
     ],
     "cta_titre": "Un devis pour vos vitres à Vincennes ?",
     "cta_texte": "Indiquez l'étage, le nombre de fenêtres et la présence d'un balcon : nous vous répondons avec un devis gratuit et sans engagement.",

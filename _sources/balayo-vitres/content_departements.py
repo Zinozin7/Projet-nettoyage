@@ -262,7 +262,7 @@ ESSONNE = {
     ],
     "acces_points": [
         "Sites d'activité et campus : accès contrôlé à préparer",
-        "Grandes façades vitrées : vitrages accessibles du sol uniquement",
+        "Grandes façades vitrées : hauteur et accès étudiés au cas par cas lors du devis",
         "Rails de baies coulissantes encrassés",
         "Vérandas exposées plein sud",
         "Hauteur et accès difficiles : étudiés au cas par cas lors du devis",
