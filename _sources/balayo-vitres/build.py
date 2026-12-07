@@ -173,7 +173,7 @@ def departement_page(d):
 {paragraphs(d['acces'])}
       </div>
       <div>
-        {check_list(d['acces_points'], kind="alert", extra_class="issue-list")}
+        {check_list(d['acces_points'], kind="sparkle", extra_class="issue-list")}
       </div>
     </div>
   </section>

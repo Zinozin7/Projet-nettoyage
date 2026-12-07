@@ -1341,7 +1341,7 @@ button:focus-visible {
 }
 
 .issue-list li .icon {
-  color: #c2451c;
+  color: var(--primary);
 }
 
 .text-link {
@@ -1705,7 +1705,7 @@ h3 { font-weight: 700; }
 .service-card:hover::after { left: 130%; }
 .service-card .icon-wrap, .reason-card .icon-wrap { background: var(--sky-soft); color: var(--sky-dark); }
 .check-list .icon { color: var(--sky); }
-.issue-list .icon { color: #e08a1e; }
+.issue-list .icon { color: var(--sky); }
 .step-number { background: var(--sky); }
 
 /* Cartes de bâtiments */

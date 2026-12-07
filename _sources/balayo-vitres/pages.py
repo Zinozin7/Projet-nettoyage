@@ -190,7 +190,7 @@ def particuliers():
         <p>Nous venons avec un matériel professionnel (mouilleur, raclette, perche, microfibre) et une méthode éprouvée. Vous retrouvez des vitres nettes et des pièces plus lumineuses, sans monter sur une chaise.</p>
       </div>
       <div>
-        {check_list(["Traînées et auréoles après un nettoyage maison", "Pollen, poussière et traces de pluie", "Rails de baies coulissantes encrassés", "Fenêtres d'étage difficiles à atteindre", "Vérandas ternies par les saisons", "Manque de temps"], kind="alert", extra_class="issue-list")}
+        {check_list(["Traînées et auréoles après un nettoyage maison", "Pollen, poussière et traces de pluie", "Rails de baies coulissantes encrassés", "Fenêtres d'étage difficiles à atteindre", "Vérandas ternies par les saisons", "Manque de temps"], kind="sparkle", extra_class="issue-list")}
       </div>
     </div>
   </section>
@@ -279,7 +279,7 @@ def professionnels():
         <p>Nous organisons l'entretien de vos vitres pour qu'il se fasse sans y penser : un créneau fixe, un passage rapide et une facture claire. Vous gardez des vitrages nets toute l'année, sans mobiliser vos équipes.</p>
       </div>
       <div>
-        {check_list(["Vitrines exposées à la pollution et aux passants", "Traces de doigts sur les portes d'entrée", "Halls et sas très fréquentés", "Cloisons vitrées marquées dans les bureaux", "Pas de temps à y consacrer en interne"], kind="alert", extra_class="issue-list")}
+        {check_list(["Vitrines exposées à la pollution et aux passants", "Traces de doigts sur les portes d'entrée", "Halls et sas très fréquentés", "Cloisons vitrées marquées dans les bureaux", "Pas de temps à y consacrer en interne"], kind="sparkle", extra_class="issue-list")}
       </div>
     </div>
   </section>
