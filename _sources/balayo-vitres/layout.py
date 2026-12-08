@@ -166,7 +166,6 @@ def business_schema(area=None):
         "name": BRAND,
         "description": "Nettoyage de vitres pour particuliers et professionnels en Île-de-France.",
         "telephone": PHONE_INTL,
-        "email": EMAIL,
         "url": SITE,
         "image": SITE + "/assets/img/hero/hero-vitres.jpg",
         "logo": SITE + "/assets/img/logo-balayo.jpg",

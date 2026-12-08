@@ -402,7 +402,6 @@ def contact():
         <h2>Nos coordonnées</h2>
         <ul class="check-list" style="margin-top:24px;">
           <li>{icon("phone")}<a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a></li>
-          <li>{icon("file")}<a href="mailto:{EMAIL}" class="text-link">{EMAIL}</a></li>
           <li>{icon("pin")}<span>Siège : 28 avenue de la Victoire, 77400 Lagny-sur-Marne</span></li>
           <li>{icon("window")}<span>Intervention dans toute l'Île-de-France</span></li>
         </ul>
@@ -539,7 +538,7 @@ def confidentialite():
       <h2>Destinataires des données</h2>
       <p>Vos données sont destinées à Balayo et ne sont ni vendues ni transmises à des tiers à des fins commerciales.</p>
       <h2>Vos droits</h2>
-      <p>Conformément à la réglementation en vigueur, vous disposez d'un droit d'accès, de rectification et de suppression de vos données personnelles. Pour exercer ces droits, contactez-nous au <a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a> ou à <a href="mailto:{EMAIL}" class="text-link">{EMAIL}</a>.</p>
+      <p>Conformément à la réglementation en vigueur, vous disposez d'un droit d'accès, de rectification et de suppression de vos données personnelles. Pour exercer ces droits, contactez-nous au <a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a>, via notre <a href="/contact" class="text-link">formulaire de contact</a> ou par courrier à l'adresse du siège.</p>
       <h2>Cookies</h2>
       <p>Ce site utilise uniquement des cookies techniques, nécessaires à son bon fonctionnement (affichage des pages, police de caractères, envoi du formulaire). Ces cookies ne nécessitent pas votre consentement.</p>
       <p>Si des outils de mesure d'audience ou de publicité venaient à être ajoutés, ils ne seraient activés qu'après recueil de votre consentement, via un bandeau vous permettant de les accepter ou de les refuser. Cette page serait alors mise à jour.</p>""",
