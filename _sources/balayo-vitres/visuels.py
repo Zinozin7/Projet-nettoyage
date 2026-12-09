@@ -56,7 +56,7 @@ PAGES = {
 # Images très larges (avant/après) : affichées en entier, sans encadré flottant.
 LARGES = {6}
 
-GENERIQUE = ("/assets/img/hero/hero-vitres.jpg", 1125, 2000)
+GENERIQUE = ("/assets/img/hero/hero-vitres.jpg", 844, 1500)
 
 
 def visuel(path, alt_defaut):

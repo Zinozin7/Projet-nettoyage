@@ -66,90 +66,106 @@ def trust_bar(items):
 
 
 # ------------------------------------------------------------------ accueil
+PRIX_MIN = "45 €"
+PRIX_MIN_AI = "22,50 €"
+
+
+def stars():
+    return '<span class="note-stars" aria-hidden="true">★★★★★</span>'
+
+
 def accueil():
     faq = [
+        ("Comment fonctionne l'avance immédiate ?",
+         "Après l'intervention, la demande de paiement arrive sur votre espace en ligne de l'Urssaf. Vous la validez et seuls 50 % du montant sont prélevés : le crédit d'impôt est déduit tout de suite, au lieu d'être remboursé l'année suivante. Le service est gratuit et réservé aux particuliers, pour des vitres nettoyées à leur domicile."),
         ("Dans quels départements intervenez-vous ?",
-         "Dans les huit départements d'Île-de-France : Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne et Val-d'Oise. Notre siège est à Lagny-sur-Marne, en Seine-et-Marne."),
-        ("Nettoyez-vous l'intérieur et l'extérieur des vitres ?",
-         "Oui. Nous nettoyons les deux faces de chaque vitre accessible, ainsi que les cadres, les rebords et les rails des baies coulissantes."),
-        ("Comment obtenez-vous des vitres sans traces ?",
-         "Par la méthode : dépoussiérage des cadres d'abord, puis mouilleur, raclette et microfibre propre, et enfin un contrôle de chaque vitre à contre-jour, bords compris. Les produits sont adaptés au verre et aux menuiseries."),
-        ("Comment obtenir un devis ?",
-         "Appelez-nous ou remplissez le formulaire de contact en indiquant votre commune, le nombre et le type de vitres et leur accès. Le devis est gratuit et sans engagement."),
-        ("Intervenez-vous sur les vitres en hauteur ?",
-         "Oui, selon la configuration. Les vitres accessibles depuis le sol, l'intérieur, un balcon ou un escabeau sont traitées couramment. Pour les vitres en hauteur, les accès difficiles ou les vitrages complexes, nous étudions chaque situation au cas par cas lors du devis."),
-        ("Proposez-vous des passages réguliers ?",
-         "Oui, pour les particuliers (deux à quatre fois par an, par exemple) comme pour les professionnels (chaque semaine, chaque mois ou chaque trimestre). Le rythme est fixé ensemble lors du devis."),
+         "Dans les huit départements d'Île-de-France, depuis notre siège de Lagny-sur-Marne, en Seine-et-Marne."),
+        ("Les vitres en hauteur sont-elles possibles ?",
+         "Oui, selon la configuration : hauteur, accès et type de vitrage sont étudiés au cas par cas lors du devis."),
     ]
-    services = [
-        ("window", "Fenêtres et portes-fenêtres", "Fenêtres à battants, oscillo-battantes ou à petits carreaux, intérieur et extérieur, avec les cadres et les appuis."),
-        ("bay", "Baies vitrées", "Grandes baies coulissantes et galandages, rails compris, pour retrouver toute la lumière de votre pièce de vie."),
-        ("veranda", "Vérandas", "Parois vitrées, montants et rails des vérandas et jardins d'hiver ; toiture étudiée lors du devis."),
-        ("roof", "Fenêtres de toit", "Velux et fenêtres de toit qui basculent, nettoyés depuis l'intérieur sans monter sur la toiture."),
-        ("shop", "Vitrines de commerces", "Vitrines et portes d'entrée nettoyées avant l'ouverture, en passage ponctuel ou régulier."),
-        ("office", "Bureaux et halls", "Halls d'accueil, cloisons vitrées et fenêtres de bureaux, en dehors des heures de présence."),
-    ]
-    pourquoi = [
-        ("window", "Un spécialiste des vitres", "Le nettoyage de vitres est notre métier sur ce site : matériel, méthode et organisation sont pensés pour le verre."),
-        ("pin", "Toute l'Île-de-France", "Basés à Lagny-sur-Marne, nous intervenons dans les huit départements franciliens."),
-        ("tag", "Devis gratuit", "Chaque intervention commence par un devis gratuit et sans engagement, adapté à vos vitres réelles."),
-        ("users", "Particuliers et professionnels", "Une maison, un appartement, une vitrine ou un plateau de bureaux : l'organisation s'adapte."),
-        ("calendar", "Passages réguliers", "Un seul passage ou un rythme fixé à l'avance, avec facture pour les professionnels."),
-        ("shield", "Chaque configuration étudiée", "Hauteur, accès, vitrages particuliers : chaque situation est examinée lors du devis, pour intervenir en sécurité."),
-    ]
-    body = f"""{hero("Spécialiste du nettoyage de vitres en Île-de-France", "Nettoyage de vitres en Île-de-France",
-        "Fenêtres, baies vitrées, vérandas, vitrines et bureaux : Balayo Vitres intervient chez les particuliers et les professionnels dans toute l'Île-de-France, depuis son siège de Lagny-sur-Marne. Demandez votre devis gratuit.",
-        [("check", "Devis gratuit"), ("pin", "Les 8 départements"), ("users", "Particuliers &amp; professionnels")],
-        alt="Nettoyage de vitres à la raclette sur une façade par Balayo Vitres", path="/")}
+    body = f"""{hero("Nettoyage de vitres · Île-de-France", "Nettoyage de vitres en Île-de-France",
+        "Des vitres sans traces, chez vous ou dans vos locaux. Avec l'avance immédiate du crédit d'impôt, les particuliers ne paient que la moitié.",
+        [("star", "5/5 sur Google"), ("tag", f"À partir de {PRIX_MIN}"), ("check", "Devis gratuit")],
+        alt="Nettoyage de vitres à la raclette sur une façade par Balayo Vitres", path="/",
+        glass=(("★★★★★ 5/5", "Avis Google"), (f"Dès {PRIX_MIN_AI}", "avec l'avance immédiate")))}
 
-{trust_bar([("tag", "Devis gratuit", "Sans engagement"), ("pin", "Siège à Lagny-sur-Marne", "Seine-et-Marne"), ("window", "Île-de-France", "Les 8 départements"), ("users", "Particuliers &amp; pros", "Maisons, commerces, bureaux")])}
-
-{audience_block("Un nettoyage de vitres pour chaque situation",
-    "Maison, appartement ou résidence : nous laissons des vitres sans traces, à l'intérieur et à l'extérieur, avec les cadres, les rebords et les rails.",
-    ["Fenêtres, baies vitrées et vérandas", "Fenêtres de toit accessibles", "Passage unique ou plusieurs fois par an"],
-    "Commerces, bureaux, cabinets, hôtels et copropriétés : passage ponctuel ou entretien régulier, à l'heure qui convient à votre activité.",
-    ["Vitrines et portes d'entrée", "Halls, bureaux et cloisons vitrées", "Fréquence fixée ensemble sur devis"])}
-
-  <section class="section-tint">
+  <section>
     <div class="container">
-      {section_head("Nos prestations", "Toutes vos surfaces vitrées", "Du petit carreau à la grande baie, chaque vitrage a sa méthode.")}
-      <div class="services-grid">
-{cards(services)}
+      {section_head("Particuliers et professionnels", "Chez vous ou dans vos locaux")}
+      <div class="duo-grid">
+        <a class="duo-card" href="/nettoyage-vitres-particuliers">
+          <img src="/assets/img/visuels/02-baie-vitree-maison-jardin.jpg" alt="Laveur de vitres devant la baie vitrée d'une maison avec jardin" loading="lazy" width="1376" height="768">
+          <div class="duo-body">
+            <span class="duo-tag">Particuliers</span>
+            <h3>Fenêtres, baies et vérandas</h3>
+            <p>Intérieur et extérieur, cadres et rails compris.</p>
+            <span class="duo-price">Dès {PRIX_MIN_AI} après avance immédiate</span>
+          </div>
+        </a>
+        <a class="duo-card" href="/nettoyage-vitres-professionnels">
+          <img src="/assets/img/visuels/03-vitrine-boutique.jpg" alt="Laveur de vitres sur la vitrine d'un local professionnel" loading="lazy" width="1376" height="768">
+          <div class="duo-body">
+            <span class="duo-tag">Professionnels</span>
+            <h3>Vitrines, bureaux et copropriétés</h3>
+            <p>Passage ponctuel ou contrat, hors heures d'ouverture.</p>
+            <span class="duo-price">Devis sur mesure</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
 
   <section>
     <div class="container">
-      {section_head("Pourquoi Balayo Vitres", "Un laveur de vitres professionnel, dédié au verre")}
-      <div class="reasons-grid">
-{reasons(pourquoi)}
+      <div class="ai-box">
+        <div>
+          <span class="eyebrow">Avance immédiate du crédit d'impôt</span>
+          <h2>Vous ne payez que la moitié</h2>
+          <p>Balayo est déclaré service à la personne. Avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts.</p>
+          <ol class="ai-steps">
+            <li><strong>Devis et intervention</strong> chez vous</li>
+            <li><strong>Demande de paiement</strong> reçue sur votre espace Urssaf</li>
+            <li><strong>Vous validez</strong> et réglez seulement 50 %</li>
+          </ol>
+        </div>
+        <div class="ai-price">
+          <span class="ai-label">Exemple : prestation de {PRIX_MIN}</span>
+          <span class="ai-old">{PRIX_MIN}</span>
+          <span class="ai-new">{PRIX_MIN_AI}</span>
+          <span class="ai-note">réglés par vous, le reste est pris en charge par l'État</span>
+        </div>
       </div>
     </div>
   </section>
 
-{steps_block(METHODE, title="Comment se déroule le nettoyage de vos vitres", tint=True)}
+  <section class="section-tint">
+    <div class="container">
+      {section_head("Le résultat", "Des vitres sans traces, carreau par carreau")}
+      <figure class="aa-figure">
+        <img src="/assets/img/visuels/06-avant-apres-petits-carreaux.jpg" alt="Avant et après le nettoyage des vitres d'une fenêtre ancienne à petits carreaux" loading="lazy" width="1344" height="756">
+      </figure>
+    </div>
+  </section>
 
   <section>
     <div class="container">
       <div class="zone-box">
-        <h2>Nettoyage de vitres dans toute l'Île-de-France</h2>
-        <p>Notre siège est à Lagny-sur-Marne, en Seine-et-Marne. De là, nous intervenons dans les huit départements franciliens, chez les particuliers comme chez les professionnels. Vous cherchez un laveur de vitres près de chez vous ? Choisissez votre département pour voir les bâtiments, les contraintes et les communes que nous connaissons sur place.</p>
+        <h2>Toute l'Île-de-France</h2>
+        <p>Siège à Lagny-sur-Marne, intervention dans les huit départements.</p>
         <div class="city-tags">
 {dept_chips()}
         </div>
-        <p style="margin-top:22px;"><a href="/zones-d-intervention" class="btn btn-light">Toutes nos zones d'intervention</a></p>
       </div>
     </div>
   </section>
 
-{faq_block(faq, title="Questions fréquentes sur le nettoyage de vitres")}
+{faq_block(faq, title="Questions fréquentes")}
 
-{cta_final("Besoin d'un nettoyage de vitres en Île-de-France ?")}
+{cta_final("Prêt à retrouver des vitres nettes ?", f"Devis gratuit et sans engagement. {stars()} 5/5 sur Google.")}
 """
     schemas = [business_schema([d["nom"] for d in DEPTS]), service_schema("Nettoyage de vitres en Île-de-France", "Île-de-France"), faq_schema(faq)]
     write("/", page("/", "Nettoyage de vitres en Île-de-France | Balayo Vitres",
-                    "Nettoyage de vitres en Île-de-France pour particuliers et professionnels : fenêtres, baies vitrées, vérandas, vitrines, bureaux. Devis gratuit.",
+                    "Nettoyage de vitres en Île-de-France dès 45 €. Avance immédiate : les particuliers ne paient que 50 %. Noté 5/5 sur Google. Devis gratuit.",
                     body, schemas))
 
 

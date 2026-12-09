@@ -42,7 +42,7 @@ def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=N
     items = "\n".join(f"          <li>{icon(i)}{t}</li>" for i, t in reassurance)
     media = f"""
       <div class="hero-media{' is-wide' if large else ''}">
-        <img src="{src}" alt="{alt}" width="{w}" height="{h}">{carte}
+        <img src="{src}" alt="{alt}" width="{w}" height="{h}" fetchpriority="high">{carte}
       </div>""" if image else ""
     solo = "" if image else " hero-grid-solo"
     return f"""  <section class="hero">
