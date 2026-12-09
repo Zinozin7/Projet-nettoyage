@@ -84,10 +84,10 @@ def accueil():
          "Oui, selon la configuration : hauteur, accès et type de vitrage sont étudiés au cas par cas lors du devis."),
     ]
     body = f"""{hero("Nettoyage de vitres · Île-de-France", "Nettoyage de vitres en Île-de-France",
-        "Des vitres sans traces, chez vous ou dans vos locaux. Avec l'avance immédiate du crédit d'impôt, les particuliers ne paient que la moitié.",
-        [("star", "5/5 sur Google"), ("tag", f"À partir de {PRIX_MIN}"), ("check", "Devis gratuit")],
+        "Des vitres sans traces, chez vous ou dans vos locaux. Particuliers : grâce à l'avance immédiate, vous ne réglez que la moitié le jour de la prestation.",
+        [("star", "5/5 sur Google"), ("tag", "Avance immédiate : −50 %"), ("check", "Devis gratuit")],
         alt="Nettoyage de vitres à la raclette sur une façade par Balayo Vitres", path="/",
-        glass=(("★★★★★ 5/5", "Avis Google"), (f"Dès {PRIX_MIN_AI}", "avec l'avance immédiate")))}
+        glass=(("★★★★★ 5/5", "Avis Google"), (f"Dès {PRIX_MIN_AI}", "réglés le jour J")))}
 
   <section>
     <div class="container">
@@ -99,7 +99,7 @@ def accueil():
             <span class="duo-tag">Particuliers</span>
             <h3>Fenêtres, baies et vérandas</h3>
             <p>Intérieur et extérieur, cadres et rails compris.</p>
-            <span class="duo-price">Dès {PRIX_MIN_AI} après avance immédiate</span>
+            <span class="duo-price">Dès {PRIX_MIN_AI} réglés le jour J</span>
           </div>
         </a>
         <a class="duo-card" href="/nettoyage-vitres-professionnels">
@@ -127,12 +127,14 @@ def accueil():
             <li><strong>Demande de paiement</strong> reçue sur votre espace Urssaf</li>
             <li><strong>Vous validez</strong> et réglez seulement 50 %</li>
           </ol>
+          <p class="ai-alt">Vous préférez le crédit d'impôt classique ? C'est possible : vous réglez la prestation en entier et récupérez 50 % l'année suivante sur votre déclaration.</p>
         </div>
         <div class="ai-price">
-          <span class="ai-label">Exemple : prestation de {PRIX_MIN}</span>
+          <span class="ai-label">Prix de la prestation</span>
           <span class="ai-old">{PRIX_MIN}</span>
+          <span class="ai-label">Vous payez le jour J</span>
           <span class="ai-new">{PRIX_MIN_AI}</span>
-          <span class="ai-note">réglés par vous, le reste est pris en charge par l'État</span>
+          <span class="ai-note">l'autre moitié est versée par l'État via l'Urssaf</span>
         </div>
       </div>
     </div>
@@ -165,7 +167,7 @@ def accueil():
 """
     schemas = [business_schema([d["nom"] for d in DEPTS]), service_schema("Nettoyage de vitres en Île-de-France", "Île-de-France"), faq_schema(faq)]
     write("/", page("/", "Nettoyage de vitres en Île-de-France | Balayo Vitres",
-                    "Nettoyage de vitres en Île-de-France dès 45 €. Avance immédiate : les particuliers ne paient que 50 %. Noté 5/5 sur Google. Devis gratuit.",
+                    "Nettoyage de vitres en Île-de-France. Particuliers : dès 22,50 € réglés le jour J grâce à l'avance immédiate. Noté 5/5 sur Google. Devis gratuit.",
                     body, schemas))
 
 

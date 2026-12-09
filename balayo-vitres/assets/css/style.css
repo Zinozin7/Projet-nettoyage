@@ -1838,3 +1838,5 @@ h3 { font-weight: 700; }
   .duo-card::after { background: linear-gradient(180deg, rgba(7,35,64,.05) 15%, rgba(7,35,64,.92) 75%); }
   .duo-body { left: 22px; right: 22px; bottom: 22px; }
 }
+.ai-old + .ai-label { margin-top: 12px; }
+.ai-alt { margin-top: 18px; font-size: .9rem; color: rgba(255,255,255,.72); }
