@@ -1840,3 +1840,55 @@ h3 { font-weight: 700; }
 }
 .ai-old + .ai-label { margin-top: 12px; }
 .ai-alt { margin-top: 18px; font-size: .9rem; color: rgba(255,255,255,.72); }
+
+/* ===== Palette du logo Balayo : bleu marine, bleu roi, vert feuille ===== */
+:root {
+  --navy: #0b2a5b;
+  --navy-dark: #071c40;
+  --title: #0b2a5b;
+  --text: #1b2f4f;
+  --muted: #4f6383;
+  --primary: #0a68c3;
+  --primary-dark: #0852a0;
+  --sky: #0a68c3;
+  --sky-dark: #0852a0;
+  --sky-soft: rgba(10, 104, 195, 0.09);
+  --ice: #8ec2f2;
+  --leaf: #6fae2f;
+  --leaf-dark: #4f8a1c;
+  --leaf-light: #a6d86f;
+  --leaf-soft: rgba(111, 174, 47, 0.12);
+  --bg-soft: #f4f8fd;
+  --bg-tint: rgba(10, 104, 195, 0.07);
+  --border: rgba(11, 42, 91, 0.10);
+}
+.btn-primary { box-shadow: 0 10px 24px rgba(10, 104, 195, 0.28); }
+.nav-link { color: #23436f; }
+.header-phone { border-color: rgba(10, 104, 195, 0.35); }
+.hero {
+  background:
+    radial-gradient(900px 500px at 92% -10%, #d3e5fa 0%, transparent 60%),
+    radial-gradient(700px 400px at -10% 110%, rgba(111, 174, 47, 0.10) 0%, transparent 60%),
+    #f7fafe;
+}
+.section-tint { background: linear-gradient(180deg, #f4f8fd 0%, #eef4fb 100%); }
+.cross-link-box { background: rgba(10, 104, 195, 0.05); }
+.logo .logo-name small, .logo .logo-name span { color: var(--leaf); }
+.footer-brand .logo span { color: var(--leaf-light); }
+/* le vert signale ce qui est acquis : coches, économies */
+.check-list .icon, .hero-reassurance .icon { color: var(--leaf); }
+.audience-card.is-pro .check-list .icon { color: var(--leaf-light); }
+.duo-tag { color: var(--leaf-light); }
+.ai-box { background: linear-gradient(135deg, var(--navy) 0%, #0a3f86 100%); }
+.ai-new { color: var(--leaf-light); }
+.ai-box .eyebrow { color: var(--ice); }
+.audience-card.is-pro {
+  background: radial-gradient(500px 260px at 100% 0%, rgba(10, 104, 195, 0.45), transparent 70%), var(--navy);
+}
+.zone-box, .cta-final {
+  background:
+    radial-gradient(700px 320px at 100% 0%, rgba(10, 104, 195, 0.45), transparent 70%),
+    radial-gradient(500px 260px at 0% 100%, rgba(111, 174, 47, 0.16), transparent 70%),
+    linear-gradient(135deg, var(--navy), var(--navy-dark));
+}
+.form-success { background: #eaf2fc; border-color: #c4dbf5; color: #0852a0; }
