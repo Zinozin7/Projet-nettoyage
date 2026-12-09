@@ -32,7 +32,7 @@ FICHIERS = {
 
 # chemin de la page -> (numéro du visuel, texte alternatif propre à la page)
 PAGES = {
-    "/": (1, "Laveur de vitres en polo bleu marine passant la raclette sur la vitrine d'une boutique parisienne"),
+    "/": (8, "Raclette passée sur une vitre de balcon donnant sur la rivière, résultat net et sans traces"),
     "/nettoyage-vitres-particuliers": (2, "Laveur de vitres nettoyant à la raclette la baie vitrée coulissante d'une maison avec jardin fleuri"),
     "/nettoyage-vitres-professionnels": (3, "Laveur de vitres nettoyant à la raclette les grandes baies vitrées du rez-de-chaussée d'un immeuble professionnel"),
     "/nettoyage-vitres-seine-et-marne": (4, "Laveur de vitres nettoyant la véranda d'une maison avec jardin, en Seine-et-Marne"),
