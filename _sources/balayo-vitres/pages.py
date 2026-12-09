@@ -85,9 +85,9 @@ def accueil():
     ]
     body = f"""{hero("Nettoyage de vitres · Île-de-France", "Nettoyage de vitres en Île-de-France",
         "Des vitres sans traces, chez vous ou dans vos locaux. Particuliers : avec l'avance immédiate, vous ne payez que la moitié.",
-        [("star", "5/5 sur Google"), ("tag", "Avance immédiate : −50 %"), ("check", "Devis gratuit")],
+        [("star", "5/5 sur Google"), ("tag", "Particuliers : −50 % avec l'avance immédiate"), ("check", "Devis gratuit")],
         alt="Nettoyage de vitres à la raclette sur une façade par Balayo Vitres", path="/",
-        glass=(("★★★★★ 5/5", "Avis Google"), (f"Dès {PRIX_MIN_AI}", "avec l'avance immédiate")))}
+        glass=(("★★★★★ 5/5", "Avis Google"), (f"Particuliers : dès {PRIX_MIN_AI}", "avec l'avance immédiate")))}
 
   <section>
     <div class="container">
@@ -213,6 +213,8 @@ def professionnels():
          "Oui. Nous définissons ensemble les surfaces à traiter et la fréquence (chaque semaine, tous les quinze jours, chaque mois ou chaque trimestre). Le devis détaille le contenu de chaque passage."),
         ("Pouvez-vous intervenir en dehors de nos heures d'ouverture ?",
          "Oui : tôt le matin avant l'ouverture, en fin de journée ou le week-end selon vos contraintes et le règlement de votre immeuble."),
+        ("Les entreprises ont-elles droit au crédit d'impôt ?",
+         "Non. Le crédit d'impôt de 50 % et l'avance immédiate sont réservés aux particuliers, pour des vitres nettoyées à leur domicile. Les professionnels reçoivent une facture pour chaque intervention ou pour chaque période de contrat."),
         ("Intervenez-vous sur les façades vitrées en hauteur ?",
          "Les vitrages accessibles depuis le sol, l'intérieur, les terrasses et les balcons sont traités en entretien courant. Pour les façades en hauteur et les vitrages complexes, la configuration est étudiée au cas par cas lors du devis."),
     ]

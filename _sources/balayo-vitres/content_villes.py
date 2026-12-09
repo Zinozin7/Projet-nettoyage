@@ -203,6 +203,7 @@ MARNE_LA_VALLEE = {
     "dept_dans": "en Seine-et-Marne",
     "title": "Vitres de bureaux et commerces à Marne-la-Vallée | Balayo Vitres",
     "description": "Nettoyage de vitres pour les entreprises de Marne-la-Vallée : bureaux, parcs d'activités, Cité Descartes, showrooms. Contrats réguliers, devis gratuit.",
+    "pro": True,
     "eyebrow": "Marne-la-Vallée · pôle économique",
     "h1": "Nettoyage de vitres pour les entreprises de Marne-la-Vallée",
     "lead": "Bureaux, showrooms, campus et commerces : nous entretenons les vitres des entreprises de Marne-la-Vallée, en passage ponctuel ou en contrat régulier, depuis notre siège de Lagny-sur-Marne. Devis gratuit.",

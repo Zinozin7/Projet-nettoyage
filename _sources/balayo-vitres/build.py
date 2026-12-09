@@ -33,13 +33,14 @@ def h1_html(h1):
     return f"{m.group(1)} <b>{m.group(2)}</b>" if m else h1
 
 
-GLASS = ("★★★★★ 5/5", "Avis Google"), ("Dès 45 €", "avec l'avance immédiate")
+GLASS = ("★★★★★ 5/5", "Avis Google"), ("Particuliers : dès 45 €", "avec l'avance immédiate")
+GLASS_PRO = ("★★★★★ 5/5", "Avis Google"), ("Ponctuel ou contrat", "devis sur mesure")
 PRIX_PLEIN = "90 €"
 PRIX_AI = "45 €"
-OFFRE = [("star", "5/5 sur Google"), ("tag", "Avance immédiate : −50 %")]
+OFFRE = [("star", "5/5 sur Google"), ("tag", "Particuliers : −50 % avec l'avance immédiate")]
 
 
-COURT = "Balayo est déclaré service à la personne : avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement."
+COURT = "Balayo est déclaré service à la personne : pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement."
 
 
 def reassurance_locale(items):
@@ -48,7 +49,7 @@ def reassurance_locale(items):
 
 
 def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=True):
-    texte = texte or "Balayo est déclaré service à la personne. Avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts."
+    texte = texte or "Balayo est déclaré service à la personne. Pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts."
     ol = """
           <ol class="ai-steps">
             <li><strong>Devis et intervention</strong> chez vous</li>
@@ -61,7 +62,7 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
     <div class="container">
       <div class="ai-box">
         <div>
-          <span class="eyebrow">Avance immédiate du crédit d'impôt</span>
+          <span class="eyebrow">Particuliers · avance immédiate du crédit d'impôt</span>
           <h2>{titre}</h2>
           <p>{texte}</p>{ol}{alt_p}
         </div>
@@ -71,6 +72,7 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
           <span class="ai-label">Vous payez</span>
           <span class="ai-new">{PRIX_AI}</span>
           <span class="ai-note">l'autre moitié est versée par l'État via l'Urssaf</span>
+          <span class="ai-note">Réservé aux particuliers, vitres nettoyées à domicile</span>
         </div>
       </div>
     </div>
@@ -241,7 +243,7 @@ def ville_page(v):
     liens = "".join(f' <a href="/nettoyage-vitres-{slug}" class="btn btn-outline" style="color:#fff;background:transparent;border-color:rgba(255,255,255,.4);margin-left:8px;">{label}</a>' for label, slug in v.get("liens", []))
 
     body = f"""{breadcrumb_html(crumbs)}
-{hero(v['eyebrow'], v['h1'], v['lead'], reassurance_locale(v['reassurance']), alt=v['alt'], path=path)}
+{hero(v['eyebrow'], v['h1'], v['lead'], v['reassurance'][:2] + [OFFRE[0]] if v.get('pro') else reassurance_locale(v['reassurance']), alt=v['alt'], path=path, glass=GLASS_PRO if v.get('pro') else GLASS)}
 
   <section class="section-tint">
     <div class="container split">
@@ -257,7 +259,7 @@ def ville_page(v):
     </div>
   </section>
 
-{ai_box(f"Particuliers à {v['nom']} : vous ne payez que la moitié", COURT, etapes=False, alt=False)}
+{'' if v.get('pro') else ai_box(f"Particuliers à {v['nom']} : vous ne payez que la moitié", COURT, etapes=False, alt=False)}
 
   <section>
     <div class="container">
