@@ -103,7 +103,7 @@ def accueil():
           </div>
         </a>
         <a class="duo-card" href="/nettoyage-vitres-professionnels">
-          <img src="/assets/img/visuels/03-vitrine-boutique.jpg" alt="Laveur de vitres sur la vitrine d'un local professionnel" loading="lazy" width="1376" height="768">
+          <img src="/assets/img/visuels/11-perche-facade-bureaux.jpg" alt="Laveur de vitres utilisant une perche télescopique sur la façade vitrée d'un immeuble de bureaux" loading="lazy" width="1376" height="768">
           <div class="duo-body">
             <span class="duo-tag">Professionnels</span>
             <h3>Vitrines, bureaux et copropriétés</h3>
