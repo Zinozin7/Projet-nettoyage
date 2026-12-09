@@ -6,7 +6,7 @@ from layout import (
     SITE, PHONE, PHONE_TEL, EMAIL, LASTMOD, icon, check_list, section_head, faq_block, faq_schema,
     cta_final, steps_block, breadcrumb_html, breadcrumb_schema, business_schema, service_schema, page,
 )
-from build import write, hero, paragraphs, audience_block, OUT
+from build import write, hero, paragraphs, audience_block, OUT, ai_box, OFFRE
 import content_departements
 import content_villes
 
@@ -115,30 +115,7 @@ def accueil():
     </div>
   </section>
 
-  <section>
-    <div class="container">
-      <div class="ai-box">
-        <div>
-          <span class="eyebrow">Avance immédiate du crédit d'impôt</span>
-          <h2>Vous ne payez que la moitié</h2>
-          <p>Balayo est déclaré service à la personne. Avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts.</p>
-          <ol class="ai-steps">
-            <li><strong>Devis et intervention</strong> chez vous</li>
-            <li><strong>Demande de paiement</strong> reçue sur votre espace Urssaf</li>
-            <li><strong>Vous validez</strong> et réglez seulement 50 %</li>
-          </ol>
-          <p class="ai-alt">Vous préférez le crédit d'impôt classique ? C'est possible : vous réglez la prestation en entier et récupérez 50 % l'année suivante sur votre déclaration.</p>
-        </div>
-        <div class="ai-price">
-          <span class="ai-label">Prix de la prestation</span>
-          <span class="ai-old">{PRIX_MIN}</span>
-          <span class="ai-label">Vous payez</span>
-          <span class="ai-new">{PRIX_MIN_AI}</span>
-          <span class="ai-note">l'autre moitié est versée par l'État via l'Urssaf</span>
-        </div>
-      </div>
-    </div>
-  </section>
+{ai_box()}
 
   <section class="section-tint">
     <div class="container">
@@ -177,43 +154,24 @@ def particuliers():
     crumbs = [("Accueil", "/"), ("Particuliers", path)]
     faq = [
         ("À quelle fréquence faire nettoyer ses vitres ?",
-         "Pour une maison ou un appartement, deux à quatre passages par an suffisent en général : au printemps, après le pollen, et à l'automne, après la chute des feuilles. Près d'une route passante, d'un bois ou d'une rivière, un passage de plus peut être utile."),
-        ("Dois-je être présent pendant l'intervention ?",
-         "Il faut que nous puissions accéder à l'intérieur pour nettoyer les deux faces des vitres. Vous pouvez être présent ou confier les clés à une personne de confiance, comme vous le souhaitez."),
+         "Pour une maison ou un appartement, deux à quatre passages par an suffisent en général : au printemps, après le pollen, et à l'automne, après la chute des feuilles."),
+        ("Comment fonctionne l'avance immédiate ?",
+         "Après l'intervention, la demande de paiement arrive sur votre espace en ligne de l'Urssaf. Vous la validez et seuls 50 % du montant sont prélevés. Le service est gratuit et réservé aux particuliers, pour des vitres nettoyées à leur domicile."),
         ("Nettoyez-vous les rails et les cadres ?",
          "Oui. Les cadres, les rebords et les rails des baies coulissantes sont compris dans le nettoyage : c'est souvent là que s'accumulent terre, feuilles et poussière."),
-        ("Que faire s'il pleut le jour prévu ?",
-         "Une pluie légère n'empêche pas l'intervention, surtout côté intérieur. En cas de forte pluie ou de vent, nous vous proposons de décaler le passage à une date proche."),
-        ("Intervenez-vous avant un déménagement ou un état des lieux ?",
-         "Oui. Indiquez-nous la date de remise des clés : nous plaçons le passage quelques jours avant, pour que les vitres soient nettes le jour de l'état des lieux."),
     ]
     occasions = [
         ("calendar", "Au printemps", "Après l'hiver et la saison du pollen, pour retrouver toute la lumière dans la maison."),
         ("leaf", "À l'automne", "Après la chute des feuilles, avant les journées courtes où chaque rayon de soleil compte."),
         ("home", "Avant une vente ou une location", "Des vitres nettes rendent les pièces plus lumineuses lors des visites et sur les photos."),
-        ("file", "Avant un état des lieux", "À l'entrée comme à la sortie d'un logement, un point souvent contrôlé."),
     ]
     body = f"""{breadcrumb_html(crumbs)}
 {hero("Particuliers · maisons et appartements", "Nettoyage de vitres pour les particuliers",
-        "Fenêtres, baies vitrées, vérandas et fenêtres de toit : nous nettoyons vos vitres à l'intérieur et à l'extérieur, avec les cadres et les rails, partout en Île-de-France. Devis gratuit.",
-        [("check", "Devis gratuit"), ("home", "Intérieur et extérieur"), ("pin", "Toute l'Île-de-France")],
+        "Fenêtres, baies vitrées, vérandas : nous nettoyons vos vitres à l'intérieur et à l'extérieur, cadres et rails compris. Avec l'avance immédiate, vous ne payez que la moitié.",
+        OFFRE + [("check", "Devis gratuit")],
         alt="Nettoyage de vitres de fenêtres chez un particulier par Balayo Vitres", path="/nettoyage-vitres-particuliers")}
 
   <section class="section-tint">
-    <div class="container split">
-      <div>
-        <span class="eyebrow">Pourquoi faire appel à nous</span>
-        <h2>Des vitres sans traces, sans y passer votre week-end</h2>
-        <p>Nettoyer soi-même de grandes baies, une véranda ou des fenêtres à petits carreaux prend du temps, et le résultat déçoit souvent : traînées à contre-jour, coins oubliés, rails toujours encrassés. Sans le bon matériel, les vitres d'étage sont en plus difficiles à atteindre côté extérieur.</p>
-        <p>Nous venons avec un matériel professionnel (mouilleur, raclette, perche, microfibre) et une méthode éprouvée. Vous retrouvez des vitres nettes et des pièces plus lumineuses, sans monter sur une chaise.</p>
-      </div>
-      <div>
-        {check_list(["Traînées et auréoles après un nettoyage maison", "Pollen, poussière et traces de pluie", "Rails de baies coulissantes encrassés", "Fenêtres d'étage difficiles à atteindre", "Vérandas ternies par les saisons", "Manque de temps"], kind="sparkle", extra_class="issue-list")}
-      </div>
-    </div>
-  </section>
-
-  <section>
     <div class="container">
       {section_head("Ce que nous nettoyons", "Les vitres de votre maison ou appartement")}
       <div class="includes-grid">
@@ -222,16 +180,16 @@ def particuliers():
     </div>
   </section>
 
-{steps_block(METHODE, title="Comment se déroule le nettoyage de vos vitres", tint=True)}
+{ai_box()}
 
-  <section>
+  <section class="section-tint">
     <div class="container">
       {section_head("Le bon moment", "Quand prévoir un lavage de vitres ?")}
       <div class="reasons-grid">
 {reasons(occasions)}
       </div>
       <div class="cross-link-box">
-        <p><strong>Vous êtes un professionnel ?</strong> Vitrines, bureaux, halls de copropriété : découvrez notre <a href="/nettoyage-vitres-professionnels" class="text-link">nettoyage de vitres pour les professionnels</a>. Pour savoir si nous intervenons près de chez vous, consultez nos <a href="/zones-d-intervention" class="text-link">zones d'intervention</a>.</p>
+        <p><strong>Vous êtes un professionnel ?</strong> Découvrez notre <a href="/nettoyage-vitres-professionnels" class="text-link">nettoyage de vitres pour les professionnels</a>, ou consultez nos <a href="/zones-d-intervention" class="text-link">zones d'intervention</a>.</p>
       </div>
     </div>
   </section>
@@ -242,7 +200,7 @@ def particuliers():
 """
     schemas = [business_schema(), service_schema("Nettoyage de vitres pour particuliers", "Île-de-France"), breadcrumb_schema(crumbs), faq_schema(faq)]
     write(path, page(path, "Fenêtres, baies vitrées et vérandas : nettoyage pour particuliers | Balayo Vitres",
-                     "Nettoyage de vitres pour particuliers en Île-de-France : fenêtres, baies vitrées, vérandas, intérieur et extérieur, cadres et rails compris. Devis gratuit.",
+                     "Nettoyage de vitres pour particuliers en Île-de-France : fenêtres, baies, vérandas. Dès 45 € avec l'avance immédiate, vous ne payez que la moitié.",
                      body, schemas))
 
 
@@ -255,12 +213,8 @@ def professionnels():
          "Oui. Nous définissons ensemble les surfaces à traiter et la fréquence (chaque semaine, tous les quinze jours, chaque mois ou chaque trimestre). Le devis détaille le contenu de chaque passage."),
         ("Pouvez-vous intervenir en dehors de nos heures d'ouverture ?",
          "Oui : tôt le matin avant l'ouverture, en fin de journée ou le week-end selon vos contraintes et le règlement de votre immeuble."),
-        ("Recevons-nous une facture ?",
-         "Oui. Une facture est établie pour chaque intervention ponctuelle, ou pour chaque période dans le cadre d'un contrat régulier."),
         ("Intervenez-vous sur les façades vitrées en hauteur ?",
          "Les vitrages accessibles depuis le sol, l'intérieur, les terrasses et les balcons sont traités en entretien courant. Pour les façades en hauteur et les vitrages complexes, la configuration est étudiée au cas par cas lors du devis."),
-        ("Travaillez-vous pour les syndics de copropriété ?",
-         "Oui, pour les portes vitrées, sas d'entrée et parties communes. Le passage est programmé aux heures creuses, avec un affichage possible pour prévenir les résidents."),
     ]
     clients = [
         ("shop", "Commerces et boutiques", "Vitrines et portes d'entrée nettes avant l'ouverture, pour donner envie d'entrer."),
@@ -274,35 +228,15 @@ def professionnels():
         ("sparkle", "Intervention ponctuelle", "Avant une ouverture, un évènement, une visite ou après des travaux : un passage unique, sur devis."),
         ("calendar", "Entretien régulier", "Un rythme fixé ensemble (hebdomadaire, mensuel, trimestriel), un créneau stable et une facture par période."),
         ("clock", "Horaires adaptés", "Tôt le matin, en soirée ou le week-end, pour ne pas gêner vos clients ni vos équipes."),
-        ("users", "Un interlocuteur unique", "Un seul contact pour le devis, le planning et le suivi des passages."),
-    ]
-    etapes = [
-        ("Visite et devis", "Nous faisons le point sur les surfaces vitrées, les accès et vos horaires, puis nous établissons un devis gratuit."),
-        ("Planning", "Nous fixons ensemble la fréquence et les créneaux de passage, ainsi que les modalités d'accès (clés, badges, gardien)."),
-        ("Intervention", "Nettoyage des vitrages intérieurs et extérieurs accessibles, des cadres et des portes, sans perturber votre activité."),
-        ("Suivi", "Contrôle après chaque passage et ajustement de la fréquence si besoin, selon la saison et l'exposition."),
     ]
     body = f"""{breadcrumb_html(crumbs)}
 {hero("Professionnels · commerces, bureaux, copropriétés", "Nettoyage de vitres pour les professionnels",
-        "Vitrines, halls d'accueil, bureaux et parties communes : nous entretenons les vitres des entreprises d'Île-de-France, en passage ponctuel ou en contrat régulier, à l'heure qui convient à votre activité. Devis gratuit.",
-        [("check", "Devis gratuit"), ("clock", "Hors heures d'ouverture"), ("file", "Facture fournie")],
+        "Vitrines, halls d'accueil, bureaux et parties communes : passage ponctuel ou contrat régulier, à l'heure qui convient à votre activité.",
+        [("star", "5/5 sur Google"), ("clock", "Hors heures d'ouverture"), ("file", "Facture fournie")],
+        glass=(("★★★★★ 5/5", "Avis Google"), ("Ponctuel ou contrat", "devis sur mesure")),
         alt="Nettoyage de vitres de vitrine et de bureaux par Balayo Vitres", path="/nettoyage-vitres-professionnels")}
 
   <section class="section-tint">
-    <div class="container split">
-      <div>
-        <span class="eyebrow">Votre image</span>
-        <h2>Des vitres nettes, la première impression de vos clients</h2>
-        <p>Avant même d'entrer, vos clients voient votre vitrine ou votre hall d'accueil. Des vitres ternes, marquées de traces de doigts ou de pollution donnent une impression de négligence ; des vitres claires mettent en valeur vos produits et votre accueil.</p>
-        <p>Nous organisons l'entretien de vos vitres pour qu'il se fasse sans y penser : un créneau fixe, un passage rapide et une facture claire. Vous gardez des vitrages nets toute l'année, sans mobiliser vos équipes.</p>
-      </div>
-      <div>
-        {check_list(["Vitrines exposées à la pollution et aux passants", "Traces de doigts sur les portes d'entrée", "Halls et sas très fréquentés", "Cloisons vitrées marquées dans les bureaux", "Pas de temps à y consacrer en interne"], kind="sparkle", extra_class="issue-list")}
-      </div>
-    </div>
-  </section>
-
-  <section>
     <div class="container">
       {section_head("Nos clients professionnels", "Un laveur de vitres pour les commerces, bureaux et copropriétés")}
       <div class="services-grid">
@@ -311,7 +245,7 @@ def professionnels():
     </div>
   </section>
 
-  <section class="section-tint">
+  <section>
     <div class="container">
       {section_head("Nos formules", "Un lavage de vitres organisé autour de votre activité")}
       <div class="reasons-grid">
@@ -319,8 +253,6 @@ def professionnels():
       </div>
     </div>
   </section>
-
-{steps_block(etapes, eyebrow="Notre organisation", title="Comment nous mettons en place l'entretien de vos vitres")}
 
   <section>
     <div class="container">

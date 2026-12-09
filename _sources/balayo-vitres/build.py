@@ -33,7 +33,48 @@ def h1_html(h1):
     return f"{m.group(1)} <b>{m.group(2)}</b>" if m else h1
 
 
-GLASS = ("Particuliers &amp; professionnels", "Fenêtres, baies, vitrines"), ("Intervention en Île-de-France", "Les 8 départements")
+GLASS = ("★★★★★ 5/5", "Avis Google"), ("Dès 45 €", "avec l'avance immédiate")
+PRIX_PLEIN = "90 €"
+PRIX_AI = "45 €"
+OFFRE = [("star", "5/5 sur Google"), ("tag", "Avance immédiate : −50 %")]
+
+
+COURT = "Balayo est déclaré service à la personne : avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement."
+
+
+def reassurance_locale(items):
+    """Garde l'argument local du bandeau, ajoute la note Google et le prix."""
+    return [items[0]] + OFFRE
+
+
+def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=True):
+    texte = texte or "Balayo est déclaré service à la personne. Avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts."
+    ol = """
+          <ol class="ai-steps">
+            <li><strong>Devis et intervention</strong> chez vous</li>
+            <li><strong>Demande de paiement</strong> reçue sur votre espace Urssaf</li>
+            <li><strong>Vous validez</strong> et réglez seulement 50 %</li>
+          </ol>""" if etapes else ""
+    alt_p = """
+          <p class="ai-alt">Vous préférez le crédit d'impôt classique ? C'est possible : vous réglez la prestation en entier et récupérez 50 % l'année suivante sur votre déclaration.</p>""" if alt else ""
+    return f"""  <section>
+    <div class="container">
+      <div class="ai-box">
+        <div>
+          <span class="eyebrow">Avance immédiate du crédit d'impôt</span>
+          <h2>{titre}</h2>
+          <p>{texte}</p>{ol}{alt_p}
+        </div>
+        <div class="ai-price">
+          <span class="ai-label">Prix de la prestation</span>
+          <span class="ai-old">{PRIX_PLEIN}</span>
+          <span class="ai-label">Vous payez</span>
+          <span class="ai-new">{PRIX_AI}</span>
+          <span class="ai-note">l'autre moitié est versée par l'État via l'Urssaf</span>
+        </div>
+      </div>
+    </div>
+  </section>"""
 
 
 def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=None):
@@ -141,20 +182,22 @@ def departement_page(d):
   </section>"""
 
     body = f"""{breadcrumb_html(crumbs)}
-{hero(d['eyebrow'], d['h1'], d['lead'], d['reassurance'], alt=d['alt'], path=path)}
+{hero(d['eyebrow'], d['h1'], d['lead'], reassurance_locale(d['reassurance']), alt=d['alt'], path=path)}
 
   <section class="section-tint">
     <div class="container split">
       <div>
         <span class="eyebrow">{d['presence_eyebrow']}</span>
         <h2>{d['presence_titre']}</h2>
-{paragraphs(d['presence'])}
+{paragraphs(d['presence'][:1])}
       </div>
       <div>
-        {check_list(d['presence_points'])}
+        {check_list(d['presence_points'][:3])}
       </div>
     </div>
   </section>
+
+{ai_box(f"Particuliers {d['dans']} : vous ne payez que la moitié", COURT, etapes=False, alt=False)}
 
   <section>
     <div class="container">
@@ -165,24 +208,10 @@ def departement_page(d):
     </div>
   </section>
 
-  <section class="section-tint">
-    <div class="container split">
-      <div>
-        <span class="eyebrow">Accès et organisation</span>
-        <h2>{d['acces_titre']}</h2>
-{paragraphs(d['acces'])}
-      </div>
-      <div>
-        {check_list(d['acces_points'], kind="sparkle", extra_class="issue-list")}
-      </div>
-    </div>
-  </section>
-
-{audience_block(d['public_titre'], *d['public'])}
 
 {villes_section}
 
-{faq_block(d['faq'], title=d['faq_titre'], tint=False)}
+{faq_block(d['faq'][:3], title=d['faq_titre'], tint=False)}
 
 {cta_final(d['cta_titre'], d['cta_texte'])}
 """
@@ -190,7 +219,7 @@ def departement_page(d):
         business_schema([d["nom"]] + [v["nom"] for v in d["villes"]]),
         service_schema(d["h1"], d["nom"]),
         breadcrumb_schema(crumbs),
-        faq_schema(d["faq"]),
+        faq_schema(d["faq"][:3]),
     ]
     write(path, page(path, d["title"], d["description"], body, schemas))
 
@@ -205,28 +234,30 @@ def ville_page(v):
           <span class="icon-wrap">{icon(ic)}</span>
           <h3>{t}</h3>
           <p>{txt}</p>
-        </article>""" for ic, t, txt in v["exemples"])
+        </article>""" for ic, t, txt in v["exemples"][:3])
 
     secteurs = "\n".join(f"          <span>{s}</span>" for s in v["secteurs"])
     voisines = "\n".join(f"          <span>{s}</span>" for s in v["voisines"])
     liens = "".join(f' <a href="/nettoyage-vitres-{slug}" class="btn btn-outline" style="color:#fff;background:transparent;border-color:rgba(255,255,255,.4);margin-left:8px;">{label}</a>' for label, slug in v.get("liens", []))
 
     body = f"""{breadcrumb_html(crumbs)}
-{hero(v['eyebrow'], v['h1'], v['lead'], v['reassurance'], alt=v['alt'], path=path)}
+{hero(v['eyebrow'], v['h1'], v['lead'], reassurance_locale(v['reassurance']), alt=v['alt'], path=path)}
 
   <section class="section-tint">
     <div class="container split">
       <div>
         <span class="eyebrow">{v['contexte_eyebrow']}</span>
         <h2>{v['contexte_titre']}</h2>
-{paragraphs(v['contexte'])}
+{paragraphs(v['contexte'][:1])}
       </div>
       <div>
         <h3 style="margin-bottom:16px;">{v['situations_titre']}</h3>
-        {check_list(v['situations'])}
+        {check_list(v['situations'][:3])}
       </div>
     </div>
   </section>
+
+{ai_box(f"Particuliers à {v['nom']} : vous ne payez que la moitié", COURT, etapes=False, alt=False)}
 
   <section>
     <div class="container">
@@ -254,9 +285,8 @@ def ville_page(v):
     </div>
   </section>
 
-{audience_block(v['public_titre'], *v['public'], libelles=v['public_libelles'])}
 
-{faq_block(v['faq'], title=v['faq_titre'])}
+{faq_block(v['faq'][:3], title=v['faq_titre'])}
 
 {cta_final(v['cta_titre'], v['cta_texte'])}
 """
@@ -264,7 +294,7 @@ def ville_page(v):
         business_schema([v["nom"], v["dept_nom"]]),
         service_schema(v["h1"], v["nom"]),
         breadcrumb_schema(crumbs),
-        faq_schema(v["faq"]),
+        faq_schema(v["faq"][:3]),
     ]
     write(path, page(path, v["title"], v["description"], body, schemas))
 
