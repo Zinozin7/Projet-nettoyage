@@ -107,7 +107,7 @@ def accueil():
           <div class="duo-body">
             <span class="duo-tag">Professionnels</span>
             <h3>Vitrines, bureaux et copropriétés</h3>
-            <p>Passage ponctuel ou contrat, hors heures d'ouverture.</p>
+            <p>Passage ponctuel ou récurrent, au moment qui vous arrange.</p>
             <span class="duo-price">Devis sur mesure</span>
           </div>
         </a>
@@ -209,17 +209,17 @@ def professionnels():
     path = "/nettoyage-vitres-professionnels"
     crumbs = [("Accueil", "/"), ("Professionnels", path)]
     faq = [
-        ("Proposez-vous des contrats d'entretien réguliers ?",
+        ("Proposez-vous un entretien récurrent ?",
          "Oui. Nous définissons ensemble les surfaces à traiter et la fréquence (chaque semaine, tous les quinze jours, chaque mois ou chaque trimestre). Le devis détaille le contenu de chaque passage."),
-        ("Pouvez-vous intervenir en dehors de nos heures d'ouverture ?",
-         "Oui : tôt le matin avant l'ouverture, en fin de journée ou le week-end selon vos contraintes et le règlement de votre immeuble."),
+        ("À quel moment pouvez-vous intervenir ?",
+         "Au moment qui vous arrange : en journée, tôt le matin, en fin de journée ou le week-end, selon votre activité et le règlement de votre immeuble."),
         ("Les entreprises ont-elles droit au crédit d'impôt ?",
-         "Non. Le crédit d'impôt de 50 % et l'avance immédiate sont réservés aux particuliers, pour des vitres nettoyées à leur domicile. Les professionnels reçoivent une facture pour chaque intervention ou pour chaque période de contrat."),
+         "Non. Le crédit d'impôt de 50 % et l'avance immédiate sont réservés aux particuliers, pour des vitres nettoyées à leur domicile. Les professionnels reçoivent une facture pour chaque intervention."),
         ("Intervenez-vous sur les façades vitrées en hauteur ?",
          "Les vitrages accessibles depuis le sol, l'intérieur, les terrasses et les balcons sont traités en entretien courant. Pour les façades en hauteur et les vitrages complexes, la configuration est étudiée au cas par cas lors du devis."),
     ]
     clients = [
-        ("shop", "Commerces et boutiques", "Vitrines et portes d'entrée nettes avant l'ouverture, pour donner envie d'entrer."),
+        ("shop", "Commerces et boutiques", "Vitrines et portes d'entrée nettes, pour donner envie d'entrer."),
         ("drop", "Restaurants et cafés", "Vitrines, portes et vérandas de terrasse, salies par les passages et les éclaboussures."),
         ("office", "Bureaux et sièges", "Halls d'accueil, cloisons vitrées, salles de réunion et fenêtres de bureaux."),
         ("file", "Cabinets et agences", "Cabinets médicaux, agences immobilières, banques, assurances : la vitrine est votre carte de visite."),
@@ -228,14 +228,14 @@ def professionnels():
     ]
     formules = [
         ("sparkle", "Intervention ponctuelle", "Avant une ouverture, un évènement, une visite ou après des travaux : un passage unique, sur devis."),
-        ("calendar", "Entretien régulier", "Un rythme fixé ensemble (hebdomadaire, mensuel, trimestriel), un créneau stable et une facture par période."),
-        ("clock", "Horaires adaptés", "Tôt le matin, en soirée ou le week-end, pour ne pas gêner vos clients ni vos équipes."),
+        ("calendar", "Passage récurrent", "Un rythme fixé ensemble (chaque semaine, chaque mois, chaque trimestre), sans engagement de durée imposé."),
+        ("clock", "Au moment qui vous arrange", "En journée, tôt le matin, en soirée ou le week-end : vous choisissez le créneau."),
     ]
     body = f"""{breadcrumb_html(crumbs)}
 {hero("Professionnels · commerces, bureaux, copropriétés", "Nettoyage de vitres pour les professionnels",
-        "Vitrines, halls d'accueil, bureaux et parties communes : passage ponctuel ou contrat régulier, à l'heure qui convient à votre activité.",
-        [("star", "5/5 sur Google"), ("clock", "Hors heures d'ouverture"), ("file", "Facture fournie")],
-        glass=(("★★★★★ 5/5", "Avis Google"), ("Ponctuel ou contrat", "devis sur mesure")),
+        "Vitrines, halls d'accueil, bureaux et parties communes : passage ponctuel ou récurrent, au moment qui vous arrange.",
+        [("star", "5/5 sur Google"), ("clock", "Au moment qui vous arrange"), ("file", "Facture fournie")],
+        glass=(("★★★★★ 5/5", "Avis Google"), ("Ponctuel ou récurrent", "devis sur mesure")),
         alt="Nettoyage de vitres de vitrine et de bureaux par Balayo Vitres", path="/nettoyage-vitres-professionnels")}
 
   <section class="section-tint">
@@ -270,7 +270,7 @@ def professionnels():
 """
     schemas = [business_schema(), service_schema("Nettoyage de vitres pour professionnels", "Île-de-France"), breadcrumb_schema(crumbs), faq_schema(faq)]
     write(path, page(path, "Vitrines, bureaux et copropriétés : nettoyage de vitres pro | Balayo Vitres",
-                     "Nettoyage de vitres pour professionnels en Île-de-France : vitrines, bureaux, halls, copropriétés. Passage ponctuel ou contrat régulier. Devis gratuit.",
+                     "Nettoyage de vitres pour professionnels en Île-de-France : vitrines, bureaux, halls, copropriétés. Passage ponctuel ou récurrent. Devis gratuit.",
                      body, schemas))
 
 

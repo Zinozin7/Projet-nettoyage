@@ -34,7 +34,7 @@ def h1_html(h1):
 
 
 GLASS = ("★★★★★ 5/5", "Avis Google"), ("Particuliers : dès 45 €", "avec l'avance immédiate")
-GLASS_PRO = ("★★★★★ 5/5", "Avis Google"), ("Ponctuel ou contrat", "devis sur mesure")
+GLASS_PRO = ("★★★★★ 5/5", "Avis Google"), ("Ponctuel ou récurrent", "devis sur mesure")
 PRIX_PLEIN = "90 €"
 PRIX_AI = "45 €"
 OFFRE = [("star", "5/5 sur Google"), ("tag", "Particuliers : −50 % avec l'avance immédiate")]
