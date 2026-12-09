@@ -66,8 +66,8 @@ def trust_bar(items):
 
 
 # ------------------------------------------------------------------ accueil
-PRIX_MIN = "45 €"
-PRIX_MIN_AI = "22,50 €"
+PRIX_MIN = "90 €"
+PRIX_MIN_AI = "45 €"
 
 
 def stars():
@@ -167,7 +167,7 @@ def accueil():
 """
     schemas = [business_schema([d["nom"] for d in DEPTS]), service_schema("Nettoyage de vitres en Île-de-France", "Île-de-France"), faq_schema(faq)]
     write("/", page("/", "Nettoyage de vitres en Île-de-France | Balayo Vitres",
-                    "Nettoyage de vitres en Île-de-France. Particuliers : dès 22,50 € réglés le jour J grâce à l'avance immédiate. Noté 5/5 sur Google. Devis gratuit.",
+                    "Nettoyage de vitres en Île-de-France. Particuliers : dès 45 € réglés le jour J grâce à l'avance immédiate. Noté 5/5 sur Google. Devis gratuit.",
                     body, schemas))
 
 
