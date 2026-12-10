@@ -428,7 +428,31 @@ def contact():
   </section>
 """
     extra = """
-<script>document.addEventListener('DOMContentLoaded',function(){if(/[?&]envoye=1/.test(location.search)){var m=document.getElementById('form-success');if(m){m.classList.add('is-visible');m.scrollIntoView({block:'center'});}}});</script>"""
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var ok = document.getElementById('form-success');
+  function merci() { if (ok) { ok.classList.add('is-visible'); ok.scrollIntoView({block: 'center', behavior: 'smooth'}); } }
+  if (/[?&]envoye=1/.test(location.search)) merci();
+  var form = document.querySelector('.contact-form');
+  if (!form || !window.fetch) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('button[type=submit]');
+    var label = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Envoi en cours…';
+    // Envoi en arrière-plan : le visiteur reste sur le site, sans page FormSubmit.
+    fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      method: 'POST', headers: {'Accept': 'application/json'}, body: new FormData(form)
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (String(d.success) !== 'true') throw new Error('envoi');
+      form.reset(); btn.textContent = 'Demande envoyée'; merci();
+    }).catch(function () {
+      // En cas d'échec, envoi classique (page FormSubmit puis retour sur le site).
+      btn.disabled = false; btn.textContent = label; form.submit();
+    });
+  });
+});
+</script>"""
     write(path, page(path, "Devis gratuit pour le nettoyage de vos vitres | Balayo Vitres",
                      "Devis gratuit pour le nettoyage de vos vitres en Île-de-France : formulaire, téléphone au 07 86 43 80 05 ou e-mail. Réponse rapide, sans engagement.",
                      body, [business_schema(), breadcrumb_schema(crumbs)], extra_head=extra))
