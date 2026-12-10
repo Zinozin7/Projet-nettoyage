@@ -467,7 +467,7 @@ def mentions():
         Hébergeur : GitHub, Inc. (service GitHub Pages)<br>
         Adresse : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>
         Site : <a href="https://github.com" class="text-link" rel="nofollow">github.com</a><br>
-        Nom de domaine enregistré auprès de LWS (Ligne Web Services)
+        Nom de domaine enregistré auprès d’OVHcloud (OVH SAS, 2 rue Kellermann, 59100 Roubaix)
       </p>
       <h2>Propriété intellectuelle</h2>
       <p>L'ensemble des contenus présents sur ce site (textes, mises en page, éléments graphiques, photographies) est la propriété de Balayo, sauf mention contraire. Toute reproduction, totale ou partielle, sans autorisation préalable est interdite.</p>
