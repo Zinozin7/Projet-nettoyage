@@ -1,7 +1,7 @@
-"""Gabarit commun (en-tête, pied de page, SEO) du site balayo-vitres.fr."""
+"""Gabarit commun (en-tête, pied de page, SEO) du site nettoyage-vitres-idf.fr."""
 import json
 
-SITE = "https://balayo-vitres.fr"
+SITE = "https://nettoyage-vitres-idf.fr"
 BRAND = "Balayo Vitres"
 PHONE = "07 86 43 80 05"
 PHONE_TEL = "0786438005"

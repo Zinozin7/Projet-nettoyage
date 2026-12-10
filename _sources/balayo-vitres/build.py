@@ -1,4 +1,4 @@
-"""Génère les pages du site balayo-vitres.fr dans ../../balayo-vitres/.
+"""Génère les pages du site nettoyage-vitres-idf.fr dans ../../balayo-vitres/.
 
 Usage : python3 build.py
 Les textes de chaque département et de chaque ville sont dans content_*.py.
@@ -20,9 +20,10 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "..", "balayo-vitres")
 
 
 def write(path, html):
-    folder = os.path.join(OUT, path.strip("/"))
-    os.makedirs(folder, exist_ok=True)
-    with open(os.path.join(folder, "index.html"), "w", encoding="utf-8") as f:
+    # Fichiers à plat (page.html) : GitHub Pages sert /page sans redirection.
+    name = path.strip("/")
+    target = os.path.join(OUT, (name or "index") + ("" if name.endswith(".html") else ".html"))
+    with open(target, "w", encoding="utf-8") as f:
         f.write(html)
     print("écrit :", path)
 
@@ -308,3 +309,7 @@ if __name__ == "__main__":
         ville_page(v)
     import pages
     pages.all_pages()
+    # GitHub Pages : domaine personnalisé et pas de traitement Jekyll
+    with open(os.path.join(OUT, "CNAME"), "w") as f:
+        f.write("nettoyage-vitres-idf.fr\n")
+    open(os.path.join(OUT, ".nojekyll"), "w").close()

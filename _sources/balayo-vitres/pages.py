@@ -445,7 +445,7 @@ def legal(path, title, h1, content, desc=None):
     </div>
   </section>
 """
-    write(path, page(path, f"{title} | Balayo Vitres", desc or f"{title} du site balayo-vitres.fr.", body, [breadcrumb_schema(crumbs)]))
+    write(path, page(path, f"{title} | Balayo Vitres", desc or f"{title} du site nettoyage-vitres-idf.fr.", body, [breadcrumb_schema(crumbs)]))
 
 
 def mentions():
@@ -463,15 +463,16 @@ def mentions():
       <p>[NOM PRÉNOM À RENSEIGNER]</p>
       <h2>Hébergement du site</h2>
       <p>
-        Hébergeur : [NOM DE L'HÉBERGEUR À RENSEIGNER]<br>
-        Adresse : [ADRESSE À RENSEIGNER]<br>
-        Contact : [CONTACT À RENSEIGNER]
+        Hébergeur : GitHub, Inc. (service GitHub Pages)<br>
+        Adresse : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>
+        Site : <a href="https://github.com" class="text-link" rel="nofollow">github.com</a><br>
+        Nom de domaine enregistré auprès de LWS (Ligne Web Services)
       </p>
       <h2>Propriété intellectuelle</h2>
       <p>L'ensemble des contenus présents sur ce site (textes, mises en page, éléments graphiques, photographies) est la propriété de Balayo, sauf mention contraire. Toute reproduction, totale ou partielle, sans autorisation préalable est interdite.</p>
       <h2>Données personnelles</h2>
       <p>Les informations transmises via le formulaire de contact sont utilisées uniquement pour répondre à votre demande de devis ou de renseignement. Pour en savoir plus, consultez notre <a href="/politique-de-confidentialite" class="text-link">politique de confidentialité</a>.</p>""",
-          "Mentions légales de balayo-vitres.fr : éditeur Balayo (Flow Digital Resell, SASU), siège à Lagny-sur-Marne, hébergement et propriété intellectuelle.")
+          "Mentions légales de nettoyage-vitres-idf.fr : éditeur Balayo (Flow Digital Resell, SASU), siège à Lagny-sur-Marne, hébergement et propriété intellectuelle.")
 
 
 def confidentialite():
