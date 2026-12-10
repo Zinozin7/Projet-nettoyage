@@ -25,6 +25,8 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 - Search Console : propriété « Domaine » ; sitemap soumis avec l'URL complète `https://nettoyage-vitres-idf.fr/sitemap.xml`. Je n'ai pas accès aux données : l'utilisateur envoie captures ou exports.
 
 ## Méthode SEO mensuelle (inspirée de Nova Clean)
+Analyse complète et liste des communes couvertes par Nova Clean : **`docs/analyse-novaclean.md`** (ne pas redemander le plan du site à l'utilisateur).
+
 Nova Clean (nova-clean.fr, ~9 200 pages) croise chaque service avec chaque ville, code postal dans l'URL et le titre, + guides pratiques. On reprend **la méthode, pas le volume** (risque de sanction « contenu produit en masse » pour un site neuf).
 
 Chaque mois (vers le 10) :
@@ -41,7 +43,6 @@ Chaque mois (vers le 10) :
 
 ### Indexations demandées dans Search Console
 - 11 déc. 2026 : / , /nettoyage-vitres-particuliers.
-- À faire : voir la liste donnée le 11 déc. 2026 (reprise dans la section suivante).
 
 ### File d'attente d'indexation
 /nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne, /guide-avance-immediate-nettoyage-vitres, /nettoyage-baies-vitrees-verandas, /nettoyage-vitrines-commerces, /nettoyage-vitres-chelles, /nettoyage-vitres-apres-travaux, /nettoyage-vitres-montevrain, /nettoyage-vitres-bussy-saint-georges, /nettoyage-vitres-serris, /nettoyage-vitres-pontault-combault, /nettoyage-vitres-champigny-sur-marne.
