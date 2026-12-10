@@ -369,11 +369,12 @@ def contact():
 
       <div>
         <div class="form-success" id="form-success">Merci, votre demande a bien été envoyée. Nous revenons vers vous très rapidement.</div>
-        <form class="contact-form" action="https://formsubmit.co/baa92142f65b90545aa40a4342ae0b0f" method="POST">
-          <input type="hidden" name="_subject" value="Nouvelle demande de devis - Balayo Vitres">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_next" value="{SITE}/contact?envoye=1">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="077a16c6-12c8-4e26-9a6e-1c032449a65b">
+          <input type="hidden" name="subject" value="Nouvelle demande de devis - Balayo Vitres">
+          <input type="hidden" name="from_name" value="Site Balayo Vitres">
+          <input type="hidden" name="redirect" value="{SITE}/contact?envoye=1">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
           <div class="form-row">
             <label for="cf-name">Nom</label>
             <input type="text" id="cf-name" name="nom" autocomplete="name" required>
@@ -440,14 +441,14 @@ document.addEventListener('DOMContentLoaded', function () {
     var btn = form.querySelector('button[type=submit]');
     var label = btn.textContent;
     btn.disabled = true; btn.textContent = 'Envoi en cours…';
-    // Envoi en arrière-plan : le visiteur reste sur le site, sans page FormSubmit.
-    fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+    // Envoi en arrière-plan (Web3Forms) : le visiteur reste sur le site.
+    fetch(form.action, {
       method: 'POST', headers: {'Accept': 'application/json'}, body: new FormData(form)
     }).then(function (r) { return r.json(); }).then(function (d) {
-      if (String(d.success) !== 'true') throw new Error('envoi');
+      if (d.success !== true) throw new Error('envoi');
       form.reset(); btn.textContent = 'Demande envoyée'; merci();
     }).catch(function () {
-      // En cas d'échec, envoi classique (page FormSubmit puis retour sur le site).
+      // En cas d'échec, envoi classique (le service renvoie ensuite vers le site).
       btn.disabled = false; btn.textContent = label; form.submit();
     });
   });
@@ -509,7 +510,7 @@ def confidentialite():
       <h2>Finalité de la collecte</h2>
       <p>Ces informations sont utilisées uniquement pour répondre à votre demande de devis ou de renseignement, et pour organiser une éventuelle intervention.</p>
       <h2>Transmission du formulaire</h2>
-      <p>Le formulaire est transmis par e-mail via le service FormSubmit (formsubmit.co), qui achemine votre message jusqu'à notre adresse.</p>
+      <p>Le formulaire est transmis par e-mail via le service Web3Forms (web3forms.com), qui achemine votre message jusqu'à notre adresse.</p>
       <h2>Durée de conservation</h2>
       <p>Les données transmises via le formulaire sont conservées pendant le temps nécessaire au traitement de votre demande de devis puis, si une prestation est réalisée, pendant toute la durée de la relation commerciale. Elles sont ensuite archivées pendant la durée imposée par les obligations légales et comptables.</p>
       <p>Si votre demande n'aboutit pas à une prestation, vos données de prospect sont conservées au maximum 3 ans à compter de notre dernier contact, puis supprimées. Cette durée peut être ajustée sur simple demande de votre part.</p>
