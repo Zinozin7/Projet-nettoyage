@@ -1892,3 +1892,5 @@ h3 { font-weight: 700; }
     linear-gradient(135deg, var(--navy), var(--navy-dark));
 }
 .form-success { background: #eaf2fc; border-color: #c4dbf5; color: #0852a0; }
+.form-error { background: #fdecec; border-color: #f3c2c2; color: #a12727; }
+.form-error a { color: inherit; font-weight: 700; }
