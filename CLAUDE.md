@@ -42,10 +42,10 @@ Chaque mois (vers le 10) :
 - Prochaine vague prévue : vers le 10 janvier 2027.
 
 ### Indexations demandées dans Search Console
-- 11 déc. 2026 : / , /nettoyage-vitres-particuliers.
+- 11 déc. 2026 : / , /nettoyage-vitres-particuliers, /nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne.
 
-### File d'attente d'indexation
-/nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne, /guide-avance-immediate-nettoyage-vitres, /nettoyage-baies-vitrees-verandas, /nettoyage-vitrines-commerces, /nettoyage-vitres-chelles, /nettoyage-vitres-apres-travaux, /nettoyage-vitres-montevrain, /nettoyage-vitres-bussy-saint-georges, /nettoyage-vitres-serris, /nettoyage-vitres-pontault-combault, /nettoyage-vitres-champigny-sur-marne.
+### File d'attente d'indexation (dans l'ordre, ~10 par jour)
+/guide-avance-immediate-nettoyage-vitres, /nettoyage-baies-vitrees-verandas, /nettoyage-vitrines-commerces, /nettoyage-vitres-chelles, /nettoyage-vitres-apres-travaux, /nettoyage-vitres-montevrain, /nettoyage-vitres-bussy-saint-georges, /nettoyage-vitres-serris, /nettoyage-vitres-pontault-combault, /nettoyage-vitres-champigny-sur-marne, puis /nettoyage-vitres-etat-des-lieux, /nettoyage-vitres-champs-sur-marne, /nettoyage-vitres-meaux, /nettoyage-vitres-neuilly-sur-marne, /nettoyage-vitres-le-perreux-sur-marne, /nettoyage-vitres-nogent-sur-marne, /nettoyage-vitres-fontenay-sous-bois, /guides. Le reste est laissé à la découverte via le sitemap.
 
 ## Site 2 : nettoyage 94 (prochain projet)
 Refonte du site de ménage général avec la même méthode (avance immédiate, pages département/ville/service). Ancien site Balayo à remplacer : ne pas le supprimer avant que le nouveau soit en ligne, prévoir des redirections. Ensuite, liens croisés entre les deux sites. En attente : liste des services, nom de domaine, adresse de l'ancien site, tarif de départ.
