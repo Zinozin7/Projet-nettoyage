@@ -369,7 +369,7 @@ def contact():
 
       <div>
         <div class="form-success" id="form-success">Merci, votre demande a bien été envoyée. Nous revenons vers vous très rapidement.</div>
-        <form class="contact-form" action="https://formsubmit.co/{EMAIL}" method="POST">
+        <form class="contact-form" action="https://formsubmit.co/baa92142f65b90545aa40a4342ae0b0f" method="POST">
           <input type="hidden" name="_subject" value="Nouvelle demande de devis - Balayo Vitres">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_next" value="{SITE}/contact?envoye=1">
