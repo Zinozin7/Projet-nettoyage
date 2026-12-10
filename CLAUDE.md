@@ -1,0 +1,50 @@
+# Projet nettoyage — mémoire du projet
+
+Toujours répondre en **français**. L'utilisateur n'est pas technicien : étapes simples, une action à la fois.
+
+## Entreprise
+- Balayo, Flow Digital Resell SASU, 28 avenue de la Victoire, 77400 Lagny-sur-Marne, 07 86 43 80 05, RCS Meaux 953 791 860.
+- Services à la personne **uniquement via la coopérative Unipros** (n° SAP850484650). Formule : « Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré ». Pas de logo Unipros tant qu'Unipros ne l'a pas fourni (demande envoyée en décembre 2026).
+- Avance immédiate et crédit d'impôt : **particuliers seulement**, jamais pour les pros.
+- Vitres : prix plein 90 €, « à partir de 45 € avec l'avance immédiate » (confirmé).
+- Google : afficher 5/5, **jamais le nombre d'avis**.
+- Une seule fiche Google Business Profile (Balayo, Torcy). Ne jamais inventer d'avis ou de témoignage.
+- Références en attente d'accord : un syndic (une résidence). Ne rien publier sans leur accord écrit.
+
+## Vocabulaire
+- Oui : « nettoyage de vitres », « devis », « laveur », « lavage », « sans traces », « ponctuel ou récurrent », « au moment qui vous arrange ».
+- Non : « chiffrage », « nettoyage soigné », « réglé le jour J », « contrat », « hors heures d'ouverture ».
+- Départements toujours écrits en entier (Seine-et-Marne, pas 77 seul).
+
+## Site 1 : nettoyage-vitres-idf.fr (en ligne)
+- Sources : `_sources/balayo-vitres/` (build.py, pages.py, layout.py, content_departements.py, content_villes.py, content_villes2.py, situations.py, visuels.py).
+- Générer : `cd _sources/balayo-vitres && python3 build.py && rm -rf __pycache__` → sortie dans `balayo-vitres/`.
+- Publier : `cp -r balayo-vitres/. /home/user/nettoyage-vitres-idf/` puis commit + push sur `main` du dépôt `Zinozin7/nettoyage-vitres-idf` (GitHub Pages, domaine OVH). Cloner ce dépôt s'il n'est pas présent.
+- Travail du dépôt projet-nettoyage : branche `claude/blissful-dijkstra-2vliw4`.
+- Accès réseau permanent autorisé à nettoyage-vitres-idf.fr pour vérifier les mises en ligne. Les accès à des sites tiers (concurrents) sont temporaires et retirés après analyse ; ne jamais contourner un blocage anti-robot.
+- Search Console : propriété « Domaine » ; sitemap soumis avec l'URL complète `https://nettoyage-vitres-idf.fr/sitemap.xml`. Je n'ai pas accès aux données : l'utilisateur envoie captures ou exports.
+
+## Méthode SEO mensuelle (inspirée de Nova Clean)
+Nova Clean (nova-clean.fr, ~9 200 pages) croise chaque service avec chaque ville, code postal dans l'URL et le titre, + guides pratiques. On reprend **la méthode, pas le volume** (risque de sanction « contenu produit en masse » pour un site neuf).
+
+Chaque mois (vers le 10) :
+1. Demander à l'utilisateur ses captures Search Console (Performances + Pages) et vérifier que la vague précédente est indexée.
+2. Ajouter **une vague d'environ 10 pages** : nouvelles villes (rayonner depuis Lagny vers toute l'Île-de-France), et/ou pages par situation, et/ou guides. Chaque page avec un **vrai texte local distinct**, code postal dans le titre.
+3. Mettre à jour les cartes des pages département et le sitemap (automatique via build.py).
+4. Vérifier (43+ pages, liens, mobile, mots interdits), publier, vérifier en ligne.
+5. Donner à l'utilisateur la **liste des URL à indexer** dans Search Console (Inspection de l'URL → Demander une indexation), ~10 par jour maximum, en tapant l'adresse sans espace ni caractère autour.
+
+### Historique des vagues
+- Nov. 2026 : 23 pages (accueil, particuliers, pros, zones, contact, légales, 8 départements, 8 villes).
+- 11 déc. 2026 : +20 pages → 43. Villes : Chelles, Bussy-Saint-Georges, Serris, Montévrain, Champs-sur-Marne, Pontault-Combault, Meaux, Neuilly-sur-Marne, Champigny-sur-Marne, Le Perreux-sur-Marne, Nogent-sur-Marne, Fontenay-sous-Bois. Situations : après travaux, baies vitrées et vérandas, vitrines de commerces, état des lieux. Guides : avance immédiate, traces, fréquence (+ page /guides).
+- Prochaine vague prévue : vers le 10 janvier 2027.
+
+### Indexations demandées dans Search Console
+- 11 déc. 2026 : / , /nettoyage-vitres-particuliers.
+- À faire : voir la liste donnée le 11 déc. 2026 (reprise dans la section suivante).
+
+### File d'attente d'indexation
+/nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne, /guide-avance-immediate-nettoyage-vitres, /nettoyage-baies-vitrees-verandas, /nettoyage-vitrines-commerces, /nettoyage-vitres-chelles, /nettoyage-vitres-apres-travaux, /nettoyage-vitres-montevrain, /nettoyage-vitres-bussy-saint-georges, /nettoyage-vitres-serris, /nettoyage-vitres-pontault-combault, /nettoyage-vitres-champigny-sur-marne.
+
+## Site 2 : nettoyage 94 (prochain projet)
+Refonte du site de ménage général avec la même méthode (avance immédiate, pages département/ville/service). Ancien site Balayo à remplacer : ne pas le supprimer avant que le nouveau soit en ligne, prévoir des redirections. Ensuite, liens croisés entre les deux sites. En attente : liste des services, nom de domaine, adresse de l'ancien site, tarif de départ.
