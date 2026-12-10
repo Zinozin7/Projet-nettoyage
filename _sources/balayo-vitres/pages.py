@@ -454,13 +454,14 @@ def mentions():
         Nom commercial : Balayo (site Balayo Vitres)<br>
         Dénomination sociale : Flow Digital Resell<br>
         Forme juridique : SASU au capital social de 2 200 €<br>
+        RCS Meaux 953 791 860<br>
         SIRET : 953 791 860 00026<br>
         Adresse du siège : 28 avenue de la Victoire, 77400 Lagny-sur-Marne<br>
         Téléphone : <a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a><br>
         E-mail : <a href="mailto:{EMAIL}" class="text-link">{EMAIL}</a>
       </p>
       <h2>Directeur de la publication</h2>
-      <p>[NOM PRÉNOM À RENSEIGNER]</p>
+      <p>Ali Boudellal, président de Flow Digital Resell</p>
       <h2>Hébergement du site</h2>
       <p>
         Hébergeur : GitHub, Inc. (service GitHub Pages)<br>
