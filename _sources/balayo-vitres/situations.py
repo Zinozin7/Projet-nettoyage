@@ -162,15 +162,19 @@ GUIDES = [
         "sections": [
             ("Qu'est-ce que l'avance immédiate ?", [
                 "Les services à la personne réalisés à domicile, dont le nettoyage de vitres, ouvrent droit à un crédit d'impôt de 50 % des sommes payées. Sans avance immédiate, vous payez la totalité, puis l'État vous rembourse l'année suivante, après votre déclaration de revenus.",
-                "L'avance immédiate supprime cette attente : la part prise en charge par l'État est déduite au moment du paiement. Vous ne payez que votre moitié, et l'Urssaf verse l'autre moitié directement à l'entreprise.",
+                "L'avance immédiate supprime cette attente : la part prise en charge par l'État est déduite au moment du paiement. Vous ne payez que votre moitié, et l'Urssaf verse l'autre moitié à la coopérative Unipros, qui la reverse à Balayo.",
             ]),
             ("Qui peut en bénéficier ?", [
                 "Les particuliers, pour des vitres nettoyées à leur domicile, résidence principale ou secondaire, qu'ils soient propriétaires ou locataires. Il n'est pas nécessaire d'être imposable : le crédit d'impôt bénéficie aussi aux foyers non imposables.",
                 "Les entreprises, commerces et bureaux n'y ont pas droit, pas plus qu'un propriétaire qui fait nettoyer un logement qu'il loue à quelqu'un d'autre.",
             ]),
             ("Comment l'activer ?", [
-                "Il suffit de nous le signaler lors de votre demande de devis. Nous enregistrons votre accord auprès de l'Urssaf, qui vous envoie un courriel pour créer ou confirmer votre espace en ligne. Cette étape ne se fait qu'une fois.",
-                "Après chaque intervention, une demande de paiement arrive sur votre espace. Vous la validez, et seule votre moitié est prélevée. Le service est gratuit pour vous.",
+                "Il suffit de nous le signaler lors de votre demande de devis. L'inscription se fait une seule fois, depuis votre espace client Unipros : la demande est transmise à l'Urssaf, qui vous envoie un courriel pour activer votre compte en ligne. Pensez à vérifier vos courriers indésirables, et à indiquer vos nom et prénom exactement comme sur votre avis d'imposition.",
+                "Après chaque intervention, l'Urssaf vous envoie une demande de paiement par courriel. Vous avez 48 heures pour la valider ou la contester ; sans réponse, elle est validée automatiquement. L'Urssaf prélève alors seulement 50 % du montant sur votre compte. Le service est gratuit pour vous.",
+            ]),
+            ("Pourquoi Unipros apparaît sur votre facture ?", [
+                "Balayo est membre de la coopérative <a href='https://unipros.coop/' class='text-link' target='_blank' rel='noopener'>Unipros</a>, organisme de services à la personne déclaré auprès de l'État (n° SAP850484650). C'est par elle que passent vos devis, vos factures et votre inscription à l'avance immédiate.",
+                "Pour vous, c'est une garantie : le dispositif est géré par une coopérative spécialisée, qui vérifie que chaque prestation est bien éligible au crédit d'impôt.",
             ]),
             ("Un exemple concret", [
                 "Pour une prestation à 90 €, l'avance immédiate déduit 45 € : vous payez 45 €. Vous n'avez rien à avancer et rien à attendre l'année suivante. Les sommes sont simplement reportées automatiquement sur votre déclaration de revenus.",
@@ -181,6 +185,8 @@ GUIDES = [
              "Non. Il s'agit d'un crédit d'impôt, pas d'une réduction : il bénéficie aussi aux foyers non imposables."),
             ("Y a-t-il un plafond ?",
              "Oui, les dépenses de services à la personne sont retenues dans la limite d'un plafond annuel fixé par la loi. Un nettoyage de vitres ponctuel ou récurrent reste très loin de ce plafond."),
+            ("Puis-je encore payer par chèque ou en CESU ?",
+             "Une fois inscrit à l'avance immédiate, vos factures se règlent par prélèvement de l'Urssaf : chèques, espèces, cartes et CESU ne sont plus acceptés pour ces factures. Seul un éventuel acompte sur devis peut être payé de façon classique."),
             ("Est-ce que je dois déclarer quelque chose ?",
              "Les montants sont transmis par l'Urssaf et préremplis sur votre déclaration de revenus. Il suffit de vérifier qu'ils sont bien reportés."),
         ],

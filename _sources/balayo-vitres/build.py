@@ -41,7 +41,7 @@ PRIX_AI = "45 €"
 OFFRE = [("star", "5/5 sur Google"), ("tag", "Particuliers : −50 % avec l'avance immédiate")]
 
 
-COURT = "Balayo est déclaré service à la personne : pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement."
+COURT = "Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré : pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement."
 
 
 def reassurance_locale(items):
@@ -50,12 +50,12 @@ def reassurance_locale(items):
 
 
 def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=True):
-    texte = texte or "Balayo est déclaré service à la personne. Pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts."
+    texte = texte or "Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré. Pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts."
     ol = """
           <ol class="ai-steps">
             <li><strong>Devis et intervention</strong> chez vous</li>
             <li><strong>Demande de paiement</strong> reçue sur votre espace Urssaf</li>
-            <li><strong>Vous validez</strong> et réglez seulement 50 %</li>
+            <li><strong>Vous validez</strong> sous 48 h : seuls 50 % sont prélevés</li>
           </ol>""" if etapes else ""
     alt_p = """
           <p class="ai-alt">Vous préférez le crédit d'impôt classique ? C'est possible : vous réglez la prestation en entier et récupérez 50 % l'année suivante sur votre déclaration.</p>""" if alt else ""

@@ -156,7 +156,7 @@ def particuliers():
         ("À quelle fréquence faire nettoyer ses vitres ?",
          "Pour une maison ou un appartement, deux à quatre passages par an suffisent en général : au printemps, après le pollen, et à l'automne, après la chute des feuilles."),
         ("Comment fonctionne l'avance immédiate ?",
-         "Après l'intervention, la demande de paiement arrive sur votre espace en ligne de l'Urssaf. Vous la validez et seuls 50 % du montant sont prélevés. Le service est gratuit et réservé aux particuliers, pour des vitres nettoyées à leur domicile."),
+         "Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré. Après l'intervention, l'Urssaf vous envoie une demande de paiement : vous la validez sous 48 heures et seuls 50 % du montant sont prélevés. Le service est gratuit et réservé aux particuliers, pour des vitres nettoyées à leur domicile."),
         ("Nettoyez-vous les rails et les cadres ?",
          "Oui. Les cadres, les rebords et les rails des baies coulissantes sont compris dans le nettoyage : c'est souvent là que s'accumulent terre, feuilles et poussière."),
     ]
@@ -494,6 +494,8 @@ def mentions():
         Téléphone : <a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a><br>
         E-mail : <a href="mailto:{EMAIL}" class="text-link">{EMAIL}</a>
       </p>
+      <h2>Services à la personne</h2>
+      <p>Balayo exerce ses prestations de services à la personne en tant que membre de la coopérative <a href="https://unipros.coop/" class="text-link" target="_blank" rel="noopener">Unipros</a> (SAS coopérative à capital variable, 142 rue de Rivoli, 75001 Paris, RCS Paris 850 484 650), organisme de services à la personne déclaré sous le n° SAP850484650. Les devis et factures ouvrant droit au crédit d'impôt et à l'avance immédiate sont émis par l'intermédiaire de cette coopérative.</p>
       <h2>Directeur de la publication</h2>
       <p>Ali Boudellal, président de Flow Digital Resell</p>
       <h2>Hébergement du site</h2>
