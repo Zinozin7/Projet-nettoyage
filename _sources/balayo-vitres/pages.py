@@ -189,6 +189,9 @@ def particuliers():
 {reasons(occasions)}
       </div>
       <div class="cross-link-box">
+        <p><strong>Une situation particulière ?</strong> <a href="/nettoyage-baies-vitrees-verandas" class="text-link">Baies vitrées et vérandas</a> · <a href="/nettoyage-vitres-apres-travaux" class="text-link">vitres après travaux</a> · <a href="/nettoyage-vitres-etat-des-lieux" class="text-link">vitres avant un état des lieux</a>. Lisez aussi nos <a href="/guides" class="text-link">guides pratiques</a>, dont <a href="/guide-avance-immediate-nettoyage-vitres" class="text-link">l'avance immédiate expliquée</a>.</p>
+      </div>
+      <div class="cross-link-box">
         <p><strong>Vous êtes un professionnel ?</strong> Découvrez notre <a href="/nettoyage-vitres-professionnels" class="text-link">nettoyage de vitres pour les professionnels</a>, ou consultez nos <a href="/zones-d-intervention" class="text-link">zones d'intervention</a>.</p>
       </div>
     </div>
@@ -555,6 +558,8 @@ def sitemap_robots():
     urls = [("/", "1.0"), ("/nettoyage-vitres-particuliers", "0.9"), ("/nettoyage-vitres-professionnels", "0.9"), ("/zones-d-intervention", "0.8")]
     urls += [(f"/nettoyage-vitres-{d['slug']}", "0.8") for d in DEPTS]
     urls += [(f"/nettoyage-vitres-{v['slug']}", "0.7") for v in VILLES]
+    import situations
+    urls += [(u, "0.7") for u in situations.URLS]
     urls += [("/contact", "0.6"), ("/mentions-legales", "0.2"), ("/politique-de-confidentialite", "0.2")]
     rows = "\n".join(f"""  <url>
     <loc>{SITE}{u if u != '/' else '/'}</loc>
@@ -569,6 +574,8 @@ def sitemap_robots():
 
 
 def all_pages():
+    import situations
+    situations.all_situations()
     accueil()
     particuliers()
     professionnels()

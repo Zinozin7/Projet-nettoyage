@@ -1894,3 +1894,10 @@ h3 { font-weight: 700; }
 .form-success { background: #eaf2fc; border-color: #c4dbf5; color: #0852a0; }
 .form-error { background: #fdecec; border-color: #f3c2c2; color: #a12727; }
 .form-error a { color: inherit; font-weight: 700; }
+
+/* Guides : colonne de lecture */
+.container.article { max-width: 780px; }
+.container.article h2 { margin: 36px 0 12px; font-size: 1.5rem; }
+.container.article h2:first-child { margin-top: 0; }
+.container.article p { margin-bottom: 14px; }
+@media (min-width: 1025px) { .steps-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }

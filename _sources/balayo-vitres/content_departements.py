@@ -571,3 +571,23 @@ VAL_D_OISE = {
 }
 
 DEPARTEMENTS = [PARIS, SEINE_ET_MARNE, YVELINES, ESSONNE, HAUTS_DE_SEINE, SEINE_SAINT_DENIS, VAL_DE_MARNE, VAL_D_OISE]
+
+
+# Deuxième vague de pages ville : cartes ajoutées aux départements,
+# et communes retirées de la liste « autres communes » quand elles ont leur page.
+from content_villes2 import VILLES2 as _V2, CARTES as _CARTES  # noqa: E402
+
+for _d in DEPARTEMENTS:
+    for _v in _V2:
+        if _v["dept_slug"] == _d["slug"]:
+            _d["villes"].append({"slug": _v["slug"], "nom": _v["nom"], "badge": _v["cp"],
+                                 "carte_titre": _v["h1"], "carte_texte": _CARTES[_v["slug"]]})
+    _noms = {_v["nom"] for _v in _V2}
+    _d["autres_communes"] = [c for c in _d["autres_communes"] if c not in _noms]
+
+_PLUS = {
+    "seine-et-marne": ["Pomponne", "Roissy-en-Brie", "Ozoir-la-Ferrière", "Magny-le-Hongre", "Bailly-Romainvilliers", "Coulommiers", "Fontainebleau"],
+    "val-de-marne": ["Bry-sur-Marne", "Villiers-sur-Marne", "Chennevières-sur-Marne", "Le Plessis-Trévise"],
+}
+for _d in DEPARTEMENTS:
+    _d["autres_communes"] += _PLUS.get(_d["slug"], [])

@@ -507,7 +507,9 @@ NOISY = {
     "cta_texte": "Indiquez votre quartier et les vitres concernées : nous vous répondons avec un devis gratuit et sans engagement.",
 }
 
-VILLES = [LAGNY, TORCY, CHESSY, MARNE_LA_VALLEE, VINCENNES, CRETEIL, SAINT_MAUR, NOISY]
+from content_villes2 import VILLES2  # noqa: E402
+
+VILLES = [LAGNY, TORCY, CHESSY, MARNE_LA_VALLEE, VINCENNES, CRETEIL, SAINT_MAUR, NOISY] + VILLES2
 
 
 # Intitulés du bloc Particuliers / Professionnels, différents pour chaque ville :
@@ -531,4 +533,5 @@ LIBELLES_PUBLIC = {
                        "Laveur de vitres pour particuliers", "Laveur de vitres pour entreprises"),
 }
 for _v in VILLES:
-    _v["public_libelles"] = LIBELLES_PUBLIC[_v["slug"]]
+    if _v["slug"] in LIBELLES_PUBLIC:
+        _v["public_libelles"] = LIBELLES_PUBLIC[_v["slug"]]
