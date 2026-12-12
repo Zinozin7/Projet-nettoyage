@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://debarras-rapide.fr/sitemap.xml
+Sitemap: https://debarras-encombrants-paris.fr/sitemap.xml
