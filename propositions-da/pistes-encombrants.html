@@ -157,6 +157,29 @@
       <rect x="4" y="4" width="322" height="12" fill="var(--o3)"/>
       <g stroke-width="3"><line x1="44" y1="16" x2="44" y2="86"/><line x1="84" y1="16" x2="84" y2="86"/><line x1="124" y1="16" x2="124" y2="86"/><line x1="164" y1="16" x2="164" y2="86"/><line x1="204" y1="16" x2="204" y2="86"/><line x1="244" y1="16" x2="244" y2="86"/><line x1="284" y1="16" x2="284" y2="86"/></g>
       <line x1="4" y1="50" x2="326" y2="50" stroke-width="3"/></g></symbol>
+    <symbol id="planks" viewBox="0 0 160 40"><g stroke="var(--ln)" stroke-width="3" stroke-linejoin="round">
+      <rect x="4" y="4" width="150" height="12" fill="var(--o2)" transform="rotate(-3 80 10)"/>
+      <rect x="10" y="20" width="140" height="12" fill="var(--o1)" transform="rotate(4 80 26)"/>
+      <path d="M150 20 l8 -6 l-4 10 z" fill="var(--o1)"/><circle cx="30" cy="9" r="1.8" fill="var(--ln)"/><circle cx="120" cy="27" r="1.8" fill="var(--ln)"/></g></symbol>
+    <symbol id="tire" viewBox="0 0 80 80"><g stroke="var(--ln)" stroke-width="3">
+      <circle cx="40" cy="40" r="35" fill="var(--ln)"/><circle cx="40" cy="40" r="17" fill="var(--o3)"/>
+      <g stroke="var(--o2)" stroke-width="3"><path d="M40 8 v8 M40 64 v8 M8 40 h8 M64 40 h8 M17 17 l6 6 M57 57 l6 6 M63 17 l-6 6 M17 63 l6 -6"/></g></g></symbol>
+    <symbol id="carpet" viewBox="0 0 160 46"><g stroke="var(--ln)" stroke-width="3" stroke-linejoin="round">
+      <rect x="22" y="6" width="134" height="34" rx="4" fill="var(--o2)"/>
+      <g stroke-width="2"><line x1="50" y1="6" x2="50" y2="40"/><line x1="90" y1="6" x2="90" y2="40"/><line x1="130" y1="6" x2="130" y2="40"/></g>
+      <ellipse cx="22" cy="23" rx="16" ry="17" fill="var(--o1)"/><path d="M22 23 m-9 0 a9 9 0 1 0 9 -9 a5 5 0 1 0 5 5" fill="none" stroke-width="2"/></g></symbol>
+    <symbol id="crt" viewBox="0 0 90 80"><g stroke="var(--ln)" stroke-width="3" stroke-linejoin="round">
+      <path d="M20 6 H86 V66 H20 Z" fill="var(--o2)"/><rect x="4" y="10" width="64" height="56" rx="8" fill="var(--o1)"/>
+      <rect x="12" y="17" width="48" height="38" rx="6" fill="var(--ln)"/><path d="M18 30 L30 22 M20 42 L40 26" stroke="var(--o3)" stroke-width="2"/>
+      <path d="M26 6 L18 -4 M42 6 L52 -6" stroke-width="2"/><line x1="20" y1="66" x2="16" y2="76"/><line x1="70" y1="66" x2="74" y2="76"/></g></symbol>
+    <symbol id="oldmattress" viewBox="0 0 70 150"><g stroke="var(--ln)" stroke-width="3">
+      <path d="M8 6 Q35 0 62 6 Q68 75 62 144 Q35 150 8 144 Q2 75 8 6 Z" fill="var(--o3)"/>
+      <ellipse cx="26" cy="46" rx="13" ry="9" fill="var(--o1)" stroke="none"/><ellipse cx="44" cy="100" rx="10" ry="15" fill="var(--o1)" stroke="none"/>
+      <path d="M48 20 l6 10 M44 22 l4 8" stroke-width="2"/><path d="M60 118 l6 -4 l2 8" stroke-width="2" fill="none"/>
+      <g fill="var(--ln)" stroke="none"><circle cx="22" cy="80" r="2.5"/><circle cx="46" cy="60" r="2.5"/><circle cx="24" cy="120" r="2.5"/></g></g></symbol>
+    <symbol id="bucket" viewBox="0 0 50 54"><g stroke="var(--ln)" stroke-width="3" stroke-linejoin="round">
+      <path d="M6 12 H44 L40 50 H10 Z" fill="var(--o3)"/><ellipse cx="25" cy="12" rx="19" ry="5" fill="var(--o1)"/><path d="M8 12 Q25 -6 42 12" fill="none" stroke-width="2"/>
+      <path d="M14 30 q4 6 0 12" stroke="var(--o2)" stroke-width="5" fill="none"/></g></symbol>
     <symbol id="van" viewBox="0 0 400 190"><g stroke="var(--ln)" stroke-width="4" stroke-linejoin="round">
       <rect x="6" y="20" width="270" height="134" rx="8" fill="var(--o3)"/>
       <path d="M276 54 H340 C352 54 360 60 366 70 L390 110 V154 H276 Z" fill="var(--o3)"/>
@@ -299,27 +322,35 @@
         <g opacity=".35" fill="none" stroke="#1F3D33" stroke-width="3"><path d="M20 292 V200 L90 150 L160 200 V292"/><rect x="60" y="220" width="34" height="34"/><path d="M960 292 V170 H1100 V292"/><rect x="990" y="200" width="30" height="34"/><rect x="1045" y="200" width="30" height="34"/></g>
         <!-- camion plateau à ridelles (benne) -->
         <use href="#benne-cab" x="300" y="118" width="520" height="232"/>
-        <!-- chargement dans la benne (dessiné avant la ridelle pour apparaître derrière les barreaux) -->
-        <use href="#wardrobe" x="318" y="92" width="112" height="180"/>
-        <use href="#mattress" x="428" y="112" width="72" height="156" transform="rotate(10 464 190)"/>
-        <use href="#fridge" x="590" y="128" width="66" height="142"/>
-        <use href="#sofa" x="470" y="178" width="160" height="92"/>
-        <use href="#box" x="500" y="138" width="80" height="62" transform="rotate(-6 540 170)"/>
-        <use href="#lamp" x="560" y="96" width="44" height="120" transform="rotate(14 582 156)"/>
-        <use href="#bag" x="434" y="224" width="40" height="46"/>
+        <!-- chargement en vrac dans la benne (derrière les barreaux) -->
+        <use href="#oldmattress" x="326" y="104" width="78" height="168" transform="rotate(-14 365 188)"/>
+        <use href="#sofa" x="420" y="150" width="190" height="104" transform="rotate(-8 515 200)"/>
+        <use href="#chair" x="470" y="70" width="64" height="110" transform="rotate(168 502 125)"/>
+        <use href="#planks" x="380" y="110" width="190" height="46" transform="rotate(-22 475 133)"/>
+        <use href="#carpet" x="530" y="96" width="140" height="40" transform="rotate(18 600 116)"/>
+        <use href="#crt" x="560" y="150" width="86" height="76" transform="rotate(10 603 188)"/>
+        <use href="#bag" x="396" y="196" width="62" height="72"/>
+        <use href="#bag" x="610" y="214" width="56" height="62" transform="rotate(8 638 245)"/>
+        <use href="#bag" x="430" y="88" width="50" height="58" transform="rotate(-16 455 117)"/>
+        <use href="#tire" x="345" y="70" width="58" height="58" transform="rotate(-20 374 99)"/>
+        <use href="#bucket" x="532" y="56" width="40" height="44" transform="rotate(22 552 78)"/>
         <!-- ridelle grillagée par-dessus -->
         <use href="#ridelle" x="311" y="190" width="354" height="82"/>
         <rect x="363" y="216" width="250" height="38" fill="#FFFDF8" stroke="#1F3D33" stroke-width="3"/>
         <text x="488" y="242" text-anchor="middle" font-family="Fraunces" font-weight="700" font-size="22" fill="#1F3D33">Balayo débarras</text>
-        <!-- objets qui attendent -->
-        <use href="#sofa" x="40" y="190" width="200" height="112"/>
-        <use href="#box" x="190" y="232" width="80" height="62"/>
-        <use href="#chair" x="246" y="190" width="56" height="100"/>
-        <use href="#washer" x="850" y="214" width="72" height="80"/>
-        <use href="#tv" x="925" y="236" width="76" height="56"/>
-        <use href="#box" x="836" y="252" width="56" height="44"/>
+        <!-- tas d'encombrants qui attendent sur le trottoir -->
+        <use href="#sofa" x="40" y="196" width="190" height="106" transform="rotate(-3 135 250)"/>
+        <use href="#planks" x="60" y="166" width="170" height="40" transform="rotate(14 145 186)"/>
+        <use href="#bag" x="196" y="226" width="60" height="70"/>
+        <use href="#bag" x="236" y="240" width="50" height="56" transform="rotate(10 261 268)"/>
+        <use href="#chair" x="120" y="160" width="54" height="92" transform="rotate(-100 147 206)"/>
+        <use href="#fridge" x="860" y="160" width="66" height="138" transform="rotate(6 893 229)"/>
+        <use href="#tire" x="930" y="246" width="50" height="50"/>
+        <use href="#crt" x="926" y="190" width="66" height="58" transform="rotate(-8 959 219)"/>
+        <use href="#bag" x="986" y="236" width="56" height="62"/>
+        <use href="#bucket" x="836" y="258" width="34" height="38"/>
         <!-- flèches de mouvement -->
-        <g stroke="#E3B23C" stroke-width="5" stroke-linecap="round" fill="none"><path d="M240 160 q40 -50 80 -30"/><path d="M880 190 q-20 -40 -60 -40"/></g>
+        <g stroke="#E3B23C" stroke-width="5" stroke-linecap="round" fill="none"><path d="M250 150 q40 -50 80 -30"/><path d="M900 150 q-30 -40 -80 -40"/></g>
       </svg>
     </div>
     <div class="road">
