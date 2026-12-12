@@ -6,12 +6,12 @@
    À COMPLÉTER : remplacer null par le texte voulu, par exemple "à partir de 90 €".
    Tant qu'une valeur vaut null, l'estimateur affiche « Sur devis ». */
 var PRIX = {
-  "objet":    { prix: null, desc: "Un canapé, un frigo, un matelas, quelques meubles…" },
-  "cave":     { prix: null, desc: "Cave, box, garage ou grenier à vider." },
-  "studio":   { prix: null, desc: "Studio ou T2 meublé à vider entièrement." },
-  "t3":       { prix: null, desc: "Appartement T3 / T4, avec cave éventuelle." },
-  "maison":   { prix: null, desc: "Maison ou pavillon, dépendances comprises." },
-  "pro":      { prix: null, desc: "Bureaux, commerce, réserve ou entrepôt." }
+  "objet":    { prix: "dès 35 € / m³", desc: "Un canapé, un frigo, un matelas, quelques meubles…" },
+  "cave":     { prix: "à partir de 200 €", desc: "Cave, box, garage ou grenier à vider." },
+  "studio":   { prix: "à partir de 260 €", desc: "Studio ou T2 meublé à vider entièrement." },
+  "t3":       { prix: "à partir de 540 €", desc: "Appartement T3 / T4, avec cave éventuelle." },
+  "maison":   { prix: "à partir de 840 €", desc: "Maison ou pavillon, dépendances comprises." },
+  "pro":      { prix: "à partir de 380 €", desc: "Bureaux, commerce, réserve ou entrepôt." }
 };
 
 (function () {
