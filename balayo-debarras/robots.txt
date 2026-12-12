@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://debarras-encombrants-idf.fr/sitemap.xml
+Sitemap: https://debarras-rapide.fr/sitemap.xml
