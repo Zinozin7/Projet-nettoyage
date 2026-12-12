@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-# À COMPLÉTER quand le nom de domaine sera choisi :
-# Sitemap: https://NOM-DE-DOMAINE/sitemap.xml
+
+Sitemap: https://debarras-encombrants-idf.fr/sitemap.xml
