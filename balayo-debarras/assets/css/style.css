@@ -351,3 +351,55 @@ section { padding: 96px 0; }
 .clean-levels .opt li { color: #D5E0DA; }
 .clean-levels .opt li::before { content: "+"; background: rgba(227, 178, 60, .2); color: var(--mou); font-size: 14px; }
 @media (max-width: 860px) { .clean-levels { grid-template-columns: 1fr; } }
+
+/* ===================== PAGES VILLES ===================== */
+.ville section { padding: 72px 0; }
+.ville h2 { font-size: clamp(28px, 3.4vw, 40px); margin-bottom: 18px; }
+.ville h2.center { text-align: center; margin-bottom: 32px; }
+.ville .muted, .ville-sec p { color: var(--muted); font-size: 17px; }
+.ville-sec p + p { margin-top: 12px; }
+.ville-sec.alt { background: var(--cream-2); }
+.ville-hero { padding: 56px 0 64px !important; }
+.ville-hero-grid { display: grid; grid-template-columns: 1.4fr .9fr; gap: 48px; align-items: center; }
+.ville-hero h1 { font-size: clamp(36px, 5vw, 60px); margin: 14px 0 18px; }
+.ville-hero .dpt { color: var(--mou-dark); }
+.ville-hero .lead { font-size: 18.5px; color: var(--muted); max-width: 640px; margin-bottom: 26px; }
+.ville-hero .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.ville-hero .tel-txt { margin-top: 14px; font-size: 14.5px; color: var(--muted); }
+.fil { font-size: 14px; color: var(--muted); }
+.fil a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.ville-card { background: var(--ink); color: #fff; border-radius: var(--radius); padding: 34px; box-shadow: var(--shadow); }
+.ville-card .tag { display: inline-block; font-size: 13px; font-weight: 700; background: rgba(227, 178, 60, .18); color: var(--mou); padding: 5px 12px; border-radius: 99px; }
+.ville-card strong { display: block; font-family: var(--font-title); font-size: clamp(32px, 3.6vw, 44px); line-height: 1.05; margin: 16px 0 6px; color: #fff; }
+.ville-card .dnum { color: var(--mou); font-weight: 600; }
+.ville-card ul { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; border-top: 1px solid rgba(255, 255, 255, .14); padding-top: 20px; }
+.ville-card li { padding-left: 28px; position: relative; color: #D5E0DA; }
+.ville-card li::before { content: "✓"; position: absolute; left: 0; color: var(--mou); font-weight: 700; }
+.ville-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.ville-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.ville-list li { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 18px; color: var(--muted); }
+.ville-list b { color: var(--ink); }
+.ville-prix { background: var(--ink); color: #fff; }
+.ville-prix h2 { color: #fff; }
+.ville-prix p { color: #B8C9C0; font-size: 17px; }
+.prix-list { list-style: none; padding: 0; margin: 24px 0 28px; display: grid; gap: 0; }
+.prix-list li { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px dashed rgba(255, 255, 255, .2); }
+.prix-list b { color: var(--mou); white-space: nowrap; }
+.ville-clean { grid-template-columns: 1fr !important; margin-top: 0 !important; }
+.cities a { font-size: 13.5px; background: #fff; border: 1px solid var(--ink); padding: 5px 12px; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; }
+.cities a:hover { background: var(--ink); color: #fff; }
+.ville h3.mini { font-size: 20px; margin: 30px 0 4px; }
+.ville-cta { background: var(--mou); text-align: center; }
+.ville-cta h2 { max-width: 820px; margin: 0 auto 24px; }
+.ville-cta .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn-line-light { border-color: var(--ink); color: var(--ink); background: transparent; }
+.ville-cta .autres { margin: 28px auto 0; max-width: 900px; font-size: 14.5px; color: var(--ink); line-height: 2; }
+.ville-cta .autres a { color: var(--ink); white-space: nowrap; }
+.footer-villes { margin-top: 32px; font-size: 13.5px; color: #B8C9C0; line-height: 1.9; }
+.footer-villes a { color: #D5E0DA; white-space: nowrap; }
+@media (max-width: 860px) {
+  .ville-hero-grid, .ville-cols { grid-template-columns: 1fr; gap: 32px; }
+  .ville section { padding: 56px 0; }
+  .ville-hero .cta-row .btn { width: 100%; }
+}
+.ville-prix h3 { color: #fff; }
