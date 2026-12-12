@@ -19,7 +19,7 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 ## Site 1 : nettoyage-vitres-idf.fr (en ligne)
 - Sources : `_sources/balayo-vitres/` (build.py, pages.py, layout.py, content_departements.py, content_villes.py, content_villes2.py, situations.py, visuels.py).
 - Générer : `cd _sources/balayo-vitres && python3 build.py && rm -rf __pycache__` → sortie dans `balayo-vitres/`.
-- Publier : `cp -r balayo-vitres/. /home/user/nettoyage-vitres-idf/` puis commit + push sur `main` du dépôt `Zinozin7/nettoyage-vitres-idf` (GitHub Pages, domaine OVH). Cloner ce dépôt s'il n'est pas présent.
+- Publier : `cp -r balayo-vitres/. /home/user/nettoyage-vitres-idf/` puis commit + push sur `main` du dépôt `Zinozin7/nettoyage-vitres-idf` (hébergement : GitHub Pages ; nom de domaine et DNS chez OVH, registrar uniquement : 4 enregistrements A vers 185.199.108-111.153 + CNAME www → zinozin7.github.io). Cloner ce dépôt s'il n'est pas présent.
 - Travail du dépôt projet-nettoyage : branche `claude/blissful-dijkstra-2vliw4`.
 - Accès réseau permanent autorisé à nettoyage-vitres-idf.fr pour vérifier les mises en ligne. Les accès à des sites tiers (concurrents) sont temporaires et retirés après analyse ; ne jamais contourner un blocage anti-robot.
 - Search Console : propriété « Domaine » ; sitemap soumis avec l'URL complète `https://nettoyage-vitres-idf.fr/sitemap.xml`. Je n'ai pas accès aux données : l'utilisateur envoie captures ou exports.
