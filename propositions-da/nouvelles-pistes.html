@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balayo Débarras — 3 nouvelles pistes de DA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Caveat:wght@600;700&family=Inter+Tight:wght@400;500;600;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box} body{margin:0;font-family:Inter,sans-serif;background:#e9e9ec;color:#1b1b1f}
+  .prop{max-width:1240px;margin:40px auto;padding:20px 24px}
+  .prop-label{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}
+  .prop-label b{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#777}
+  .prop-label h2{margin:0;font-size:24px}
+  .frame{border-radius:18px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.18)}
+  .meta{display:grid;grid-template-columns:1.1fr 1fr 1.3fr;gap:18px;margin-top:18px}
+  .card{background:#fff;border-radius:14px;padding:20px 22px;font-size:14px;line-height:1.55}
+  .card h4{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#888}
+  .card ul{margin:0;padding-left:18px} .card li{margin-bottom:4px}
+  .swatches{display:flex;gap:8px;flex-wrap:wrap}
+  .sw{width:74px} .sw i{display:block;height:46px;border-radius:8px;border:1px solid rgba(0,0,0,.08)} .sw span{display:block;font-size:11px;color:#666;margin-top:5px;font-family:'JetBrains Mono',monospace}
+
+  /* ============ D — ÉTIQUETTE CARTON ============ */
+  .D{--kraft:#E6D5B8;--ink:#1C1A17;--red:#C8372D;background:var(--kraft);color:var(--ink);font-family:'Space Grotesk',sans-serif;
+     background-image:radial-gradient(rgba(120,90,50,.10) 1px,transparent 1.4px),radial-gradient(rgba(255,255,255,.18) 1px,transparent 1.6px);background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+  .D nav{display:flex;align-items:center;justify-content:space-between;padding:22px 56px;border-bottom:2px solid var(--ink)}
+  .D .logo{font-weight:700;font-size:24px;letter-spacing:-.02em} .D .logo span{font-family:Caveat;color:var(--red);font-size:30px;margin-left:4px}
+  .D nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
+  .D .btn{background:var(--ink);color:var(--kraft);padding:13px 22px;font-weight:700;font-size:15px;border-radius:3px;display:inline-block}
+  .D .btn-red{background:var(--red);color:#fff}
+  .D .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;padding:60px 56px 70px;align-items:center}
+  .D h3.h1{font-size:84px;line-height:.95;letter-spacing:-.04em;margin:0 0 6px;font-weight:700}
+  .D .hand{font-family:Caveat;font-size:34px;color:var(--red);transform:rotate(-3deg);display:inline-block;margin:0 0 26px 6px}
+  .D .lead{font-size:18.5px;line-height:1.55;max-width:520px;margin:0 0 28px;font-family:Inter;color:#3a352c}
+  .D .ctas{display:flex;gap:12px;align-items:center}
+  .D .ctas small{font-family:Caveat;font-size:24px;color:#5b5243;margin-left:8px}
+  .D .stage{position:relative;height:470px}
+  .D .polaroid{position:absolute;right:10px;top:0;width:400px;background:#fbfaf6;padding:14px 14px 30px;box-shadow:0 14px 30px rgba(60,40,10,.25);transform:rotate(3deg)}
+  .D .polaroid .ph{height:300px;background:linear-gradient(160deg,#a69378,#6f604c);display:flex;align-items:flex-end;padding:12px;color:#fff;font-family:Inter;font-size:12px;font-weight:600}
+  .D .polaroid p{font-family:Caveat;font-size:26px;margin:10px 4px 0}
+  .D .tape{position:absolute;width:110px;height:30px;background:rgba(240,228,190,.75);top:-14px;left:50%;transform:translateX(-50%) rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+  .D .label{position:absolute;left:0;bottom:0;width:360px;background:#fff;border:2px solid var(--ink);padding:18px 20px;transform:rotate(-2.5deg);box-shadow:6px 6px 0 var(--ink)}
+  .D .label .row{display:flex;justify-content:space-between;border-bottom:1px dashed #b9ae9c;padding:8px 0;font-size:15px}
+  .D .label .row:last-child{border:0}
+  .D .label .row b{font-size:12px;letter-spacing:.12em;color:#7a705f}
+  .D .label .title{font-weight:700;font-size:13px;letter-spacing:.2em;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:4px;display:flex;justify-content:space-between}
+  .D .stamp{position:absolute;right:30px;bottom:30px;border:4px solid var(--red);color:var(--red);font-weight:700;font-size:22px;letter-spacing:.08em;padding:10px 16px;border-radius:6px;transform:rotate(-12deg);text-align:center;line-height:1.05;background:rgba(230,213,184,.6)}
+  .D .stamp small{display:block;font-size:12px;letter-spacing:.2em}
+  .D .ribbon{background:var(--ink);color:var(--kraft);display:flex;gap:40px;justify-content:center;padding:15px;font-weight:600;font-size:15px}
+  .D .ribbon span:before{content:"✕ ";color:var(--red)}
+
+  /* ============ E — PLAN D'ARCHITECTE ============ */
+  .E{--paper:#F6F6F3;--ink:#111318;--blue:#2340E0;--line:rgba(35,64,224,.16);background:var(--paper);color:var(--ink);font-family:'Inter Tight',sans-serif;
+     background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px}
+  .E nav{display:flex;align-items:center;justify-content:space-between;padding:20px 56px;background:var(--paper);border-bottom:1px solid var(--ink)}
+  .E .logo{font-weight:900;font-size:21px;letter-spacing:-.03em} .E .logo span{color:var(--blue)}
+  .E nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14.5px;font-weight:500}
+  .E nav ul li:before{content:"0" counter(n) " ";counter-increment:n;font-family:'JetBrains Mono';font-size:11px;color:var(--blue)} .E nav ul{counter-reset:n}
+  .E .btn{background:var(--blue);color:#fff;padding:13px 22px;font-weight:600;font-size:14.5px;border-radius:0;display:inline-block}
+  .E .btn-line{border:1.5px solid var(--ink);padding:12px 22px;font-weight:600;font-size:14.5px}
+  .E .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;padding:56px 56px 60px;align-items:center}
+  .E .ref{font-family:'JetBrains Mono';font-size:12px;color:var(--blue);letter-spacing:.04em}
+  .E h3.h1{font-size:76px;line-height:.98;letter-spacing:-.045em;font-weight:800;margin:16px 0 22px}
+  .E h3.h1 span{color:var(--blue)}
+  .E .lead{font-size:18px;line-height:1.55;color:#454a55;max-width:500px;margin:0 0 28px;font-family:Inter}
+  .E .ctas{display:flex;gap:10px;margin-bottom:34px}
+  .E .specs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--ink);background:var(--paper)}
+  .E .specs div{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:12px 14px;font-size:12.5px;color:#555}
+  .E .specs strong{display:block;font-size:28px;font-weight:800;color:var(--ink);letter-spacing:-.03em}
+  .E .plan{background:#fff;border:1px solid var(--ink);padding:18px;position:relative}
+  .E .plan .cap{display:flex;justify-content:space-between;font-family:'JetBrains Mono';font-size:11px;color:#666;margin-bottom:10px}
+  .E .plan svg{display:block;width:100%;height:auto}
+  .E .legend{display:flex;gap:16px;font-size:12.5px;margin-top:10px;color:#444}
+  .E .legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+
+  /* ============ F — SECONDE VIE ============ */
+  .F{--teal:#0F4C4A;--teal2:#16706B;--peach:#FF9F7A;--mint:#E8F3EE;--cream:#FFF9F3;background:var(--cream);color:var(--teal);font-family:'Bricolage Grotesque',sans-serif}
+  .F nav{display:flex;align-items:center;justify-content:space-between;padding:22px 56px}
+  .F .logo{font-weight:800;font-size:25px;letter-spacing:-.03em;display:flex;align-items:center;gap:8px}
+  .F .logo i{width:28px;height:28px;border-radius:50%;background:var(--peach);display:inline-block;box-shadow:10px 0 0 -2px var(--teal2);margin-right:10px}
+  .F nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:15.5px;font-weight:500}
+  .F .btn{background:var(--teal);color:#fff;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15.5px;display:inline-block}
+  .F .btn-peach{background:var(--peach);color:var(--teal)}
+  .F .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;padding:40px 56px 64px;align-items:center}
+  .F .pill{display:inline-flex;gap:8px;align-items:center;background:var(--mint);padding:8px 14px;border-radius:99px;font-size:14px;font-weight:600}
+  .F .pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal2)}
+  .F h3.h1{font-size:68px;line-height:1;letter-spacing:-.035em;font-weight:800;margin:20px 0 22px}
+  .F h3.h1 em{font-style:normal;background:linear-gradient(transparent 60%,var(--peach) 60%);padding:0 4px}
+  .F .lead{font-size:18.5px;line-height:1.55;color:#3c625f;margin:0 0 28px;font-family:Inter;max-width:520px}
+  .F .ctas{display:flex;gap:12px}
+  .F .flow{background:#fff;border-radius:30px;padding:28px;box-shadow:0 20px 50px rgba(15,76,74,.12);position:relative}
+  .F .flow h5{margin:0 0 4px;font-size:20px;font-weight:800} .F .flow small{font-family:Inter;color:#5d7f7c;font-size:13.5px}
+  .F .src{margin:20px 0 0;background:var(--teal);color:#fff;border-radius:20px;padding:16px 18px;display:flex;align-items:center;gap:14px;font-weight:700}
+  .F .src .ph{width:64px;height:64px;border-radius:16px;background:linear-gradient(150deg,#8c7b66,#5f5040);flex:none}
+  .F .branches{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:34px;position:relative}
+  .F .branches:before{content:"";position:absolute;top:-26px;left:16%;right:16%;height:20px;border:2px dashed #9cc2bd;border-bottom:0;border-radius:14px 14px 0 0}
+  .F .br{border-radius:18px;padding:16px 14px;font-size:14.5px;font-weight:700}
+  .F .br span{display:block;font-family:Inter;font-weight:400;font-size:12.5px;margin-top:4px;opacity:.85}
+  .F .br .ic{font-size:22px;display:block;margin-bottom:6px}
+  .F .b1{background:var(--mint)} .F .b2{background:#FFE8DE} .F .b3{background:#EEF0EF}
+  .F .final{margin-top:12px;border:2px solid var(--teal);border-radius:18px;padding:12px 16px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+  .F .final span{font-family:Inter;font-weight:500;font-size:13px;color:#5d7f7c}
+  .F .blob{position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:var(--peach);z-index:-1}
+</style>
+</head>
+<body>
+
+<!-- ======================= D ======================= -->
+<section class="prop" id="D">
+  <div class="prop-label"><b>Piste D</b><h2>Étiquette carton</h2></div>
+  <div class="frame D">
+    <nav>
+      <div class="logo">BALAYO<span>débarras</span></div>
+      <ul><li>Ce qu'on vide</li><li>Prix</li><li>Comment ça marche</li><li>Zones</li></ul>
+      <span class="btn">07 86 43 80 05</span>
+    </nav>
+    <div class="hero">
+      <div>
+        <h3 class="h1">Tout doit<br>partir.</h3>
+        <div class="hand">(sauf vos souvenirs, on vous les met de côté)</div>
+        <p class="lead">Appartement, maison, cave ou bureau en Île-de-France : on trie avec vous, on évacue tout le reste, puis on nettoie. Intervention en 48 h maximum.</p>
+        <div class="ctas"><span class="btn btn-red">Recevoir mon devis gratuit</span><small>← réponse rapide</small></div>
+      </div>
+      <div class="stage">
+        <div class="polaroid"><span class="tape"></span><div class="ph">Photo Gemini : pièce vidée, lumière du jour</div></div>
+        <div class="label">
+          <div class="title"><span>BALAYO · BON D'ENLÈVEMENT</span><span>N° 0248</span></div>
+          <div class="row"><b>LIEU</b>Appartement T3, 4e sans ascenseur</div>
+          <div class="row"><b>VOLUME</b>≈ 18 m³</div>
+          <div class="row"><b>DÉBARRAS</b>✓ fait</div>
+          <div class="row"><b>NETTOYAGE</b>✓ fait</div>
+          <div class="row"><b>DÉLAI</b>48 h</div>
+        </div>
+        <div class="stamp">VIDÉ<small>&amp; NETTOYÉ</small></div>
+      </div>
+    </div>
+    <div class="ribbon"><span>Devis gratuit</span><span>48 h maximum</span><span>Nettoyage inclus</span><span>Paris &amp; Île-de-France</span></div>
+  </div>
+  <div class="meta">
+    <div class="card"><h4>Palette</h4>
+      <div class="swatches">
+        <div class="sw"><i style="background:#E6D5B8"></i><span>#E6D5B8</span></div>
+        <div class="sw"><i style="background:#1C1A17"></i><span>#1C1A17</span></div>
+        <div class="sw"><i style="background:#C8372D"></i><span>#C8372D</span></div>
+        <div class="sw"><i style="background:#FBFAF6"></i><span>#FBFAF6</span></div>
+      </div>
+      <p style="margin:12px 0 0">Typo : <b style="font-family:'Space Grotesk'">Space Grotesk</b>, avec une écriture manuscrite (<span style="font-family:Caveat;font-size:19px;color:#C8372D">Caveat</span>) pour les annotations.</p>
+    </div>
+    <div class="card"><h4>L'idée</h4>
+      L'univers du carton de déménagement : papier kraft, étiquette, tampon « VIDÉ », photo scotchée. Humain, artisanal, avec de l'humour. On s'en souvient et ça ne ressemble à aucun concurrent.
+    </div>
+    <div class="card"><h4>Éléments signature</h4>
+      <ul><li>Chaque chantier présenté comme un « bon d'enlèvement » (lieu, volume, délai)</li><li>Tampon « VIDÉ &amp; NETTOYÉ » comme logo secondaire</li><li>Notes manuscrites pour rassurer (« on vous met vos souvenirs de côté »)</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= E ======================= -->
+<section class="prop" id="E">
+  <div class="prop-label"><b>Piste E</b><h2>Plan d'architecte</h2></div>
+  <div class="frame E">
+    <nav>
+      <div class="logo">balayo<span>.</span>débarras</div>
+      <ul><li>Prestations</li><li>Tarifs au m³</li><li>Méthode</li><li>Zones</li></ul>
+      <span class="btn">Devis gratuit</span>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="ref">[ DÉBARRAS · PARIS &amp; ÎLE-DE-FRANCE ]</div>
+        <h3 class="h1">Votre logement,<br>remis à <span>zéro.</span></h3>
+        <p class="lead">On vide pièce par pièce, on évacue, on nettoie. Vous récupérez un lieu prêt à être vendu, loué ou rendu, en 48 h maximum.</p>
+        <div class="ctas"><span class="btn">Estimer mon volume</span><span class="btn-line">07 86 43 80 05</span></div>
+        <div class="specs">
+          <div><strong>48 h</strong>délai maximum</div>
+          <div><strong>— €/m³</strong>à partir de (à définir)</div>
+          <div><strong>8</strong>départements</div>
+        </div>
+      </div>
+      <div class="plan">
+        <div class="cap"><span>PLAN · APPARTEMENT T3 · 62 m²</span><span>ÉCH. 1:100</span></div>
+        <svg viewBox="0 0 520 360" fill="none" stroke="#111318" stroke-width="3">
+          <rect x="10" y="10" width="500" height="340"/>
+          <line x1="250" y1="10" x2="250" y2="210"/><line x1="10" y1="210" x2="360" y2="210"/><line x1="360" y1="210" x2="360" y2="350"/><line x1="250" y1="120" x2="510" y2="120"/>
+          <path d="M250 150 a30 30 0 0 1 30 30" stroke-width="1.5"/><path d="M120 210 a30 30 0 0 0 30 -30" stroke-width="1.5"/>
+          <g stroke="none" font-family="Inter Tight" font-size="15" font-weight="700">
+            <rect x="12" y="12" width="236" height="196" fill="rgba(35,64,224,.10)"/>
+            <rect x="252" y="12" width="256" height="106" fill="rgba(35,64,224,.10)"/>
+            <rect x="12" y="212" width="346" height="136" fill="rgba(35,64,224,.10)"/>
+            <rect x="362" y="212" width="146" height="136" fill="rgba(17,19,24,.06)"/>
+            <g fill="#111318"><text x="30" y="44">SÉJOUR</text><text x="270" y="44">CHAMBRE 1</text><text x="300" y="150">CHAMBRE 2</text><text x="30" y="244">CUISINE</text><text x="378" y="244">CAVE</text></g>
+            <g fill="#2340E0" font-size="13" font-family="JetBrains Mono" font-weight="500"><text x="30" y="66">✓ vidé · nettoyé</text><text x="270" y="66">✓ vidé · nettoyé</text><text x="30" y="266">✓ vidé · nettoyé</text></g>
+            <g fill="#777" font-size="13" font-family="JetBrains Mono" font-weight="500"><text x="300" y="172">en cours…</text><text x="378" y="266">à faire</text></g>
+          </g>
+        </svg>
+        <div class="legend"><span><i style="background:rgba(35,64,224,.25)"></i>Pièce traitée</span><span><i style="background:rgba(17,19,24,.1)"></i>À traiter</span><span style="margin-left:auto;font-family:'JetBrains Mono';font-size:11px">≈ 22 m³ évacués</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="meta">
+    <div class="card"><h4>Palette</h4>
+      <div class="swatches">
+        <div class="sw"><i style="background:#F6F6F3"></i><span>#F6F6F3</span></div>
+        <div class="sw"><i style="background:#111318"></i><span>#111318</span></div>
+        <div class="sw"><i style="background:#2340E0"></i><span>#2340E0</span></div>
+      </div>
+      <p style="margin:12px 0 0">Typo : <b style="font-family:'Inter Tight';font-weight:800">Inter Tight</b> très grasse, et une police « machine à écrire » pour les détails techniques.</p>
+    </div>
+    <div class="card"><h4>L'idée</h4>
+      Le débarras vu comme un chantier bien organisé : quadrillage, plan du logement, mesures. Ultra précis et professionnel. Parle très bien aux agences immobilières, aux notaires et aux propriétaires.
+    </div>
+    <div class="card"><h4>Éléments signature</h4>
+      <ul><li>Plan du logement où les pièces se « remplissent » à mesure qu'elles sont vidées</li><li>Prix présenté comme une fiche technique (m³, étage, accès)</li><li>Sections numérotées 01, 02, 03 comme un dossier</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= F ======================= -->
+<section class="prop" id="F">
+  <div class="prop-label"><b>Piste F</b><h2>Seconde vie</h2></div>
+  <div class="frame F">
+    <nav>
+      <div class="logo"><i></i>balayo débarras</div>
+      <ul><li>Débarras</li><li>Où vont vos objets ?</li><li>Tarifs</li><li>Zones</li></ul>
+      <span class="btn btn-peach">Devis gratuit</span>
+    </nav>
+    <div class="hero">
+      <div>
+        <span class="pill">Paris &amp; Île-de-France · sous 48 h</span>
+        <h3 class="h1">Vos objets méritent <em>mieux</em> que la benne.</h3>
+        <p class="lead">On vide votre logement, votre cave ou vos bureaux, et chaque objet part au bon endroit : don, recyclage ou déchèterie. Puis on nettoie, pour vous rendre un lieu impeccable.</p>
+        <div class="ctas"><span class="btn">Demander mon devis</span><span class="btn btn-peach">Envoyer des photos</span></div>
+      </div>
+      <div style="position:relative">
+        <div class="blob"></div>
+        <div class="flow">
+          <h5>Où vont vos objets ?</h5><small>Chaque débarras est trié sur place</small>
+          <div class="src"><span class="ph"></span>Votre débarras<br><span style="font-weight:400;font-family:Inter;font-size:13px;opacity:.8">meubles, cartons, électroménager…</span></div>
+          <div class="branches">
+            <div class="br b1"><span class="ic">♻︎</span>Don &amp; réemploi<span>associations, ressourceries</span></div>
+            <div class="br b2"><span class="ic">⚙︎</span>Recyclage<span>filières spécialisées</span></div>
+            <div class="br b3"><span class="ic">⌂</span>Déchèterie<span>uniquement le reste</span></div>
+          </div>
+          <div class="final">✨ Nettoyage final <span>lieu rendu propre</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="meta">
+    <div class="card"><h4>Palette</h4>
+      <div class="swatches">
+        <div class="sw"><i style="background:#FFF9F3"></i><span>#FFF9F3</span></div>
+        <div class="sw"><i style="background:#0F4C4A"></i><span>#0F4C4A</span></div>
+        <div class="sw"><i style="background:#FF9F7A"></i><span>#FF9F7A</span></div>
+        <div class="sw"><i style="background:#E8F3EE"></i><span>#E8F3EE</span></div>
+      </div>
+      <p style="margin:12px 0 0">Typo : <b style="font-family:'Bricolage Grotesque'">Bricolage Grotesque</b>, ronde et sympathique.</p>
+    </div>
+    <div class="card"><h4>L'idée</h4>
+      Le débarras responsable : on montre où partent les objets. Chaleureux, moderne, rassurant pour les familles. Attention : il faut que ce soit vrai dans ta pratique (dons, recyclage).
+    </div>
+    <div class="card"><h4>Éléments signature</h4>
+      <ul><li>Schéma « Où vont vos objets ? » en haut de page</li><li>Formes arrondies, surlignage pêche</li><li>Possibilité d'un petit « bilan » après chaque chantier (ce qui a été donné, recyclé…)</li></ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
