@@ -41,6 +41,9 @@ Chaque mois (vers le 10) :
 - 11 déc. 2026 : +20 pages → 43. Villes : Chelles, Bussy-Saint-Georges, Serris, Montévrain, Champs-sur-Marne, Pontault-Combault, Meaux, Neuilly-sur-Marne, Champigny-sur-Marne, Le Perreux-sur-Marne, Nogent-sur-Marne, Fontenay-sous-Bois. Situations : après travaux, baies vitrées et vérandas, vitrines de commerces, état des lieux. Guides : avance immédiate, traces, fréquence (+ page /guides).
 - Prochaine vague prévue : vers le 10 janvier 2027.
 
+### Suivi Search Console
+- 13 déc. 2026 (export) : premières impressions le 11 déc. : 8 impressions, 0 clic, position moyenne ~77. Pages vues : Lagny (5), Seine-et-Marne (2), Yvelines (1). Requêtes : « nettoyage vitres 77 », « vitrier lagny sur marne », « nettoyage vitres yvelines », « nettoyage de bureaux a lagny sur marne » (→ à viser par le site nettoyage 94).
+
 ### Indexations demandées dans Search Console
 - 11 déc. 2026 : / , /nettoyage-vitres-particuliers, /nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne.
 
