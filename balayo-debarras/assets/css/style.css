@@ -403,3 +403,19 @@ section { padding: 96px 0; }
   .ville-hero .cta-row .btn { width: 100%; }
 }
 .ville-prix h3 { color: #fff; }
+
+/* ===================== PAGE DIOGÈNE ===================== */
+.diog .ville-card strong { font-size: clamp(26px, 2.8vw, 34px); }
+.diog-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.diog-steps li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 16px 18px; }
+.diog-steps .n { width: 44px; height: 44px; border-radius: 50%; background: var(--mou); color: var(--ink); font-family: var(--font-title); font-weight: 700; font-size: 20px; display: grid; place-items: center; }
+.diog-steps b { color: var(--ink); }
+.diog-steps p { margin: 4px 0 0; font-size: 15.5px; }
+.diog-public { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 8px; }
+.diog-public div { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 22px; }
+.diog-public h3 { font-size: 20px; margin-bottom: 8px; }
+.diog-public p { font-size: 15.5px; }
+.lien-net { margin-top: 18px; }
+.lien-net a { color: var(--mou); font-weight: 600; }
+@media (max-width: 1080px) { .diog-public { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .diog-public { grid-template-columns: 1fr; } }
