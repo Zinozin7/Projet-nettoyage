@@ -62,6 +62,69 @@ VILLES = [
     ("melun", "Melun", "77", "grande", "dans la préfecture de Seine-et-Marne",
      ["Dammarie-lès-Lys", "Le Mée-sur-Seine", "Vaux-le-Pénil", "Rubelles", "Saint-Fargeau-Ponthierry"]),
 ]
+PERSO = {
+ "paris": ("Débarrasser à Paris, étage par étage",
+  ["le Marais", "Montmartre", "Belleville", "les Batignolles", "le 15e", "le 20e"],
+  "Chambre de bonne au 6e sans ascenseur, cave voûtée d'un immeuble haussmannien, appartement familial à vider avant une vente : à Paris, le plus long n'est pas de charger le camion mais de descendre les objets. On compte le nombre d'étages et la largeur de l'escalier dès le devis, pour venir avec le bon nombre de bras.",
+  ("Pouvez-vous intervenir dans un immeuble sans ascenseur ?", "Oui, c'est très fréquent à Paris. Nous descendons les meubles et les encombrants à la main, en démontant ce qui ne passe pas dans l'escalier. L'étage et l'absence d'ascenseur sont pris en compte dans le devis, sans surprise le jour J.")),
+ "boulogne-billancourt": ("Appartements, caves et box à Boulogne",
+  ["le Trapèze", "le Point-du-Jour", "les Princes-Marmottan", "Billancourt", "le centre-ville"],
+  "À Boulogne-Billancourt, beaucoup de demandes concernent des appartements familiaux à vider avant une vente ou une succession, et des caves ou box d'immeubles remplis au fil des années. On organise l'intervention avec le gardien ou le syndic si besoin, pour l'accès à la cave et au local poubelles.",
+  ("Pouvez-vous vider seulement une cave ou un box ?", "Oui. Une cave ou un box se débarrasse en général en une seule intervention, souvent en quelques heures. Envoyez-nous une photo de l'intérieur : le prix dépend surtout du volume et de l'accès.")),
+ "nanterre": ("Logements, bureaux et fins de bail à Nanterre",
+  ["le centre ancien", "les abords de La Défense", "le quartier de l'université", "le Petit-Nanterre"],
+  "Entre les logements familiaux, les studios loués près de l'université et les bureaux proches de La Défense, Nanterre mélange particuliers et professionnels. Fin de bail d'un étudiant, local à rendre vide, réserve à libérer : on s'adapte au calendrier de l'état des lieux.",
+  ("Pouvez-vous intervenir avant un état des lieux de sortie ?", "Oui. Dites-nous la date de l'état des lieux : on planifie le débarras et le nettoyage de fin de débarras avant. Si le logement doit être rendu impeccable, ajoutez le nettoyage approfondi en option.")),
+ "saint-denis": ("Particuliers et locaux pros à Saint-Denis",
+  ["le centre-ville", "la Plaine Saint-Denis", "les abords du Stade de France", "Pleyel"],
+  "À Saint-Denis, on intervient aussi bien chez les particuliers que pour les entreprises de la Plaine : bureaux à vider après un déménagement, réserves et locaux d'activité à libérer, mobilier et matériel à évacuer. Pour les pros, on peut intervenir tôt le matin ou en fin de journée pour ne pas gêner l'activité.",
+  ("Intervenez-vous pour les entreprises et les bureaux ?", "Oui. Bureaux, open spaces, réserves ou commerces : nous évacuons le mobilier, le matériel et les archives, puis nous laissons les locaux propres. Le devis est établi au nom de votre société.")),
+ "montreuil": ("Maisons de ville et ateliers à Montreuil",
+  ["le Bas-Montreuil", "la Croix-de-Chavaux", "les Murs à pêches", "le Haut-Montreuil"],
+  "Maisons de ville avec cave et jardin, anciens ateliers transformés en logements, appartements en immeuble : à Montreuil, les débarras sont rarement standards. Matériaux restants de travaux, outils, vieux meubles d'atelier : on trie sur place ce qui part en recyclage et ce qui part en déchèterie.",
+  ("Reprenez-vous les restes de travaux et les matériaux ?", "Oui, dans la limite des déchets acceptés en déchèterie professionnelle : bois, plâtre, carrelage, menuiseries, cartons. Les déchets dangereux (amiante, produits chimiques) relèvent de filières spécialisées : signalez-les au devis.")),
+ "creteil": ("Résidences, caves et pavillons à Créteil",
+  ["Créteil-Village", "le Mont-Mesly", "les abords du lac", "l'Échat", "la Croix-des-Mèches"],
+  "Créteil compte beaucoup de résidences avec caves et box, mais aussi des pavillons. Cave remplie depuis des années, appartement à vider après un déménagement, garage à libérer : on vient avec un camion benne adapté et on repart avec tout, sans vous laisser de sacs à descendre.",
+  ("Faut-il être présent pendant le débarras ?", "Pas forcément. Si vous ne pouvez pas être là, vous pouvez nous confier les clés ou l'accès. Nous vous envoyons des photos avant et après l'intervention.")),
+ "vitry-sur-seine": ("Pavillons, appartements et ateliers à Vitry",
+  ["le centre-ville", "le Port-à-l'Anglais", "les Ardoines", "Coteau-Malassis"],
+  "À Vitry-sur-Seine, les pavillons avec sous-sol et garage côtoient les immeubles et les anciens locaux d'activité. Sous-sol encombré, garage plein, appartement à vider : on chiffre le volume réel sur photos pour éviter les mauvaises surprises.",
+  ("Pouvez-vous débarrasser un sous-sol ou un garage de pavillon ?", "Oui. Sous-sols, garages et abris de jardin font partie de nos interventions les plus courantes en pavillon. Pensez à nous dire si l'accès se fait par un escalier étroit : on prévoit l'équipe en conséquence.")),
+ "argenteuil": ("Pavillons et appartements à Argenteuil",
+  ["le centre-ville", "les Coteaux", "Orgemont", "le Val-Notre-Dame", "Val-d'Argent"],
+  "Argenteuil mêle grands ensembles, quartiers pavillonnaires et maisons sur les coteaux. Pour une maison à vider après une succession, on peut tout prendre en une fois : pièces de vie, sous-sol, garage et abri de jardin, puis laisser les lieux propres pour la vente.",
+  ("Pouvez-vous vider une maison entière après une succession ?", "Oui. Nous vidons la maison pièce par pièce, dépendances comprises, avec discrétion. Si vous souhaitez garder certains objets, mettez-les de côté avant notre passage : nous évacuons tout le reste.")),
+ "cergy": ("Maisons, appartements et fins de bail à Cergy",
+  ["Cergy-le-Haut", "Cergy-Préfecture", "Cergy-Saint-Christophe", "le Village", "les Hauts-de-Cergy"],
+  "Ville étudiante et ville de familles, Cergy concentre des fins de bail de studios, des appartements à rendre vides et des maisons à débarrasser. Pour un studio meublé à vider rapidement, une intervention courte suffit souvent.",
+  ("Pouvez-vous vider un studio meublé rapidement ?", "Oui. Un studio meublé se vide en général en une seule intervention. Envoyez quelques photos par WhatsApp : vous recevez un prix, et nous intervenons en 48 heures maximum après validation.")),
+ "versailles": ("Grands appartements et maisons à Versailles",
+  ["Notre-Dame", "Saint-Louis", "Montreuil", "Porchefontaine", "les Chantiers", "Clagny-Glatigny"],
+  "À Versailles, on rencontre souvent de grands appartements anciens, des maisons avec grenier et cave, et des successions avec beaucoup de mobilier. On prend le temps de protéger les parties communes et les escaliers anciens pendant la descente des meubles.",
+  ("Prenez-vous soin des parties communes et des escaliers ?", "Oui. Nous protégeons les angles, les rampes et les sols fragiles quand c'est nécessaire, et nous nettoyons le passage après l'intervention.")),
+ "saint-germain-en-laye": ("Maisons, greniers et successions à Saint-Germain",
+  ["le centre historique", "Fourqueux", "le Bel-Air", "les abords de la forêt"],
+  "Maisons familiales avec grenier et sous-sol, appartements du centre historique, successions : à Saint-Germain-en-Laye, les volumes sont souvent importants et les accès parfois étroits. On repère l'accès et le stationnement du camion dès le devis.",
+  ("Pouvez-vous vider un grenier difficile d'accès ?", "Oui. Greniers sous les toits, escaliers escamotables ou trappes étroites : nous descendons tout à la main et démontons ce qui ne passe pas. L'accès est pris en compte dans le devis.")),
+ "evry-courcouronnes": ("Logements et locaux à Évry-Courcouronnes",
+  ["Évry-Centre", "les Pyramides", "Courcouronnes", "le Bois-Sauvage", "les Épinettes"],
+  "À Évry-Courcouronnes, on intervient dans les appartements des grandes résidences, les maisons de Courcouronnes et les locaux d'entreprises. Encombrants d'un déménagement, appartement à rendre au bailleur, local professionnel à libérer : un seul devis couvre l'enlèvement et le nettoyage.",
+  ("Pouvez-vous libérer un logement avant de le rendre au bailleur ?", "Oui. Nous enlevons tout ce qui reste et faisons le nettoyage de fin de débarras. Pour un état des lieux exigeant, ajoutez le nettoyage approfondi en option dans le même devis.")),
+ "massy": ("Appartements, pavillons et bureaux à Massy",
+  ["Massy-Atlantis", "Villaine", "le centre-ville", "Vilgénis", "le Grand Ensemble"],
+  "Massy combine pavillons, grandes résidences et bureaux autour d'Atlantis et des gares. Particuliers qui déménagent, entreprises qui réaménagent leurs locaux : on évacue le mobilier et le matériel, et on laisse un espace propre.",
+  ("Récupérez-vous le mobilier de bureau usagé ?", "Oui : bureaux, sièges, armoires, cloisons amovibles et petit matériel. Le mobilier en bon état part en réemploi quand c'est possible, le reste en recyclage ou en déchèterie.")),
+ "meaux": ("Maisons et dépendances à Meaux",
+  ["le centre historique", "Beauval", "la Pierre-Collinet"],
+  "Autour de Meaux, beaucoup de maisons ont un garage, un grenier, une cave ou un abri de jardin bien remplis. Pour vider une maison entière, on vient avec un camion benne et une équipe dimensionnés pour faire le maximum en une seule journée.",
+  ("Combien de temps faut-il pour vider une maison ?", "Cela dépend du volume, mais une maison se vide le plus souvent en une à deux journées, dépendances comprises. Le devis vous indique la durée prévue.")),
+ "melun": ("Maisons, appartements et successions à Melun",
+  ["le centre-ville", "l'île Saint-Étienne", "Montaigu", "l'Almont", "les Mézereaux"],
+  "À Melun et dans l'agglomération, on intervient pour des appartements du centre, des maisons avec dépendances et des successions. On peut organiser l'intervention en votre absence et vous envoyer des photos avant et après.",
+  ("Pouvez-vous intervenir si j'habite loin de Melun ?", "Oui. Pour une succession ou un bien à vider à distance, il suffit de nous donner accès au logement. Nous vous tenons informé par photos, du début à la fin.")),
+}
+
 NOM_VERS_SLUG = {v[1]: v[0] for v in VILLES}
 
 LIBELLES = {"objet": "Quelques objets", "cave": "Cave / garage", "studio": "Studio – T2",
@@ -103,10 +166,32 @@ def gabarit():
 def construire(v, prix, head_links, corps_debut, pied):
     slug, nom, dept, groupe, accroche, voisines = v
     dnom = DEPTS[dept]
+    h2_local, quartiers, texte_local, faq_local = PERSO[slug]
     url = DOMAINE + page_nom(slug)
+    i = [x[0] for x in VILLES].index(slug)
+    leads = [
+        "Particuliers et professionnels {a} : on vient chercher vos encombrants, on porte, on évacue vers les bonnes filières et on laisse les lieux propres. Intervention en 48 h maximum.",
+        "Un canapé à sortir, une cave pleine ou un logement entier à vider {a} ? Balayo s'occupe du portage, de l'évacuation et du nettoyage de fin de débarras, en 48 h maximum.",
+        "Débarras complet ou enlèvement de quelques objets {a}, pour les particuliers comme pour les pros : devis gratuit sur photos, intervention sous 48 h, lieux rendus propres.",
+    ]
+    lead = leads[i % 3].format(a=accroche)
+    items = {
+        "unite": "<b>Encombrants à l'unité</b> : canapé, matelas, frigo, lave-linge, armoire…",
+        "logement": "<b>Appartement ou maison</b> : avant une vente, une location ou un déménagement",
+        "cave": "<b>Cave, garage, grenier</b> : vidés de fond en comble",
+        "succession": "<b>Succession</b> : le logement d'un proche, avec respect et à votre rythme",
+        "diogene": "<b>Logement très encombré</b> : débarras puis nettoyage approfondi",
+        "pro": "<b>Bureaux, commerces, réserves</b> : mobilier, archives, matériel",
+    }
+    ordre = {"paris": ["unite", "logement", "cave", "succession", "diogene", "pro"],
+             "petite": ["logement", "cave", "unite", "pro", "succession", "diogene"],
+             "grande": ["logement", "succession", "cave", "unite", "diogene", "pro"]}[groupe]
+    if slug in ("saint-denis", "nanterre", "massy"):
+        ordre = ["pro"] + [o for o in ordre if o != "pro"]
+    liste = "".join("\n          <li>%s</li>" % items[o] for o in ordre) + "\n        "
     titre = "Débarras %s (%s) : enlèvement d'encombrants en 48 h | Balayo Débarras" % (nom, dept)
     desc = ("Débarras et enlèvement d'encombrants à %s (%s) pour particuliers et professionnels. "
-            "Intervention en 48 h max, dès 35 €/m³ avec nettoyage de fin de débarras inclus. Devis gratuit." % (nom, dept))
+            "Tous quartiers (%s…). Intervention en 48 h max, dès 35 €/m³, nettoyage de fin de débarras inclus." % (nom, dept, ", ".join(quartiers[:2])))
     if slug == "paris":
         mairie = ("La Ville de Paris propose un enlèvement des encombrants sur rendez-vous, à déposer devant l'immeuble. "
                   "C'est une bonne solution pour un ou deux objets que vous pouvez descendre vous-même. Balayo intervient quand il faut "
@@ -120,6 +205,7 @@ def construire(v, prix, head_links, corps_debut, pied):
          "Nous intervenons à %s en 48 heures maximum après la validation du devis. Le devis est gratuit et vous le recevez avant toute intervention." % nom),
         ("Combien coûte un débarras à %s ?" % nom,
          "Comptez dès 35 € par m³, nettoyage de fin de débarras inclus. Le prix exact dépend du volume, de l'étage, de l'accès et du type d'objets. Envoyez-nous quelques photos pour un devis précis."),
+        faq_local,
         ("La mairie de %s ne ramasse-t-elle pas déjà les encombrants ?" % nom, mairie),
         ("Intervenez-vous aussi autour de %s ?" % nom,
          "Oui. Nous intervenons dans tout le département %s (%s) et dans toute l'Île-de-France, notamment à %s." % (dnom if dept != "75" else "de Paris", dept, ", ".join(voisines[:4]))),
@@ -154,7 +240,7 @@ def construire(v, prix, head_links, corps_debut, pied):
       <div>
         <nav class="fil" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <a href="index.html#zones">Zones</a> › <span>{nom}</span></nav>
         <h1>Débarras et enlèvement d'encombrants à {nom} <span class="dpt">({dept})</span></h1>
-        <p class="lead">Particuliers et professionnels {accroche} : on vient chercher vos encombrants, on porte, on évacue vers les bonnes filières et on laisse les lieux propres. Intervention en 48 h maximum.</p>
+        <p class="lead">{lead}</p>
         <div class="cta-row">
           <a href="index.html#devis" class="btn btn-dark">Demander mon devis gratuit</a>
           <a href="tel:{tel}" class="btn btn-line">Appeler le {tel_aff}</a>
@@ -178,18 +264,13 @@ def construire(v, prix, head_links, corps_debut, pied):
     <div class="container ville-cols">
       <div>
         <h2>Ce qu'on débarrasse à {nom}</h2>
-        <ul class="ville-list">
-          <li><b>Encombrants à l'unité</b> : canapé, matelas, frigo, lave-linge, armoire…</li>
-          <li><b>Appartement ou maison</b> : avant une vente, une location ou un déménagement</li>
-          <li><b>Cave, garage, grenier</b> : vidés de fond en comble</li>
-          <li><b>Succession</b> : le logement d'un proche, avec respect et à votre rythme</li>
-          <li><b>Logement très encombré</b> : débarras puis nettoyage approfondi</li>
-          <li><b>Bureaux, commerces, réserves</b> : mobilier, archives, matériel</li>
-        </ul>
+        <ul class="ville-list">{liste}</ul>
       </div>
       <div>
-        <h2>Un débarras adapté au terrain</h2>
+        <h2>{h2_local}</h2>
+        <p>{texte_local}</p>
         <p>{contexte}</p>
+        <p><b>Quartiers desservis :</b> {quartiers}, et tout le reste de la ville.</p>
         <p>Les encombrants partent vers les filières adaptées : déchèterie, recyclage, réemploi quand c'est possible.</p>
       </div>
     </div>
@@ -248,7 +329,7 @@ def construire(v, prix, head_links, corps_debut, pied):
   </section>
 </main>
 """.format(nom=e(nom), dept=dept, dnom=e(dnom), accroche=e(accroche), tel=TEL, tel_aff=TEL_AFF,
-           contexte=e(CONTEXTE[groupe]), lignes_prix=lignes_prix, chips_v=chips_v, bloc_arr=bloc_arr, autres=autres,
+           contexte=e(CONTEXTE[groupe]), h2_local=e(h2_local), lead=e(lead), liste=liste, texte_local=e(texte_local), quartiers=e(", ".join(quartiers)), lignes_prix=lignes_prix, chips_v=chips_v, bloc_arr=bloc_arr, autres=autres,
            faq_html="\n".join('        <details><summary>%s</summary><p>%s</p></details>' % (e(q), e(r)) for q, r in faq))
 
     tete = """<!DOCTYPE html>
