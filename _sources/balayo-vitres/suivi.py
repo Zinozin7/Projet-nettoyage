@@ -9,7 +9,7 @@ import json
 GADS_ID = "AW-18470076142"          # ex. "AW-123456789"
 LIBELLES = {
     "form": "eUhhCIu0xMwdEO79m-dE",       # conversion « Vitres – Formulaire devis »
-    "tel": "",        # conversion « Vitres – Clic téléphone »
+    "tel": "zftFCLerxcwdEO79m-dE",        # conversion « Vitres – Clic téléphone »
     "wa": "",         # conversion « Vitres – Clic WhatsApp » (facultatif)
 }
 
