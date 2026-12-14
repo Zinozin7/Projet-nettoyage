@@ -119,6 +119,34 @@
   ]
 }
 </script>
+<script>
+(function () {
+  var C = {"id": "AW-18470076142", "l": {"form": "eUhhCIu0xMwdEO79m-dE"}};
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  var charge = false;
+  function accord() { try { return localStorage.getItem('balayo-consent') === 'granted'; } catch (e) { return false; } }
+  window.balayoActiverSuivi = function () {
+    if (charge || !accord()) return;
+    charge = true;
+    gtag('js', new Date());
+    gtag('config', C.id);
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + C.id;
+    document.head.appendChild(s);
+  };
+  window.balayoConv = function (k) {
+    if (!accord() || !C.l[k]) return;
+    window.balayoActiverSuivi();
+    gtag('event', 'conversion', { send_to: C.id + '/' + C.l[k] });
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me/"]');
+    if (a) window.balayoConv(a.getAttribute('href').indexOf('tel:') === 0 ? 'tel' : 'wa');
+  }, true);
+  window.balayoActiverSuivi();
+})();
+</script>
 </head>
 <body>
 
@@ -408,6 +436,7 @@
       <div style="display:flex;gap:18px;">
         <a href="/mentions-legales">Mentions légales</a>
         <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+        <a href="#" data-gerer-cookies>Gérer les cookies</a>
       </div>
     </div>
   </div>
@@ -424,5 +453,28 @@
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script src="/assets/js/main.js"></script>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
+  <p>Nous utilisons un cookie de mesure Google Ads pour savoir si nos annonces vous ont amené ici. Il n'est déposé qu'avec votre accord. <a href="/politique-de-confidentialite#cookies">En savoir plus</a></p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-outline" data-consent="denied">Refuser</button>
+    <button type="button" class="btn btn-outline" data-consent="granted">Accepter</button>
+  </div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('cookie-banner');
+  var choix = null; try { choix = localStorage.getItem('balayo-consent'); } catch (e) {}
+  if (!choix) b.hidden = false;
+  b.addEventListener('click', function (e) {
+    var v = e.target.getAttribute('data-consent'); if (!v) return;
+    try { localStorage.setItem('balayo-consent', v); } catch (err) {}
+    b.hidden = true;
+    if (v === 'granted' && window.balayoActiverSuivi) window.balayoActiverSuivi();
+  });
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('[data-gerer-cookies]')) { e.preventDefault(); b.hidden = false; }
+  });
+})();
+</script>
 </body>
 </html>
