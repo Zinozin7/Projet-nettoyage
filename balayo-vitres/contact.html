@@ -84,6 +84,8 @@ document.addEventListener('DOMContentLoaded', function () {
       method: 'POST', headers: {'Accept': 'application/json'}, body: data, keepalive: true
     }).then(function (r) { return r.json(); }).then(function (d) {
       if (d.success !== true) throw new Error('envoi');
+      // Conversion Google Ads : seulement pour une vraie demande de devis.
+      if (window.balayoConv && data.get('client') !== 'Candidature') window.balayoConv('form');
     }).catch(function () {
       // Échec : on remet la saisie et on prévient le visiteur.
       data.forEach(function (v, k) { var f = form.elements[k]; if (f && f.type !== 'hidden' && f.type !== 'checkbox') f.value = v; });
@@ -240,6 +242,7 @@ document.addEventListener('DOMContentLoaded', function () {
               <option value="Particulier">Un particulier</option>
               <option value="Professionnel">Un professionnel</option>
               <option value="Syndic / copropriété">Un syndic ou une copropriété</option>
+              <option value="Candidature">Une personne qui souhaite nous rejoindre (candidature)</option>
             </select>
           </div>
           <div class="form-row">

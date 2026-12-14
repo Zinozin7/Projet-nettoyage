@@ -2,6 +2,8 @@
 pages légales, 404, sitemap et robots.txt."""
 import os
 
+import suivi
+
 from layout import (
     SITE, PHONE, PHONE_TEL, EMAIL, LASTMOD, icon, check_list, section_head, faq_block, faq_schema,
     cta_final, steps_block, breadcrumb_html, breadcrumb_schema, business_schema, service_schema, page,
@@ -397,6 +399,7 @@ def contact():
               <option value="Particulier">Un particulier</option>
               <option value="Professionnel">Un professionnel</option>
               <option value="Syndic / copropriété">Un syndic ou une copropriété</option>
+              <option value="Candidature">Une personne qui souhaite nous rejoindre (candidature)</option>
             </select>
           </div>
           <div class="form-row">
@@ -452,6 +455,8 @@ document.addEventListener('DOMContentLoaded', function () {
       method: 'POST', headers: {'Accept': 'application/json'}, body: data, keepalive: true
     }).then(function (r) { return r.json(); }).then(function (d) {
       if (d.success !== true) throw new Error('envoi');
+      // Conversion Google Ads : seulement pour une vraie demande de devis.
+      if (window.balayoConv && data.get('client') !== 'Candidature') window.balayoConv('form');
     }).catch(function () {
       // Échec : on remet la saisie et on prévient le visiteur.
       data.forEach(function (v, k) { var f = form.elements[k]; if (f && f.type !== 'hidden' && f.type !== 'checkbox') f.value = v; });
@@ -529,9 +534,7 @@ def confidentialite():
       <p>Vos données sont destinées à Balayo et ne sont ni vendues ni transmises à des tiers à des fins commerciales.</p>
       <h2>Vos droits</h2>
       <p>Conformément à la réglementation en vigueur, vous disposez d'un droit d'accès, de rectification et de suppression de vos données personnelles. Pour exercer ces droits, contactez-nous au <a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a>, via notre <a href="/contact" class="text-link">formulaire de contact</a> ou par courrier à l'adresse du siège.</p>
-      <h2>Cookies</h2>
-      <p>Ce site utilise uniquement des cookies techniques, nécessaires à son bon fonctionnement (affichage des pages, police de caractères, envoi du formulaire). Ces cookies ne nécessitent pas votre consentement.</p>
-      <p>Si des outils de mesure d'audience ou de publicité venaient à être ajoutés, ils ne seraient activés qu'après recueil de votre consentement, via un bandeau vous permettant de les accepter ou de les refuser. Cette page serait alors mise à jour.</p>""",
+{suivi.texte_confidentialite()}""",
           "Politique de confidentialité de Balayo Vitres : données du formulaire de devis, durée de conservation, cookies et exercice de vos droits.")
 
 

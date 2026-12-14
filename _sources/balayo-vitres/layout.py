@@ -1,6 +1,8 @@
 """Gabarit commun (en-tête, pied de page, SEO) du site nettoyage-vitres-idf.fr."""
 import json
 
+import suivi
+
 SITE = "https://nettoyage-vitres-idf.fr"
 BRAND = "Balayo Vitres"
 PHONE = "07 86 43 80 05"
@@ -310,7 +312,7 @@ def footer():
       <span>&copy; <span id="year"></span> Balayo Vitres — Tous droits réservés.</span>
       <div style="display:flex;gap:18px;">
         <a href="/mentions-legales">Mentions légales</a>
-        <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+        <a href="/politique-de-confidentialite">Politique de confidentialité</a>{suivi.lien_footer()}
       </div>
     </div>
   </div>
@@ -326,7 +328,7 @@ def footer():
 </a>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="/assets/js/main.js"></script>
+<script src="/assets/js/main.js"></script>{suivi.bandeau()}
 """
 
 
@@ -360,7 +362,7 @@ def page(path, title, description, body, schemas=(), og_desc=None, noindex=False
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
-{blocks}{extra_head}
+{blocks}{extra_head}{suivi.head()}
 </head>
 <body>
 
