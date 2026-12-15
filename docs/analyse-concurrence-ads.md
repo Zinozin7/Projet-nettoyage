@@ -25,7 +25,7 @@ Superposition avec nous : isoclean 40 %, proclean-idf 26 %, vitrissimo 24 %, vit
 # Rapports Google Ads reçus le 15 déc. 2026 (toute la période)
 - Totaux : 670 impressions, 24 clics, CTR 3,58 %, CPC moyen 3,83 €, coût 91,91 €, 0 conversion (suivi actif seulement depuis le 14 déc.).
 - Tous les mots clés en correspondance exacte. Meilleurs : [nettoyage vitres particulier] 7 clics, [nettoyage vitres] 6, [société de nettoyage vitres] 5. [entreprise nettoyage vitres] 120 impressions, 0 clic. [nettoyage vitres maison] « faible qualité ».
-- Problème trouvé : mots clés à exclure (groupe d'annonces) qui bloquent des clients : [nettoyage de vitres], [lavage de vitres], [lavage vitre], [lavage vitre maison], [lavage carreaux], [lavage de carreaux], [nettoyage carreaux], [femme de menage vitre] → à retirer.
+- Exclusions existantes revues avec l'utilisateur (15 déc.) : on les garde toutes ([nettoyage de vitres], [lavage de vitres] = intention mélangée, souvent bricolage ; [femme de menage vitre] = cherche à payer peu). Surveiller [nettoyage vitres] (CTR 2,5 %) : le mettre en pause s'il n'apporte aucun contact d'ici début janvier.
 - Environ 12 € dépensés sur des recherches « comment nettoyer… » (maintenant exclues). À ajouter : nettoyant, robot, emploi, recrutement, salaire, formation, voiture, acheter, achat, meilleur, comparatif.
 - Annonces : aucun titre avec le prix, l'avance immédiate -50 %, la note 5/5 ou la ville (Lagny). Tous les concurrents affichent -50 %.
 - Insights du 15 déc. : taux d'impressions 67 %, haut de page 64 %, tout en haut 7 % (isoclean 81 %). Nouveaux : declicnet.fr, groupe-france-clean.fr, wecasa.fr, net-idf.fr.
