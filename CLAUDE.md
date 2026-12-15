@@ -7,7 +7,7 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 - Services à la personne **uniquement via la coopérative Unipros** (n° SAP850484650). Formule : « Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré ». Pas de logo Unipros tant qu'Unipros ne l'a pas fourni (demande envoyée en décembre 2026).
 - Avance immédiate et crédit d'impôt : **particuliers seulement**, jamais pour les pros.
 - Vitres : prix plein 90 €, « à partir de 45 € avec l'avance immédiate » (confirmé).
-- Intervention sous 48 h : confirmé vrai par l'utilisateur (15 déc. 2026), utilisable dans les annonces et sur le site.
+- Intervention sous 48 h : confirmé vrai par l'utilisateur (15 déc. 2026), utilisable dans les annonces ; NE PAS l'écrire sur le site pour le moment (demande du 15 déc. 2026).
 - Google : afficher 5/5, **jamais le nombre d'avis**.
 - Une seule fiche Google Business Profile (Balayo, Torcy). Ne jamais inventer d'avis ou de témoignage.
 - Références en attente d'accord : un syndic (une résidence). Ne rien publier sans leur accord écrit.
