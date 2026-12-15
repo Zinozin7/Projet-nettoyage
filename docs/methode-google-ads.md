@@ -64,3 +64,6 @@ Distinguer le particulier **qui veut payer un service** de celui **qui veut le f
 
 ## Règles Balayo à respecter dans toute annonce
 Vocabulaire et faits : voir `CLAUDE.md` (avance immédiate et crédit d'impôt = particuliers seulement ; Unipros ; 5/5 sans nombre d'avis ; mots interdits : chiffrage, nettoyage soigné, réglé le jour J, contrat, hors heures d'ouverture ; départements écrits en entier).
+
+## Si le site n'est pas (encore) accessible
+Cas de balayo.fr au 15 déc. 2026 : pas d'accès au site. Faire tout de suite ce qui se règle dans Google Ads (étapes 2 à 5 : rapports, exclusions, annonces, composants, concurrence, URL finale vers la meilleure page existante). Reporter ce qui demande de modifier le site (balise et conversions de l'étape 1, Clarity) à la récupération des accès.
