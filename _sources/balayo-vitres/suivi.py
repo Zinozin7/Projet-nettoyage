@@ -69,7 +69,7 @@ def bandeau():
         return ""
     return """
 <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
-  <p>""" + ("Nous utilisons des cookies de mesure (Google Ads et Microsoft Clarity) pour savoir si nos annonces vous ont amené ici et comment le site est utilisé. Ils ne sont déposés qu'avec votre accord." if CLARITY_ID else "Nous utilisons un cookie de mesure Google Ads pour savoir si nos annonces vous ont amené ici. Il n'est déposé qu'avec votre accord.") + """ <a href="/politique-de-confidentialite#cookies">En savoir plus</a></p>
+  <p>""" + ("Avec votre accord, nous utilisons des cookies pour mesurer l'efficacité de nos annonces et améliorer le site." if CLARITY_ID else "Avec votre accord, nous utilisons un cookie pour mesurer l'efficacité de nos annonces.") + """ <a href="/politique-de-confidentialite#cookies">En savoir plus</a></p>
   <div class="cookie-actions">
     <button type="button" class="btn btn-outline" data-consent="denied">Refuser</button>
     <button type="button" class="btn btn-outline" data-consent="granted">Accepter</button>
