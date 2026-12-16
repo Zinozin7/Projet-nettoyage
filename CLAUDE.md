@@ -48,6 +48,7 @@ Chaque mois (vers le 10) :
 
 ### Suivi Search Console
 - 13 déc. 2026 (export) : premières impressions le 11 déc. : 8 impressions, 0 clic, position moyenne ~77. Pages vues : Lagny (5), Seine-et-Marne (2), Yvelines (1). Requêtes : « nettoyage vitres 77 », « vitrier lagny sur marne », « nettoyage vitres yvelines », « nettoyage de bureaux a lagny sur marne » (→ à viser par le site nettoyage 94).
+- 16 déc. 2026 (export) : impressions en hausse 8 → 13 → 19 → 20 par jour (11-14 déc.), 60 au total, 0 clic, position ~72. Pages : Yvelines (20), Lagny (14), Seine-et-Marne (9), Essonne (6, position 54), Torcy (6), après travaux (3, 1re page de la vague du 11 déc. vue). Requêtes avec numéro de département (77, 78, 91) : titres déjà « Département (numéro) ». Hors sujet : vitrier, vitres teintées.
 
 ### Indexations demandées dans Search Console
 - 11 déc. 2026 : / , /nettoyage-vitres-particuliers, /nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne.
