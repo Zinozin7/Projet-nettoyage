@@ -38,7 +38,7 @@ Chaque mois (vers le 10) :
 1. Demander à l'utilisateur ses captures Search Console (Performances + Pages) et vérifier que la vague précédente est indexée.
 2. Ajouter **une vague d'environ 10 pages** : nouvelles villes (rayonner depuis Lagny vers toute l'Île-de-France), et/ou pages par situation, et/ou guides. Chaque page avec un **vrai texte local distinct**, code postal dans le titre.
 3. Mettre à jour les cartes des pages département et le sitemap (automatique via build.py).
-4. Vérifier (43+ pages, liens, mobile, mots interdits), publier, vérifier en ligne.
+4. **Montrer à l'utilisateur la liste et le contenu des nouvelles pages (ce qu'elles promettent) et attendre son accord avant de publier.** Puis vérifier (43+ pages, liens, mobile, mots interdits), publier, vérifier en ligne.
 5. Donner à l'utilisateur la **liste des URL à indexer** dans Search Console (Inspection de l'URL → Demander une indexation), ~10 par jour maximum, en tapant l'adresse sans espace ni caractère autour.
 
 ### Historique des vagues
