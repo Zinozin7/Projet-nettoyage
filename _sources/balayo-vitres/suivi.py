@@ -13,7 +13,7 @@ LIBELLES = {
     "wa": "-bnUCKbcvcwdEO79m-dE",         # conversion « Vitres – Clic WhatsApp » (facultatif)
 }
 # Microsoft Clarity (enregistrements de visites), chargé seulement après « Accepter ».
-CLARITY_ID = ""                         # ex. "abcd1234ef" (identifiant du projet Clarity)
+CLARITY_ID = "zu6vanc374"                         # ex. "abcd1234ef" (identifiant du projet Clarity)
 
 ACTIF = bool(GADS_ID)
 
