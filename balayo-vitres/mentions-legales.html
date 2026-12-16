@@ -41,6 +41,7 @@
   ]
 }
 </script>
+<script data-goatcounter="https://balayo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 (function () {
   var C = {"id": "AW-18470076142", "l": {"form": "eUhhCIu0xMwdEO79m-dE", "tel": "zftFCLerxcwdEO79m-dE", "wa": "-bnUCKbcvcwdEO79m-dE"}, "cl": "zu6vanc374"};
@@ -276,6 +277,7 @@
     var v = e.target.getAttribute('data-consent'); if (!v) return;
     try { localStorage.setItem('balayo-consent', v); } catch (err) {}
     b.hidden = true;
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'cookies-' + (v === 'granted' ? 'accepte' : 'refuse'), title: 'Bandeau cookies', event: true });
     if (v === 'granted' && window.balayoActiverSuivi) window.balayoActiverSuivi();
   });
   document.addEventListener('click', function (e) {
