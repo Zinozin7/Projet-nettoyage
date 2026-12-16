@@ -28,6 +28,7 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 - Méthode Google Ads réutilisable pour toute campagne : `docs/methode-google-ads.md`.
 - Microsoft Clarity (enregistrements de visites) : ACTIF depuis le 16 déc. 2026, CLARITY_ID = zu6vanc374 (projet « Nettoyage vitres IDF »). Chargé seulement après « Accepter » ; textes du bandeau et de la confidentialité changent automatiquement.
 - GoatCounter (statistiques de visites SANS cookie, exempté de consentement CNIL) : ACTIF depuis le 16 déc. 2026, compte « balayo » (balayo.goatcounter.com). Compte aussi les clics du bandeau : événements « cookies-accepte » / « cookies-refuse ». Bouton d'opposition dans la page confidentialité (localStorage skipgc). check.js montre des erreurs ERR_TUNNEL pour gc.zgo.at : normal (hôte non autorisé dans le bac à sable).
+- 16 déc. 2026 : sur mobile (≤ 900 px), haut de page réorganisé : texte et boutons Devis / Appeler avant la photo (règle ajoutée à la fin de balayo-vitres/assets/css/style.css). Captures avant/après : docs/captures/.
 - Search Console : propriété « Domaine » ; sitemap soumis avec l'URL complète `https://nettoyage-vitres-idf.fr/sitemap.xml`. Je n'ai pas accès aux données : l'utilisateur envoie captures ou exports.
 
 ## Méthode SEO mensuelle (inspirée de Nova Clean)
