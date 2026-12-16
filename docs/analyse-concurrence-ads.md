@@ -29,3 +29,10 @@ Superposition avec nous : isoclean 40 %, proclean-idf 26 %, vitrissimo 24 %, vit
 - Environ 12 € dépensés sur des recherches « comment nettoyer… » (maintenant exclues). À ajouter : nettoyant, robot, emploi, recrutement, salaire, formation, voiture, acheter, achat, meilleur, comparatif.
 - Annonces : aucun titre avec le prix, l'avance immédiate -50 %, la note 5/5 ou la ville (Lagny). Tous les concurrents affichent -50 %.
 - Insights du 15 déc. : taux d'impressions 67 %, haut de page 64 %, tout en haut 7 % (isoclean 81 %). Nouveaux : declicnet.fr, groupe-france-clean.fr, wecasa.fr, net-idf.fr.
+
+# Journée du 16 déc. 2026 (1er jour avec les nouvelles annonces et le bon site)
+- 47 impressions, 6 clics, CTR 12,8 % (contre 3,6 % avant), CPC 3,93 €, coût 23,55 €, 0 conversion.
+- Termes : « tarif nettoyage vitres particulier » 3 clics, « nettoyage des vitres » 2 clics : tous pertinents. Passés malgré les exclusions : « nettoyer vitre très sale », « lave vitre maison » (impressions seulement) → proposer les exclusions « nettoyer » et « lave vitre ».
+- Meilleurs titres : Laveur de Vitres à Domicile (35 impr, 6 clics), Nettoyage de Vitres Dès 45 € (26/6), Particuliers : -50 % Immédiat (27/4). « Partout en Île-de-France » : 0 impression.
+- Liens annexes très utilisés (baies vitrées 23 impr, particuliers 17, devis 12). Erreur : lien « Baies vitrées et vérandas » avec 2 fois « Grandes surfaces vitrées ». Accroches absentes du rapport (pas enregistrées ?).
+- Insights : taux d'impressions 67 %, haut de page 84 %, tout en haut 35 % (contre 7 % le 15 déc.). Nouveaux : o2.fr, nettoyagebureauxparis.fr, cielbleu-proprete.fr, pro-net.fr, centreservices.fr.
