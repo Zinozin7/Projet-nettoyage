@@ -43,7 +43,7 @@
 </script>
 <script>
 (function () {
-  var C = {"id": "AW-18470076142", "l": {"form": "eUhhCIu0xMwdEO79m-dE", "tel": "zftFCLerxcwdEO79m-dE", "wa": "-bnUCKbcvcwdEO79m-dE"}};
+  var C = {"id": "AW-18470076142", "l": {"form": "eUhhCIu0xMwdEO79m-dE", "tel": "zftFCLerxcwdEO79m-dE", "wa": "-bnUCKbcvcwdEO79m-dE"}, "cl": ""};
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   var charge = false;
@@ -56,6 +56,13 @@
     var s = document.createElement('script');
     s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + C.id;
     document.head.appendChild(s);
+    if (C.cl) {
+      window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      var m = document.createElement('script');
+      m.async = true; m.src = 'https://www.clarity.ms/tag/' + C.cl;
+      document.head.appendChild(m);
+      window.clarity('consent');
+    }
   };
   window.balayoConv = function (k) {
     if (!accord() || !C.l[k]) return;
