@@ -36,3 +36,4 @@ Superposition avec nous : isoclean 40 %, proclean-idf 26 %, vitrissimo 24 %, vit
 - Meilleurs titres : Laveur de Vitres à Domicile (35 impr, 6 clics), Nettoyage de Vitres Dès 45 € (26/6), Particuliers : -50 % Immédiat (27/4). « Partout en Île-de-France » : 0 impression.
 - Liens annexes très utilisés (baies vitrées 23 impr, particuliers 17, devis 12). Erreur : lien « Baies vitrées et vérandas » avec 2 fois « Grandes surfaces vitrées ». Accroches absentes du rapport (pas enregistrées ?).
 - Insights : taux d'impressions 67 %, haut de page 84 %, tout en haut 35 % (contre 7 % le 15 déc.). Nouveaux : o2.fr, nettoyagebureauxparis.fr, cielbleu-proprete.fr, pro-net.fr, centreservices.fr.
+- « nettoyage des vitres » (2 clics le 16 déc.) : gardé, à surveiller 1-2 semaines puis exclure si aucun contact (décision du 16 déc.). L'utilisateur préfère exclure les termes exacts plutôt que des mots larges.
