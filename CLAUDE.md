@@ -33,6 +33,13 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 - 16 déc. 2026 : sur mobile (≤ 900 px), haut de page réorganisé : texte et boutons Devis / Appeler avant la photo (règle ajoutée à la fin de balayo-vitres/assets/css/style.css). Captures avant/après : docs/captures/.
 - Search Console : propriété « Domaine » ; sitemap soumis avec l'URL complète `https://nettoyage-vitres-idf.fr/sitemap.xml`. Je n'ai pas accès aux données : l'utilisateur envoie captures ou exports.
 
+## À faire (liste courante, à rappeler à l'utilisateur)
+- 19 déc. 2026 : vérifier dans Google Ads (Objectifs > Récapitulatif) que « Envoi de formulaire de lead » est passé en Active après le test du 18 déc. Sinon, capture.
+- 19 déc. 2026 : capture de la durée minimale d'un appel (Objectifs > Conversions > Toutes les conversions > « Appels à partir des annonces ») ; conseillé 60 s.
+- Indexations Search Console : suivre la file d'attente ci-dessous (~10 par jour).
+- Tous les 2-3 jours : captures Google Ads (termes de recherche), GoatCounter (case Campaigns « vitres »), vidéos Clarity de plus de 5 s (filmées en .mp4).
+- 2 janv. 2027 : budget vitres à 20 €/jour. Vers le 10 janv. : vague de pages (montrer avant publication).
+
 ## Méthode SEO mensuelle (inspirée de Nova Clean)
 Analyse complète et liste des communes couvertes par Nova Clean : **`docs/analyse-novaclean.md`** (ne pas redemander le plan du site à l'utilisateur).
 
