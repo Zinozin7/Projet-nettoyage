@@ -34,7 +34,7 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 - Search Console : propriété « Domaine » ; sitemap soumis avec l'URL complète `https://nettoyage-vitres-idf.fr/sitemap.xml`. Je n'ai pas accès aux données : l'utilisateur envoie captures ou exports.
 
 ## À faire (liste courante, à rappeler à l'utilisateur)
-- 19 déc. 2026 : vérifier dans Google Ads (Objectifs > Récapitulatif) que « Envoi de formulaire de lead » est passé en Active après le test du 18 déc. Sinon, capture.
+- 19 déc. 2026 : vérifier dans Google Ads (Objectifs > Conversions > Toutes les conversions) que « Vitres – Formulaire devis », « Vitres – Clic téléphone » et « Vitres – Clic WhatsApp » ne sont plus en « Mauvaise configuration » (jamais de signal avant les tests du 18 déc. ; clics de test téléphone/WhatsApp proposés le 18 déc. = conversions de test à ne pas compter). Sinon, capture.
 - Indexations Search Console : suivre la file d'attente ci-dessous (~10 par jour).
 - Tous les 2-3 jours : captures Google Ads (termes de recherche), GoatCounter (case Campaigns « vitres »), vidéos Clarity de plus de 5 s (filmées en .mp4).
 - 2 janv. 2027 : budget vitres à 20 €/jour. Vers le 10 janv. : vague de pages (montrer avant publication).
