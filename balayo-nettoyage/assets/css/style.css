@@ -1976,3 +1976,11 @@ h3 { font-weight: 700; }
 .services-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1024px) { .services-grid.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .services-grid.cols-4 { grid-template-columns: 1fr; } }
+
+/* Photo du haut : avant/après visible en entier, encadré note et prix SOUS la photo */
+.hero-media, .hero-media.is-wide { aspect-ratio: auto; background: #fff; }
+.hero-media img { aspect-ratio: auto; height: auto; object-fit: contain; display: block; }
+.hero-media::after { bottom: auto; height: 0; }
+.hero-media .glass-card { position: static; margin: 0; border-radius: 0; border: 0; border-top: 1px solid var(--border); background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; padding: 16px 20px; }
+@media (max-width: 600px) { .hero-media .glass-card { display: flex; } }
+@media (max-width: 900px) { .hero-media, .hero-media.is-wide { aspect-ratio: auto; } }
