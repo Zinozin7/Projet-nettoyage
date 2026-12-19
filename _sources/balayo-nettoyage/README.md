@@ -10,4 +10,5 @@ Même méthode que le site vitres (nettoyage-vitres-idf.fr), contenu propre au m
 - Pas de textile (canapé, tapis, matelas). Avis : uniquement les vrais avis Google, 5/5 sans le nombre.
 - Mots interdits : chiffrage, nettoyage soigné, réglé le jour J, contrat, hors heures d'ouverture.
 - 1re série (19 déc. 2026) : 31 pages (accueil, particuliers, pros, avance immédiate, zones, contact,
-  légales, 7 situations, 8 départements, 8 villes). Ensuite : ~10 pages par mois, montrées avant publication.
+  légales, 7 situations, 8 départements, 8 villes), validée par l'utilisateur le 19 déc. 2026.
+  En attente : nom de domaine (puis mise en ligne et suivi Google Ads). Ensuite : ~10 pages par mois, montrées avant publication.
