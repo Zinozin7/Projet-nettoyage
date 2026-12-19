@@ -16,8 +16,15 @@ PAGES = {
 }
 
 
+# Pages professionnelles : pas de photo tant qu'il n'y a pas de vraie photo de locaux pro
+# (la photo four/chauffe-eau est une intervention chez un particulier).
+SANS_PHOTO = {"/nettoyage-professionnels", "/entretien-de-locaux-professionnels", "/nettoyage-de-fin-de-chantier"}
+
+
 def visuel(path, alt_defaut):
-    """Renvoie (src, largeur, hauteur, alt, large) pour la page."""
+    """Renvoie (src, largeur, hauteur, alt, large) pour la page, ou None : pas de photo."""
+    if path in SANS_PHOTO:
+        return None
     if path in PAGES:
         src, w, h, alt = PAGES[path]
         return src, w, h, alt, False

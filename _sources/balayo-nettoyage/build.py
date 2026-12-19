@@ -92,7 +92,11 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
 
 
 def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=None):
-    src, w, h, alt, large = visuel(path, alt)
+    v = visuel(path, alt)
+    if v is None:
+        image = False
+        v = ("", 0, 0, "", False)
+    src, w, h, alt, large = v
     carte = "" if large else f'\n        <div class="glass-card"><span><strong>{glass[0][0]}</strong>{glass[0][1]}</span><span><strong>{glass[1][0]}</strong>{glass[1][1]}</span></div>'
     items = "\n".join(f"          <li>{icon(i)}{t}</li>" for i, t in reassurance)
     media = f"""
