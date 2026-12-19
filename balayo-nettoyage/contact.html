@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devis gratuit : ménage et nettoyage en Île-de-France | Balayo</title>
+<meta name="description" content="Devis gratuit pour un ménage à domicile, une remise en état ou le nettoyage de vos locaux en Île-de-France. Formulaire ou téléphone au 07 86 43 80 05.">
+<link rel="canonical" href="https://domaine-a-choisir.fr/contact">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Balayo">
+<meta property="og:title" content="Devis gratuit : ménage et nettoyage en Île-de-France | Balayo">
+<meta property="og:description" content="Devis gratuit pour un ménage à domicile, une remise en état ou le nettoyage de vos locaux en Île-de-France. Formulaire ou téléphone au 07 86 43 80 05.">
+<meta property="og:url" content="https://domaine-a-choisir.fr/contact">
+<meta property="og:image" content="https://domaine-a-choisir.fr/assets/img/photos/hero-accueil.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#0d2a52">
+<meta name="claude:search" content="Site d'une entreprise de nettoyage et de ménage en Île-de-France : pages particuliers, professionnels, avance immédiate du crédit d'impôt, zones d'intervention et demande de devis.">
+
+<link rel="icon" href="/assets/img/logo-balayo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://domaine-a-choisir.fr/#entreprise",
+  "name": "Balayo",
+  "description": "Entreprise de nettoyage et de ménage pour particuliers et professionnels en Île-de-France.",
+  "telephone": "+33786438005",
+  "url": "https://domaine-a-choisir.fr",
+  "image": "https://domaine-a-choisir.fr/assets/img/photos/hero-accueil.jpg",
+  "logo": "https://domaine-a-choisir.fr/assets/img/logo-balayo.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "28 Avenue de la Victoire",
+    "postalCode": "77400",
+    "addressLocality": "Lagny-sur-Marne",
+    "addressRegion": "Île-de-France",
+    "addressCountry": "FR"
+  },
+  "areaServed": [
+    "Île-de-France"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://domaine-a-choisir.fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact",
+      "item": "https://domaine-a-choisir.fr/contact"
+    }
+  ]
+}
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var ok = document.getElementById('form-success');
+  function merci() { if (ok) { ok.classList.add('is-visible'); ok.scrollIntoView({block: 'center', behavior: 'smooth'}); } }
+  if (/[?&]envoye=1/.test(location.search)) merci();
+  var form = document.querySelector('.contact-form');
+  if (!form) return;
+  // « Vous êtes » : n'affiche que les besoins qui correspondent.
+  var sel = document.getElementById('cf-besoin');
+  function filtre() {
+    var qui = form.querySelector('input[name=client]:checked').value, first = null;
+    Array.prototype.forEach.call(sel.options, function (o) {
+      var f = o.getAttribute('data-for'); var vis = !f || f === qui;
+      o.hidden = !vis; o.disabled = !vis; if (vis && !first) first = o;
+    });
+    if (sel.selectedOptions[0] && sel.selectedOptions[0].disabled) sel.value = first.value;
+  }
+  form.querySelectorAll('input[name=client]').forEach(function (r) { r.addEventListener('change', filtre); });
+  filtre();
+  if (!window.fetch) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('button[type=submit]');
+    var label = btn.textContent;
+    var data = new FormData(form);
+    btn.disabled = true; btn.textContent = 'Demande envoyée';
+    form.reset(); filtre(); merci();
+    fetch(form.action, {
+      method: 'POST', headers: {'Accept': 'application/json'}, body: data, keepalive: true
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (d.success !== true) throw new Error('envoi');
+      if (window.balayoConv) window.balayoConv('form');
+    }).catch(function () {
+      data.forEach(function (v, k) { var f = form.elements[k]; if (f && f.type !== 'hidden' && f.type !== 'checkbox' && f.type !== 'radio' && !(f instanceof RadioNodeList)) f.value = v; });
+      if (ok) { ok.classList.remove('is-visible'); }
+      var err = document.getElementById('form-error');
+      if (err) { err.classList.add('is-visible'); err.scrollIntoView({block: 'center', behavior: 'smooth'}); }
+      btn.disabled = false; btn.textContent = label;
+    });
+  });
+});
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Balayo, accueil"><img src="/assets/img/logo-balayo.jpg" alt="" width="42" height="42"><span class="logo-name">Balayo<span>Nettoyage</span></span></a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="/menage-a-domicile" class="nav-link">Particuliers</a></li>
+        <li><a href="/nettoyage-professionnels" class="nav-link">Professionnels</a></li>
+        <li><a href="/avance-immediate" class="nav-link nav-ai">Avance immédiate</a></li>
+        <li><a href="/zones-d-intervention" class="nav-link">Zones</a></li>
+        <li><a href="/contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:0786438005" class="header-phone">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="header-phone-text">07 86 43 80 05</span>
+      </a>
+      <a href="/contact" class="btn btn-primary">Devis gratuit</a>
+      <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" aria-label="Menu mobile">
+  <div class="mobile-menu-header">
+    <a href="/" class="logo"><img src="/assets/img/logo-balayo.jpg" alt="" width="42" height="42"><span class="logo-name">Balayo<span>Nettoyage</span></span></a>
+    <button class="mobile-menu-close" aria-label="Fermer le menu">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu-body">
+    <a href="/">Accueil</a>
+    <a href="/menage-a-domicile">Particuliers</a>
+    <a href="/nettoyage-professionnels">Professionnels</a>
+    <a href="/avance-immediate">Avance immédiate</a>
+    <a href="/zones-d-intervention">Zones</a>
+    <a href="/contact">Contact</a>
+    <a href="tel:0786438005">07 86 43 80 05</a>
+    <a href="/contact" class="btn btn-primary">Devis gratuit</a>
+  </div>
+</div>
+
+<main>
+
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="/">Accueil</a>
+      <span class="sep">/</span>
+      <span>Contact</span>
+    </nav>
+  </div>
+
+  <section class="hero" style="padding-bottom:40px;">
+    <div class="container hero-grid hero-grid-solo">
+      <div class="hero-text">
+        <span class="eyebrow">Devis gratuit</span>
+        <h1>Demandez votre <b>devis gratuit</b></h1>
+        <p class="lead">Dites-nous qui vous êtes et ce dont vous avez besoin : nous revenons vers vous rapidement. Vous pouvez aussi appeler le <a href="tel:0786438005" class="text-link">07 86 43 80 05</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint" style="padding-top:40px;">
+    <div class="container split" style="align-items:flex-start;">
+      <div>
+        <div class="form-success" id="form-success">Merci, votre demande a bien été envoyée. Nous revenons vers vous très rapidement.</div>
+        <div class="form-success form-error" id="form-error">L'envoi n'a pas abouti. Réessayez dans un instant ou appelez-nous au <a href="tel:0786438005">07 86 43 80 05</a>.</div>
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="077a16c6-12c8-4e26-9a6e-1c032449a65b">
+          <input type="hidden" name="subject" value="Nouvelle demande de devis - Balayo Nettoyage">
+          <input type="hidden" name="from_name" value="Site Balayo Nettoyage">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+          <fieldset class="choice-row">
+            <legend>Vous êtes</legend>
+            <label class="choice"><input type="radio" name="client" value="Particulier" checked><span><strong>Un particulier</strong>Appartement ou maison, −50 % avec l'avance immédiate</span></label>
+            <label class="choice"><input type="radio" name="client" value="Professionnel"><span><strong>Un professionnel</strong>Bureaux, commerce, copropriété, chantier</span></label>
+          </fieldset>
+          <div class="form-row">
+            <label for="cf-besoin">Votre besoin</label>
+            <select id="cf-besoin" name="besoin">
+              <option data-for="Particulier">Ménage à domicile</option>
+              <option data-for="Particulier">Remise en état / état des lieux</option>
+              <option data-for="Particulier">Après dégât des eaux</option>
+              <option data-for="Particulier">Après incendie</option>
+              <option data-for="Particulier">Logement Diogène</option>
+              <option data-for="Professionnel">Bureaux ou locaux</option>
+              <option data-for="Professionnel">Commerce ou cabinet</option>
+              <option data-for="Professionnel">Parties communes</option>
+              <option data-for="Professionnel">Fin de chantier</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="cf-name">Nom</label>
+            <input type="text" id="cf-name" name="nom" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="cf-phone">Téléphone</label>
+            <input type="tel" id="cf-phone" name="telephone" autocomplete="tel" required>
+          </div>
+          <div class="form-row">
+            <label for="cf-email">E-mail (facultatif)</label>
+            <input type="email" id="cf-email" name="email" autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="cf-dept">Département</label>
+            <select id="cf-dept" name="departement">
+              <option value="Paris">Paris</option>
+              <option value="Seine-et-Marne">Seine-et-Marne</option>
+              <option value="Yvelines">Yvelines</option>
+              <option value="Essonne">Essonne</option>
+              <option value="Hauts-de-Seine">Hauts-de-Seine</option>
+              <option value="Seine-Saint-Denis">Seine-Saint-Denis</option>
+              <option value="Val-de-Marne">Val-de-Marne</option>
+              <option value="Val-d'Oise">Val-d'Oise</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="cf-city">Commune</label>
+            <input type="text" id="cf-city" name="commune" autocomplete="address-level2" required>
+          </div>
+          <div class="form-row">
+            <label for="cf-surface">Surface approximative (m²)</label>
+            <input type="number" id="cf-surface" name="surface" min="0" inputmode="numeric">
+          </div>
+          <div class="form-row">
+            <label for="cf-message">Votre message</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Nombre de pièces, état du logement ou des locaux, date souhaitée..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer ma demande de devis</button>
+          <p class="form-note">Vos informations servent uniquement à répondre à votre demande. Voir notre <a href="/politique-de-confidentialite" class="text-link">politique de confidentialité</a>.</p>
+        </form>
+      </div>
+
+      <div>
+        <h2>Nos coordonnées</h2>
+        <ul class="check-list" style="margin-top:24px;">
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:0786438005" class="text-link">07 86 43 80 05</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Siège : 28 avenue de la Victoire, 77400 Lagny-sur-Marne</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>Intervention dans toute l'Île-de-France</span></li>
+        </ul>
+        <div style="margin-top:36px;">
+          <h3>Pour un devis précis, indiquez-nous</h3>
+          <ul class="check-list">
+          <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>Votre commune et le type de lieu</li>
+          <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>La surface et le nombre de pièces</li>
+          <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>L'état général et la date souhaitée</li>
+          <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>Pour les professionnels : la fréquence souhaitée</li>
+        </ul>
+        </div>
+        <div style="margin-top:36px;">
+          <p>Particulier ? Découvrez <a href="/avance-immediate" class="text-link">l'avance immédiate</a> : vous ne payez que la moitié. Pour vos vitres, rendez-vous sur <a href="https://nettoyage-vitres-idf.fr/" class="text-link">Balayo Vitres</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid footer-grid-4">
+      <div class="footer-brand">
+        <a href="/" class="logo">Balayo&nbsp;<span>Nettoyage</span></a>
+        <p>Entreprise de nettoyage et de ménage pour les particuliers et les professionnels, dans toute l'Île-de-France.</p>
+        <p style="margin-top:14px;">Pour vos vitres : <a href="https://nettoyage-vitres-idf.fr/" class="text-link">Balayo Vitres</a>.</p>
+      </div>
+      <div>
+        <h4>Particuliers</h4>
+        <ul>
+          <li><a href="/menage-a-domicile">Ménage à domicile</a></li>
+          <li><a href="/nettoyage-appartement">Nettoyage d'appartement</a></li>
+          <li><a href="/remise-en-etat-logement">Remise en état avant état des lieux</a></li>
+          <li><a href="/nettoyage-apres-degat-des-eaux">Nettoyage après dégât des eaux</a></li>
+          <li><a href="/nettoyage-apres-incendie">Nettoyage après incendie</a></li>
+          <li><a href="/nettoyage-diogene">Nettoyage Diogène</a></li>
+          <li><a href="/avance-immediate">L'avance immédiate expliquée</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Professionnels</h4>
+        <ul>
+          <li><a href="/nettoyage-professionnels">Nettoyage de bureaux et locaux</a></li>
+          <li><a href="/entretien-de-locaux-professionnels">Entretien de locaux professionnels</a></li>
+          <li><a href="/nettoyage-de-fin-de-chantier">Nettoyage de fin de chantier</a></li>
+        </ul>
+        <h4 style="margin-top:22px;">Zones</h4>
+        <ul>
+          <li><a href="/nettoyage-paris">Paris (75)</a></li>
+          <li><a href="/nettoyage-seine-et-marne">Seine-et-Marne (77)</a></li>
+          <li><a href="/nettoyage-yvelines">Yvelines (78)</a></li>
+          <li><a href="/nettoyage-essonne">Essonne (91)</a></li>
+          <li><a href="/nettoyage-hauts-de-seine">Hauts-de-Seine (92)</a></li>
+          <li><a href="/nettoyage-seine-saint-denis">Seine-Saint-Denis (93)</a></li>
+          <li><a href="/nettoyage-val-de-marne">Val-de-Marne (94)</a></li>
+          <li><a href="/nettoyage-val-d-oise">Val-d'Oise (95)</a></li>
+          <li><a href="/zones-d-intervention">Toutes nos zones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:0786438005">07 86 43 80 05</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Île-de-France</span></li>
+        </ul>
+        <a href="/contact" class="btn btn-outline" style="margin-top:16px;">Demander un devis</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Balayo — Tous droits réservés.</span>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;">
+        <a href="/mentions-legales">Mentions légales</a>
+        <a href="/politique-de-confidentialite">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:0786438005" class="floating-call">
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  07 86 43 80 05
+</a>
+
+<a href="https://wa.me/33786438005?text=Bonjour%20Balayo%2C%20je%20souhaite%20un%20devis%20pour%20un%20nettoyage." class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Contacter Balayo sur WhatsApp">
+  <svg class="icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.868-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.299-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+</a>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+"""Images des pages.
+
+Pour l'instant, une seule vraie photo d'intervention sert de visuel principal :
+assets/img/photos/hero-accueil.jpg (avant/après d'un four et d'un chauffe-eau).
+Les pages qui ont une photo propre sont listées dans PAGES.
+Ne jamais utiliser de photo qui ne vient pas d'une vraie intervention Balayo.
+"""
+
+GENERIQUE = ("/assets/img/photos/hero-accueil.jpg", 1600, 1200,
+             "Avant et après le nettoyage d'un four et du dessus d'un chauffe-eau par Balayo")
+
+# chemin de la page -> (fichier, largeur, hauteur, texte alternatif)
+PAGES = {
+    "/nettoyage-diogene": ("/assets/img/photos/nettoyage-diogene-avant.jpg", 1408, 768,
+                           "Pièce encombrée de vêtements, de sacs et de bouteilles avant un nettoyage Diogène"),
+}
+
+
+def visuel(path, alt_defaut):
+    """Renvoie (src, largeur, hauteur, alt, large) pour la page."""
+    if path in PAGES:
+        src, w, h, alt = PAGES[path]
+        return src, w, h, alt, False
+    src, w, h, alt = GENERIQUE
+    return src, w, h, alt, False
