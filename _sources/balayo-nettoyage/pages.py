@@ -645,6 +645,42 @@ def sitemap_robots():
     print(f"écrit : sitemap.xml ({len(urls)} URLs) et robots.txt")
 
 
+# Anciennes adresses du site balayo.fr (GoHighLevel) -> nouvelles pages.
+# GitHub Pages ne fait pas de redirection serveur : page légère avec canonical + redirection immédiate.
+ANCIENNES = {
+    "/accueil-3092": "/",
+    "/home": "/",
+    "/logement": P_PART,
+    "/nettoyage-de-logement": P_PART,
+    "/entretien-de-locaux": "/entretien-de-locaux-professionnels",
+    "/contactez-nous": "/contact",
+    "/nettoyage-canape-saint-etienne-6956": "/",
+    "/nettoyage-matelas-saint-etienne-6600": "/",
+    "/nettoyage-tapis-saint-etienne-2076": "/",
+}
+
+
+def redirections():
+    for old, new in ANCIENNES.items():
+        url = SITE + new
+        html = f"""<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Balayo</title>
+<link rel="canonical" href="{url}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={new}">
+<script>location.replace("{new}" + location.search + location.hash);</script>
+</head>
+<body><p><a href="{new}">Continuer vers la page</a></p></body>
+</html>
+"""
+        with open(os.path.join(OUT, old.strip("/") + ".html"), "w", encoding="utf-8") as f:
+            f.write(html)
+    print(f"écrit : {len(ANCIENNES)} redirections d'anciennes adresses")
+
+
 def all_pages():
     import situations
     situations.all_situations()
@@ -657,4 +693,5 @@ def all_pages():
     mentions()
     confidentialite()
     page_404()
+    redirections()
     sitemap_robots()

@@ -299,6 +299,7 @@ if __name__ == "__main__":
         ville_page(v)
     import pages
     pages.all_pages()
-    # GitHub Pages : pas de traitement Jekyll. Le fichier CNAME sera ajouté
-    # quand le nom de domaine sera choisi.
+    # GitHub Pages : domaine personnalisé et pas de traitement Jekyll
+    with open(os.path.join(OUT, "CNAME"), "w") as f:
+        f.write("balayo.fr\n")
     open(os.path.join(OUT, ".nojekyll"), "w").close()

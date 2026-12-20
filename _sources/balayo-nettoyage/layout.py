@@ -3,8 +3,8 @@ import json
 
 import suivi
 
-# Nom de domaine à confirmer (choix en cours) : changer ici puis relancer build.py.
-SITE = "https://domaine-a-choisir.fr"
+# Domaine : balayo.fr (transféré chez OVH le 20 déc. 2026). Pour changer : ici + CNAME dans build.py.
+SITE = "https://balayo.fr"
 SITE_VITRES = "https://nettoyage-vitres-idf.fr"
 BRAND = "Balayo"
 PHONE = "07 86 43 80 05"
