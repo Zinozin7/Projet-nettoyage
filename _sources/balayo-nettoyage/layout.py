@@ -105,17 +105,17 @@ def faq_schema(items):
     }
 
 
-def cta_final(title, text="Décrivez votre besoin (type de lieu, surface, commune) et recevez un devis gratuit et sans engagement."):
+def cta_final(title, text="Dites-nous le type de lieu, la surface et la commune : nous revenons vers vous avec un devis gratuit, sans obligation."):
     return f"""  <section>
     <div class="container">
       <div class="cta-final">
         <h2>{title}</h2>
         <p>{text}</p>
         <div class="cta-row">
-          <a href="/contact" class="btn btn-light">Demander mon devis gratuit</a>
+          <a href="/contact" class="btn btn-light">Recevoir mon devis gratuit</a>
           <a href="tel:{PHONE_TEL}" class="phone-link">
             {icon("phone")}
-            Appelez-nous au {PHONE}
+            Ou téléphonez au {PHONE}
           </a>
         </div>
       </div>

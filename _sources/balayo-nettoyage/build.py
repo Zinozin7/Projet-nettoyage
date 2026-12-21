@@ -48,9 +48,9 @@ EXEMPLE = "Exemple : studio de 20 m²"
 
 GLASS = ("★★★★★ 5/5", "Avis Google"), (f"Particuliers : dès {PRIX_AI}", "avec l'avance immédiate")
 GLASS_PRO = ("★★★★★ 5/5", "Avis Google"), ("Ponctuel ou récurrent", "devis sur mesure")
-OFFRE = [("star", "5/5 sur Google"), ("tag", "Particuliers : −50 % avec l'avance immédiate")]
+OFFRE = [("star", "Noté 5/5 sur Google"), ("tag", "Particuliers : moitié prix grâce à l'avance immédiate")]
 
-COURT = "Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré : pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement."
+COURT = "Adhérent de la coopérative Unipros, déclarée organisme de services à la personne, Balayo applique l'avance immédiate : chez les particuliers, l'État prend en charge la moitié du prix au moment même où vous réglez."
 
 
 def reassurance_locale(items):
@@ -59,22 +59,22 @@ def reassurance_locale(items):
 
 
 def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=True, lien=True):
-    texte = texte or "Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré. Pour les particuliers, avec l'avance immédiate de l'Urssaf, le crédit d'impôt de 50 % est déduit dès le paiement : aucune avance de frais, rien à attendre de vos impôts."
+    texte = texte or "Balayo adhère à la coopérative Unipros, déclarée organisme de services à la personne. Pour un ménage chez vous, la réduction d'impôt de 50 % s'applique donc directement sur votre règlement grâce à l'avance immédiate : vous n'avancez pas la totalité et vous n'attendez pas votre déclaration de revenus."
     ol = """
           <ol class="ai-steps">
-            <li><strong>Devis gratuit</strong> au forfait, selon la surface et l'état du logement</li>
-            <li><strong>Intervention</strong> chez vous</li>
-            <li><strong>Demande de paiement</strong> reçue sur votre espace Urssaf : vous validez, seuls 50 % sont prélevés</li>
+            <li><strong>Un devis gratuit</strong> : un forfait calculé sur la surface et l'état des pièces</li>
+            <li><strong>Le ménage</strong> est réalisé à votre domicile, à la date choisie</li>
+            <li><strong>Une validation en ligne</strong> : la demande arrive dans votre espace Urssaf, et seule votre moitié est débitée</li>
           </ol>""" if etapes else ""
     alt_p = """
-          <p class="ai-alt">Vous préférez le crédit d'impôt classique ? C'est possible : vous réglez la prestation en entier et récupérez 50 % l'année suivante sur votre déclaration.</p>""" if alt else ""
+          <p class="ai-alt">Vous aimez mieux le crédit d'impôt habituel ? Aucun souci : vous payez la totalité, puis l'administration vous rend 50 % l'an prochain, après votre déclaration de revenus.</p>""" if alt else ""
     more = f"""
           <p style="margin-top:18px;"><a href="{P_AI}" class="btn btn-light">Comprendre l'avance immédiate</a></p>""" if lien else ""
     return f"""  <section>
     <div class="container">
       <div class="ai-box">
         <div>
-          <span class="eyebrow">Particuliers · avance immédiate du crédit d'impôt</span>
+          <span class="eyebrow">Particuliers · l'avance immédiate en pratique</span>
           <h2>{titre}</h2>
           <p>{texte}</p>{ol}{alt_p}{more}
         </div>
@@ -83,8 +83,8 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
           <span class="ai-old">{PRIX_PLEIN}</span>
           <span class="ai-label">Vous payez</span>
           <span class="ai-new">{PRIX_AI}</span>
-          <span class="ai-note">l'autre moitié est versée par l'État via l'Urssaf</span>
-          <span class="ai-note">Réservé aux particuliers, ménage et remise en état à domicile</span>
+          <span class="ai-note">la seconde moitié est réglée par l'État (Urssaf)</span>
+          <span class="ai-note">Pour les particuliers : ménage et remise en état à domicile</span>
         </div>
       </div>
     </div>

@@ -92,8 +92,8 @@ def vitres_box():
 # ------------------------------------------------------------------ accueil
 def accueil():
     body = f"""{hero("Entreprise de nettoyage · Île-de-France", "Nettoyage et ménage en Île-de-France",
-        "Ménage à domicile, remise en état, bureaux et locaux : une seule entreprise pour les particuliers et les professionnels. Particuliers : avec l'avance immédiate, vous ne payez que la moitié.",
-        [("star", "5/5 sur Google"), ("tag", "Particuliers : −50 % avec l'avance immédiate"), ("check", "Devis gratuit")],
+        "Ménage chez vous, remise en état, entretien de bureaux et de locaux : particuliers comme professionnels, un seul interlocuteur. Chez les particuliers, l'avance immédiate divise la facture par deux.",
+        [("star", "Noté 5/5 sur Google"), ("tag", "Particuliers : moitié prix grâce à l'avance immédiate"), ("check", "Devis offert")],
         path="/")}
 
   <section>
@@ -126,7 +126,7 @@ def accueil():
     <div class="container">
       <div class="zone-box">
         <h2>Toute l'Île-de-France</h2>
-        <p>Siège à Lagny-sur-Marne, intervention dans les huit départements.</p>
+        <p>Basés à Lagny-sur-Marne, nous nous déplaçons de Paris au Val-d'Oise, en passant par toute la petite et la grande couronne.</p>
         <div class="city-tags">
 {dept_chips()}
         </div>
@@ -139,7 +139,7 @@ def accueil():
 
 {vitres_box()}
 
-{cta_final("Un devis pour votre nettoyage ?", f"Devis gratuit et sans engagement. {stars()} 5/5 sur Google.")}
+{cta_final("Un devis pour votre nettoyage ?", f"Réponse rapide, devis offert, aucune obligation. {stars()} Noté 5/5 sur Google.")}
 """
     schemas = [business_schema([d["nom"] for d in DEPTS]), service_schema("Nettoyage et ménage en Île-de-France", "Île-de-France")]
     write("/", page("/", "Entreprise de nettoyage et de ménage en Île-de-France | Balayo",
@@ -155,7 +155,7 @@ def particuliers():
         ("Combien coûte un ménage à domicile ?",
          f"Nous travaillons au forfait, selon la surface et l'état du logement. Par exemple, pour un studio de 20 m², comptez {PRIX_PLEIN}, soit {PRIX_AI} pour vous avec l'avance immédiate du crédit d'impôt. Le devis est gratuit."),
         ("Comment fonctionne l'avance immédiate ?",
-         "Balayo est membre de la coopérative Unipros, organisme de services à la personne déclaré. Après l'intervention, l'Urssaf vous envoie une demande de paiement : vous la validez et seuls 50 % du montant sont prélevés. Le service est gratuit et réservé aux particuliers, pour un ménage réalisé à leur domicile."),
+         "Balayo adhère à la coopérative Unipros, déclarée organisme de services à la personne. Une fois le ménage terminé, une demande de paiement apparaît dans votre espace Urssaf : vous l'acceptez, et seule la moitié du montant est débitée. Le service est gratuit et réservé aux particuliers, pour un ménage réalisé à leur domicile."),
         ("Faut-il fournir les produits et le matériel ?",
          "Non. Nous venons avec notre matériel et nos produits. Si vous préférez que nous utilisions certains produits (sols fragiles, allergies), dites-le nous lors du devis."),
     ]
@@ -268,7 +268,7 @@ def avance_immediate():
         ("Devis gratuit", "Nous établissons un devis au forfait, selon la surface et l'état de votre logement."),
         ("Intervention", "Nous réalisons le ménage ou la remise en état chez vous, à la date convenue."),
         ("Demande de paiement", "Vous recevez la demande sur votre espace en ligne de l'Urssaf, avec le montant total et la part de l'État."),
-        ("Vous payez la moitié", "Vous validez la demande : seuls 50 % sont prélevés. L'autre moitié est versée par l'État."),
+        ("Vous réglez la moitié", "Un clic pour accepter : votre compte n'est débité que de 50 %, l'État paie le reste."),
     ]
     faq = [
         ("Qui a droit à l'avance immédiate ?",
@@ -278,7 +278,7 @@ def avance_immediate():
         ("Les entreprises peuvent-elles en profiter ?",
          "Non. L'avance immédiate et le crédit d'impôt sont réservés aux particuliers, pour des services rendus à leur domicile."),
         ("Et si je préfère le crédit d'impôt classique ?",
-         "C'est possible : vous réglez la prestation en entier, puis vous récupérez 50 % l'année suivante, au moment de votre déclaration de revenus."),
+         "Bien sûr : vous payez l'intervention en totalité, et la moitié vous revient l'an prochain sous forme de crédit d'impôt, après votre déclaration."),
     ]
     steps = "\n".join(f"""        <div class="step-card">
           <span class="step-number">{i}</span>
