@@ -6,16 +6,16 @@ puis relancer python3 build.py.
 """
 import json
 
-GADS_ID = ""          # ex. "AW-123456789"
+GADS_ID = "AW-18470076142"   # même compte Google Ads que le site vitres
 LIBELLES = {
-    "form": "",
-    "tel": "",
-    "wa": "",
+    "form": "eUhhCIu0xMwdEO79m-dE",
+    "tel": "zftFCLerxcwdEO79m-dE",
+    "wa": "-bnUCKbcvcwdEO79m-dE",
 }
 # Microsoft Clarity (enregistrements de visites), chargé seulement après « Accepter ».
-CLARITY_ID = ""
+CLARITY_ID = ""                   # projet Clarity dédié au nettoyage (séparé du site vitres)
 # GoatCounter : statistiques de visites sans cookie (exemptées de consentement, CNIL).
-GOAT = ""                         # compte balayo.goatcounter.com                         # ex. "abcd1234ef" (identifiant du projet Clarity)
+GOAT = ""                         # code du compteur GoatCounter dédié au nettoyage (séparé du site vitres)
 
 ACTIF = bool(GADS_ID)
 
