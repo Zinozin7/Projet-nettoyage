@@ -15,7 +15,7 @@ LIBELLES = {
 # Microsoft Clarity (enregistrements de visites), chargé seulement après « Accepter ».
 CLARITY_ID = ""                   # projet Clarity dédié au nettoyage (séparé du site vitres)
 # GoatCounter : statistiques de visites sans cookie (exemptées de consentement, CNIL).
-GOAT = ""                         # code du compteur GoatCounter dédié au nettoyage (séparé du site vitres)
+GOAT = "balayo-nettoyage"                       # code du compteur GoatCounter dédié au nettoyage (séparé du site vitres)
 
 ACTIF = bool(GADS_ID)
 

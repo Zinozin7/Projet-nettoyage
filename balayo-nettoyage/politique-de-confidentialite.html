@@ -42,6 +42,7 @@
   ]
 }
 </script>
+<script data-goatcounter="https://balayo-nettoyage.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 (function () {
   var C = {"id": "AW-18470076142", "l": {"form": "eUhhCIu0xMwdEO79m-dE", "tel": "zftFCLerxcwdEO79m-dE", "wa": "-bnUCKbcvcwdEO79m-dE"}, "cl": ""};
@@ -159,6 +160,16 @@
       <p>Ce site utilise des cookies techniques, nécessaires à son bon fonctionnement (affichage des pages, police de caractères, envoi du formulaire), qui ne nécessitent pas votre consentement.</p>
       <p>Avec votre accord uniquement, nous utilisons aussi la balise Google Ads (Google Ireland Limited) pour mesurer l'efficacité de nos annonces : elle indique si une visite venue d'une annonce a donné lieu à une demande de devis, à un appel ou à un message WhatsApp. Elle ne nous transmet ni votre nom ni vos coordonnées. Ce cookie est conservé 13 mois au maximum.</p>
 
+      <h3>Statistiques de visites sans cookie</h3>
+      <p>Nous comptons les visites avec GoatCounter, un outil de mesure d'audience anonyme qui ne dépose aucun cookie, sans suivi d'un site à l'autre ni croisement avec d'autres données, et sert seulement à nos statistiques. Ces données sont conservées 25 mois au maximum. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre consentement. Vous pouvez néanmoins vous y opposer : <button type="button" class="btn btn-outline" id="goat-optout">Ne pas être compté sur ce site</button> <span id="goat-etat"></span></p>
+      <script>
+      (function () {
+        var b = document.getElementById('goat-optout'), e = document.getElementById('goat-etat');
+        function maj() { var off = false; try { off = localStorage.getItem('skipgc') === 't'; } catch (x) {} e.textContent = off ? 'Vos visites ne sont plus comptées sur ce navigateur.' : ''; b.textContent = off ? 'Être compté à nouveau' : 'Ne pas être compté sur ce site'; }
+        b.addEventListener('click', function () { try { if (localStorage.getItem('skipgc') === 't') localStorage.removeItem('skipgc'); else localStorage.setItem('skipgc', 't'); } catch (x) {} maj(); });
+        maj();
+      })();
+      </script>
       <p>Votre choix (accepter ou refuser) est mémorisé dans votre navigateur. Vous pouvez le modifier à tout moment avec le lien « Gérer les cookies » en bas de chaque page. Refuser n'a aucune conséquence sur l'utilisation du site.</p>
     </div>
   </section>
