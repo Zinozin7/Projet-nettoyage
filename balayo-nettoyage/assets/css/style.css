@@ -1988,3 +1988,6 @@ h3 { font-weight: 700; }
 /* En-tête : libellés sur une seule ligne */
 .main-nav .nav-link, .header-phone-text { white-space: nowrap; }
 @media (max-width: 1240px) { .header-phone-text { display: none; } }
+
+/* Mobile : les boutons flottants (appel, WhatsApp) ne cachent plus le bas du pied de page */
+@media (max-width: 900px) { .site-footer { padding-bottom: 120px; } }
