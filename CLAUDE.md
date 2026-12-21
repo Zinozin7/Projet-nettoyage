@@ -62,6 +62,8 @@ Chaque mois (vers le 10) :
 - 16 déc. 2026 (export) : impressions en hausse 8 → 13 → 19 → 20 par jour (11-14 déc.), 60 au total, 0 clic, position ~72. Pages : Yvelines (20), Lagny (14), Seine-et-Marne (9), Essonne (6, position 54), Torcy (6), après travaux (3, 1re page de la vague du 11 déc. vue). Requêtes avec numéro de département (77, 78, 91) : titres déjà « Département (numéro) ». Hors sujet : vitrier, vitres teintées.
 - 17 déc. 2026 (export) : 15 déc. = 21 impressions (stable), 81 au total, 0 clic, position ~72. Essonne meilleure page (position ~58). Données Search Console en retard de ~2 jours.
 
+- 21 déc. 2026 (export, données jusqu'au 19 déc.) : 173 impressions au total, 0 clic ; ~21-25 impressions/jour (stable) ; position moyenne en amélioration : 77 (11 déc.) → 59 (19 déc.). Meilleures positions : « nettoyage vitres 91 » ~42, page Essonne ~50, « nettoyage vitres veranda » et page baies vitrées ~11 (1 impression), page après travaux ~57 (« nettoyer vitre après chantier »). Page Yvelines la plus vue (54). Idées pour la vague de janvier : Versailles (6 impressions, pos. 83), Corbeil-Essonnes, Essonne en général (meilleur département). Hors sujet : vitrier, vitres teintées, terrasse.
+
 ### Indexations demandées dans Search Console
 - 11 déc. 2026 : / , /nettoyage-vitres-particuliers, /nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne.
 
