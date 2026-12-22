@@ -70,10 +70,11 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
           <p class="ai-alt">Vous aimez mieux le crédit d'impôt habituel ? Aucun souci : vous payez la totalité, puis l'administration vous rend 50 % l'an prochain, après votre déclaration de revenus.</p>""" if alt else ""
     more = f"""
           <p style="margin-top:18px;"><a href="{P_AI}" class="btn btn-light">Comprendre l'avance immédiate</a></p>""" if lien else ""
-    bloc_prix = f"""          <span class="ai-label">{EXEMPLE}</span>
-          <span class="ai-old">{PRIX_PLEIN}</span>
+    ex, plein, reste = prix if isinstance(prix, tuple) else (EXEMPLE, PRIX_PLEIN, PRIX_AI)
+    bloc_prix = f"""          <span class="ai-label">{ex}</span>
+          <span class="ai-old">{plein}</span>
           <span class="ai-label">Vous payez</span>
-          <span class="ai-new">{PRIX_AI}</span>""" if prix else """          <span class="ai-label">Vous payez</span>
+          <span class="ai-new">{reste}</span>""" if prix else """          <span class="ai-label">Vous payez</span>
           <span class="ai-new">50 %</span>"""
     return f"""  <section>
     <div class="container">
