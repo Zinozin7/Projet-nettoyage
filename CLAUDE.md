@@ -43,6 +43,7 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 - Tous les 2-3 jours : captures Google Ads (termes de recherche), GoatCounter (case Campaigns « vitres »), vidéos Clarity de plus de 5 s (filmées en .mp4).
 - Prochaine étape site (décidée le 22 déc. 2026, à faire plus tard) : estimation du prix en ligne sur l'accueil mobile, inspirée de vitclean.fr (voir docs/analyse-vitclean.md) ; demander la grille de prix (fenêtre, baie, velux, véranda, minimum) le moment venu.
 - Bilan fin janv. 2027 : calcul de rentabilité (demander : gain net d'une prestation à 90 € après Unipros/déplacement, montant moyen particulier, passages par an). Coût réel du clic ~3,90 €. Règle proposée le 22 déc. : si ~100 clics n'apportent pas 2-3 contacts sérieux, pause de la campagne et priorité au référencement gratuit. Stratégie d'enchères actuelle : Maximiser les clics ; passer à Maximiser les conversions seulement après ~15-30 conversions.
+- Idée validée le 22 déc. 2026 : mettre en avant les passages réguliers (entretien récurrent) pour la rentabilité. Sur le site et dans les annonces, jamais le mot « contrat » : dire « passage régulier », « ponctuel ou récurrent ». À construire avec l'estimation du prix (fréquences, éventuel avantage, prix : à demander à l'utilisateur).
 - 2 janv. 2027 : budget vitres à 20 €/jour. Vers le 10 janv. : vague de pages (montrer avant publication).
 
 ## Méthode SEO mensuelle (inspirée de Nova Clean)
