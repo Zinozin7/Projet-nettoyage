@@ -40,6 +40,7 @@ Toujours répondre en **français**. L'utilisateur n'est pas technicien : étape
 ## À faire (liste courante, à rappeler à l'utilisateur)
 - Indexations Search Console : suivre la file d'attente ci-dessous (~10 par jour).
 - Tous les 2-3 jours : captures Google Ads (termes de recherche), GoatCounter (case Campaigns « vitres »), vidéos Clarity de plus de 5 s (filmées en .mp4).
+- Prochaine étape site (décidée le 22 déc. 2026, à faire plus tard) : estimation du prix en ligne sur l'accueil mobile, inspirée de vitclean.fr (voir docs/analyse-vitclean.md) ; demander la grille de prix (fenêtre, baie, velux, véranda, minimum) le moment venu.
 - 2 janv. 2027 : budget vitres à 20 €/jour. Vers le 10 janv. : vague de pages (montrer avant publication).
 
 ## Méthode SEO mensuelle (inspirée de Nova Clean)
