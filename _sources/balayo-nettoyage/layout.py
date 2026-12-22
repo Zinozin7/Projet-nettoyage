@@ -234,6 +234,7 @@ SERVICES_PART = [
     ("Nettoyage après dégât des eaux", "/nettoyage-apres-degat-des-eaux"),
     ("Nettoyage après incendie", "/nettoyage-apres-incendie"),
     ("Nettoyage Diogène", "/nettoyage-diogene"),
+    ("Nettoyage de terrasse", "/nettoyage-terrasse"),
 ]
 SERVICES_PRO = [
     ("Nettoyage de bureaux et locaux", P_PRO),

@@ -18,7 +18,7 @@ PAGES = {
 
 # Pages professionnelles : pas de photo tant qu'il n'y a pas de vraie photo de locaux pro
 # (la photo four/chauffe-eau est une intervention chez un particulier).
-SANS_PHOTO = {"/nettoyage-professionnels", "/entretien-de-locaux-professionnels", "/nettoyage-de-fin-de-chantier"}
+SANS_PHOTO = {"/nettoyage-terrasse", "/nettoyage-professionnels", "/entretien-de-locaux-professionnels", "/nettoyage-de-fin-de-chantier"}
 
 
 def visuel(path, alt_defaut):

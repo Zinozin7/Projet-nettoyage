@@ -165,6 +165,7 @@ def particuliers():
         ("drop", "Après un dégât des eaux", "Nettoyage et assainissement des pièces touchées, une fois la fuite réparée.", "/nettoyage-apres-degat-des-eaux"),
         ("flame", "Après un incendie", "Suie, fumée et odeurs : nettoyage des surfaces après un départ de feu.", "/nettoyage-apres-incendie"),
         ("box", "Logement Diogène", "Débarras et nettoyage d'un logement très encombré, avec discrétion.", "/nettoyage-diogene"),
+        ("leaf", "Terrasse et extérieurs", "Dalles, carrelage, pierre, béton ou bois : mousse et salissures retirées, joints compris.", "/nettoyage-terrasse"),
     ]
     body = f"""{breadcrumb_html(crumbs)}
 {hero("Particuliers · appartements et maisons", "Ménage à domicile en Île-de-France",
@@ -220,6 +221,7 @@ def professionnels():
         ("shop", "Commerces et cabinets", "Boutiques, agences, cabinets médicaux : des locaux propres avant l'arrivée des clients.", "/entretien-de-locaux-professionnels"),
         ("building", "Copropriétés", "Halls, escaliers, paliers et parties communes, à la demande du syndic.", None),
         ("sparkle", "Fin de chantier", "Poussière de travaux, traces de peinture et de plâtre retirées avant la livraison.", "/nettoyage-de-fin-de-chantier"),
+        ("leaf", "Terrasses et cours", "Terrasses de restaurant, cours d'immeuble, abords de commerce : sols extérieurs remis au propre.", "/nettoyage-terrasse"),
     ]
     formules = [
         ("sparkle", "Intervention ponctuelle", "Avant une ouverture, un déménagement de bureaux ou après des travaux : un passage unique, sur devis."),

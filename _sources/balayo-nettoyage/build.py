@@ -58,7 +58,7 @@ def reassurance_locale(items):
     return [items[0]] + OFFRE
 
 
-def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=True, lien=True):
+def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=True, lien=True, prix=True, note="Pour les particuliers : ménage et remise en état à domicile"):
     texte = texte or "Balayo adhère à la coopérative Unipros, déclarée organisme de services à la personne. Pour un ménage chez vous, la réduction d'impôt de 50 % s'applique donc directement sur votre règlement grâce à l'avance immédiate : vous n'avancez pas la totalité et vous n'attendez pas votre déclaration de revenus."
     ol = """
           <ol class="ai-steps">
@@ -70,6 +70,11 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
           <p class="ai-alt">Vous aimez mieux le crédit d'impôt habituel ? Aucun souci : vous payez la totalité, puis l'administration vous rend 50 % l'an prochain, après votre déclaration de revenus.</p>""" if alt else ""
     more = f"""
           <p style="margin-top:18px;"><a href="{P_AI}" class="btn btn-light">Comprendre l'avance immédiate</a></p>""" if lien else ""
+    bloc_prix = f"""          <span class="ai-label">{EXEMPLE}</span>
+          <span class="ai-old">{PRIX_PLEIN}</span>
+          <span class="ai-label">Vous payez</span>
+          <span class="ai-new">{PRIX_AI}</span>""" if prix else """          <span class="ai-label">Vous payez</span>
+          <span class="ai-new">50 %</span>"""
     return f"""  <section>
     <div class="container">
       <div class="ai-box">
@@ -79,12 +84,9 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
           <p>{texte}</p>{ol}{alt_p}{more}
         </div>
         <div class="ai-price">
-          <span class="ai-label">{EXEMPLE}</span>
-          <span class="ai-old">{PRIX_PLEIN}</span>
-          <span class="ai-label">Vous payez</span>
-          <span class="ai-new">{PRIX_AI}</span>
+{bloc_prix}
           <span class="ai-note">la seconde moitié est réglée par l'État (Urssaf)</span>
-          <span class="ai-note">Pour les particuliers : ménage et remise en état à domicile</span>
+          <span class="ai-note">{note}</span>
         </div>
       </div>
     </div>

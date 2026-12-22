@@ -1,6 +1,7 @@
 """Pages par situation (services). Mêmes règles de vocabulaire que le reste du site.
 
-ai=True : encadré avance immédiate (seulement ménage et remise en état à domicile,
+ai=True : encadré avance immédiate (ménage et remise en état à domicile, et nettoyage de terrasse
+chez les particuliers : éligibilité confirmée par le gérant le 22/12/2026, à faire valider par écrit par Unipros ;
 services confirmés éligibles via Unipros).
 """
 from layout import (
@@ -181,6 +182,43 @@ SITUATIONS = [
         "cta_texte": "Appelez-nous ou décrivez la situation en quelques mots : nous vous répondons avec discrétion et un devis gratuit.",
     },
     {
+        "path": "/nettoyage-terrasse",
+        "nav": "Nettoyage de terrasse",
+        "title": "Nettoyage de terrasse en Île-de-France : dalles, bois, pierre | Balayo",
+        "description": "Nettoyage de terrasse en Île-de-France : haute pression adaptée au support, démoussage, joints, traitement anti-mousse. Particuliers : moitié prix avec l'avance immédiate. Devis gratuit.",
+        "eyebrow": "Extérieurs · particuliers et professionnels",
+        "h1": "Nettoyage de terrasse",
+        "lead": "Mousse, traces noires, joints verdis, sol glissant : nous redonnons à votre terrasse son aspect d'origine, quel que soit le revêtement. Chez les particuliers, l'avance immédiate divise la facture par deux.",
+        "reassurance": OFFRE,
+        "pro": False, "ai": True, "prix": False,
+        "note_ai": "Pour les particuliers, à leur domicile",
+        "intro_titre": "Une terrasse propre, et qui ne glisse plus",
+        "intro": [
+            "Avec la pluie et l'ombre, une terrasse se couvre vite de mousse, de lichens et de traces noires. Au-delà de l'aspect, le sol devient glissant, et les joints se dégradent un peu plus à chaque hiver.",
+            "Nous adaptons la méthode au revêtement : pression réglée pour le bois et la pierre tendre, brossage des joints, rinçage soigneux des abords. Sur demande, un traitement anti-mousse ralentit la repousse.",
+        ],
+        "liste_titre": "Ce que nous traitons",
+        "liste": ["Dalles, carrelage et grès cérame", "Pierre naturelle et béton", "Terrasses en bois et lames composites", "Mousse, lichens et traces noires", "Joints encrassés ou verdis", "Traitement anti-mousse en option"],
+        "etapes": [
+            ("Devis", "Vous nous indiquez la surface, le revêtement et son état, photos à l'appui si possible : le devis est gratuit."),
+            ("Préparation", "Mobilier déplacé, abords protégés, balayage des feuilles et des débris."),
+            ("Nettoyage", "Haute pression réglée selon le support, démoussage et brossage des joints."),
+            ("Rinçage et finition", "Rinçage complet, traitement anti-mousse si vous l'avez choisi, mobilier remis en place."),
+        ],
+        "faq": [
+            ("La haute pression abîme-t-elle la terrasse ?",
+             "Pas si elle est bien réglée. Nous adaptons la pression et la buse au revêtement : plus douce pour le bois, la pierre tendre et les joints fragiles, plus forte pour le béton."),
+            ("L'avance immédiate s'applique-t-elle au nettoyage de terrasse ?",
+             "Oui pour les particuliers, à leur domicile : vous ne réglez que la moitié de la facture, l'État prend en charge le reste. Les professionnels reçoivent une facture classique."),
+            ("Intervenez-vous pour les professionnels ?",
+             "Oui : terrasses de restaurant et de café, cours d'immeuble, abords de commerce et parties extérieures de copropriété, en passage unique ou régulier."),
+            ("À quelle fréquence faut-il nettoyer une terrasse ?",
+             "En général une fois par an, de préférence au printemps ou en fin d'été. Une terrasse à l'ombre ou sous des arbres peut demander deux passages."),
+        ],
+        "cta_titre": "Un devis pour votre terrasse ?",
+        "cta_texte": "Indiquez la surface, le revêtement et votre commune, et joignez une photo si vous le pouvez : vous recevez rapidement un devis gratuit.",
+    },
+    {
         "path": "/entretien-de-locaux-professionnels",
         "nav": "Entretien de locaux professionnels",
         "title": "Entretien de locaux professionnels et de bureaux en Île-de-France | Balayo",
@@ -285,7 +323,7 @@ def situation_page(s):
     </div>
   </section>
 
-{ai_box("Particuliers : vous ne payez que la moitié", COURT, etapes=False, alt=False) if s['ai'] else ''}
+{ai_box("Particuliers : vous ne payez que la moitié", COURT, etapes=False, alt=False, prix=s.get("prix", True), note=s.get("note_ai", "Pour les particuliers : ménage et remise en état à domicile")) if s['ai'] else ''}
 
 {steps_block(s['etapes'], eyebrow="Notre méthode", title="Comment nous procédons")}
 
