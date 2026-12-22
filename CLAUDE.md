@@ -66,6 +66,7 @@ Chaque mois (vers le 10) :
 
 ### Indexations demandées dans Search Console
 - 11 déc. 2026 : / , /nettoyage-vitres-particuliers, /nettoyage-vitres-lagny-sur-marne, /nettoyage-vitres-torcy, /nettoyage-vitres-seine-et-marne.
+- Lot 1 de la file (10 pages, guide-avance-immediate → champigny-sur-marne) : fait entre le 18 et le 22 déc. 2026 (l'utilisateur a demandé « la suite » le 22 déc.). Lot 2 (8 pages) donné le 22 déc.
 
 ### File d'attente d'indexation (dans l'ordre, ~10 par jour)
 /guide-avance-immediate-nettoyage-vitres, /nettoyage-baies-vitrees-verandas, /nettoyage-vitrines-commerces, /nettoyage-vitres-chelles, /nettoyage-vitres-apres-travaux, /nettoyage-vitres-montevrain, /nettoyage-vitres-bussy-saint-georges, /nettoyage-vitres-serris, /nettoyage-vitres-pontault-combault, /nettoyage-vitres-champigny-sur-marne, puis /nettoyage-vitres-etat-des-lieux, /nettoyage-vitres-champs-sur-marne, /nettoyage-vitres-meaux, /nettoyage-vitres-neuilly-sur-marne, /nettoyage-vitres-le-perreux-sur-marne, /nettoyage-vitres-nogent-sur-marne, /nettoyage-vitres-fontenay-sous-bois, /guides. Le reste est laissé à la découverte via le sitemap.
