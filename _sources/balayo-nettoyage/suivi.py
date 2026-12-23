@@ -13,7 +13,7 @@ LIBELLES = {
     "wa": "-bnUCKbcvcwdEO79m-dE",
 }
 # Microsoft Clarity (enregistrements de visites), chargé seulement après « Accepter ».
-CLARITY_ID = ""                   # projet Clarity dédié au nettoyage (séparé du site vitres)
+CLARITY_ID = "zxjq1je496"                   # projet Clarity dédié au nettoyage (séparé du site vitres)
 # GoatCounter : statistiques de visites sans cookie (exemptées de consentement, CNIL).
 GOAT = "balayo-nettoyage"                       # code du compteur GoatCounter dédié au nettoyage (séparé du site vitres)
 
