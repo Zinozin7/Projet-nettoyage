@@ -254,6 +254,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <div>
         <div class="form-success" id="form-success">Merci, votre demande a bien été envoyée. Nous revenons vers vous très rapidement.</div>
         <div class="form-success form-error" id="form-error">L'envoi n'a pas abouti. Réessayez dans un instant ou appelez-nous au <a href="tel:0786438005">07 86 43 80 05</a>.</div>
+        <p class="form-wa">Plus simple ? <a href="https://wa.me/33786438005?text=Bonjour%20Balayo%20Vitres%2C%20je%20souhaite%20un%20devis%20pour%20le%20nettoyage%20de%20mes%20vitres." target="_blank" rel="noopener" class="text-link">Écrivez-nous sur WhatsApp</a>, une photo de vos fenêtres suffit.</p>
         <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="077a16c6-12c8-4e26-9a6e-1c032449a65b">
           <input type="hidden" name="subject" value="Nouvelle demande de devis - Balayo Vitres">
@@ -265,53 +266,16 @@ document.addEventListener('DOMContentLoaded', function () {
             <input type="text" id="cf-name" name="nom" autocomplete="name" required>
           </div>
           <div class="form-row">
-            <label for="cf-phone">Téléphone</label>
-            <input type="tel" id="cf-phone" name="telephone" autocomplete="tel" required>
-          </div>
-          <div class="form-row">
-            <label for="cf-email">E-mail (facultatif)</label>
-            <input type="email" id="cf-email" name="email" autocomplete="email">
-          </div>
-          <div class="form-row">
-            <label for="cf-type">Vous êtes</label>
-            <select id="cf-type" name="client">
-              <option value="Particulier">Un particulier</option>
-              <option value="Professionnel">Un professionnel</option>
-              <option value="Syndic / copropriété">Un syndic ou une copropriété</option>
-            </select>
-          </div>
-          <div class="form-row">
-            <label for="cf-dept">Département</label>
-            <select id="cf-dept" name="departement">
-              <option value="Paris">Paris</option>
-              <option value="Seine-et-Marne">Seine-et-Marne</option>
-              <option value="Yvelines">Yvelines</option>
-              <option value="Essonne">Essonne</option>
-              <option value="Hauts-de-Seine">Hauts-de-Seine</option>
-              <option value="Seine-Saint-Denis">Seine-Saint-Denis</option>
-              <option value="Val-de-Marne">Val-de-Marne</option>
-              <option value="Val-d'Oise">Val-d'Oise</option>
-            </select>
+            <label for="cf-contact">Téléphone ou e-mail</label>
+            <input type="text" id="cf-contact" name="telephone_ou_email" autocomplete="tel" required minlength="6" placeholder="Pour vous envoyer votre devis">
           </div>
           <div class="form-row">
             <label for="cf-city">Commune</label>
             <input type="text" id="cf-city" name="commune" autocomplete="address-level2" required>
           </div>
           <div class="form-row">
-            <label for="cf-vitres">Vitres concernées</label>
-            <select id="cf-vitres" name="vitres">
-              <option>Fenêtres et portes-fenêtres</option>
-              <option>Baies vitrées</option>
-              <option>Véranda</option>
-              <option>Vitrine de commerce</option>
-              <option>Bureaux ou hall d'accueil</option>
-              <option>Parties communes</option>
-              <option>Plusieurs types</option>
-            </select>
-          </div>
-          <div class="form-row">
-            <label for="cf-message">Votre message</label>
-            <textarea id="cf-message" name="message" rows="4" placeholder="Nombre de vitres, étage, accès, fréquence souhaitée..."></textarea>
+            <label for="cf-message">Votre message (facultatif)</label>
+            <textarea id="cf-message" name="message" rows="3" placeholder="Nombre de fenêtres ou de baies, étage, particulier ou professionnel..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Envoyer ma demande de devis</button>
           <p class="form-note">Vos informations servent uniquement à répondre à votre demande. Voir notre <a href="/politique-de-confidentialite" class="text-link">politique de confidentialité</a>.</p>

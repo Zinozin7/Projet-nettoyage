@@ -1917,3 +1917,6 @@ h3 { font-weight: 700; }
   .hero-media, .hero-media.is-wide { order: 0; aspect-ratio: 16 / 10; }
   .hero-reassurance { margin-top: 22px; }
 }
+
+/* Formulaire de contact raccourci : lien WhatsApp au-dessus (23 déc. 2026) */
+.form-wa { margin: 0 0 18px; padding: 14px 16px; border-radius: 12px; background: #eaf7ef; font-size: 0.97rem; }
