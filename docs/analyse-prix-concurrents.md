@@ -20,3 +20,15 @@ Prix avant aide (crédit d'impôt / avance immédiate 50 %), particuliers, Île-
 
 ## Refusé
 - Robot qui enverrait de fausses demandes de devis aux concurrents : refusé (faux contacts, concurrence déloyale, conditions d'utilisation des sites). Alternative légale : lire les prix publics ; utiliser soi-même un simulateur public qui affiche le prix AVANT de demander des coordonnées, sans rien envoyer.
+
+## Avance immédiate (vérifié sur leurs pages le 24 déc. 2026, accès temporaire retiré ensuite)
+| Concurrent | Avance immédiate | Détails lus sur la page |
+|---|---|---|
+| Isoclean | OUI | 15 €/fenêtre ; « avec l'avance immédiate, vous ne réglez que la moitié » ; cadres compris |
+| Ménage Parfait | OUI, systématique | agrément SAP n° 2023-433 ; Paris, Hauts-de-Seine, Yvelines ; maison 180 à 400 € ; minimum 90-120 € ; +10 % avant 8 h ou après 19 h ; agents salariés |
+| Crystali | OUI (probable) | déclarée SAP, explique l'avance immédiate ; maison 160 € → 80 € ; déplacement inclus (secteur Clichy, Levallois…) |
+| Nesfag | NON | crédit d'impôt « remboursé l'année suivante » ; SAP945034098 ; 59-159 € déplacement inclus |
+| MEGD | NON mentionnée | crédit d'impôt 50 % avec attestation fiscale annuelle |
+| Mavitreclean (Val-de-Marne) | NON mentionnée (ni crédit d'impôt) | 5 à 25 €/vitre, aucun frais de déplacement dans le Val-de-Marne, devis sur 1 photo WhatsApp, 5,0/5 |
+
+À retenir : Ménage Parfait (avance immédiate, maison 180-400 €) montre que 230 € pour une maison n'est pas hors marché chez un prestataire avec avance immédiate. Les concurrents du Val-de-Marne incluent le déplacement.
