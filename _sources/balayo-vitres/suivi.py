@@ -32,11 +32,15 @@ def head():
   var C = {cfg};
   window.dataLayer = window.dataLayer || [];
   function gtag() {{ dataLayer.push(arguments); }}
+  // Mode consentement Google (obligatoire en Europe) : tout refusé par défaut.
+  gtag('consent', 'default', {{ ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' }});
   var charge = false;
   function accord() {{ try {{ return localStorage.getItem('balayo-consent') === 'granted'; }} catch (e) {{ return false; }} }}
   window.balayoActiverSuivi = function () {{
     if (charge || !accord()) return;
     charge = true;
+    // Le visiteur a cliqué sur « Accepter » : on transmet son accord à Google.
+    gtag('consent', 'update', {{ ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' }});
     gtag('js', new Date());
     gtag('config', C.id);
     var s = document.createElement('script');
