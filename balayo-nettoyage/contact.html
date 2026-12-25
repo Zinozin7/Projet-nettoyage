@@ -86,8 +86,17 @@ document.addEventListener('DOMContentLoaded', function () {
   form.querySelectorAll('input[name=client]').forEach(function (r) { r.addEventListener('change', filtre); });
   filtre();
   if (!window.fetch) return;
+  var cc = document.getElementById('cf-contact'), ce = document.getElementById('cf-contact-err');
+  function contactOk() {
+    var v = (cc.value || '').trim();
+    return v.indexOf('@') > -1 ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : v.replace(/[^0-9]/g, '').length >= 9;
+  }
+  cc.addEventListener('input', function () { if (contactOk()) { ce.hidden = true; cc.removeAttribute('aria-invalid'); } });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (!contactOk()) { ce.hidden = false; cc.setAttribute('aria-invalid', 'true'); cc.focus(); return; }
+    var cv = cc.value.trim();
+    if (cv.indexOf('@') > -1) { var em = document.createElement('input'); em.type = 'hidden'; em.name = 'email'; em.value = cv; form.appendChild(em); setTimeout(function () { em.remove(); }, 0); }
     var btn = form.querySelector('button[type=submit]');
     var label = btn.textContent;
     var data = new FormData(form);
@@ -248,37 +257,17 @@ document.addEventListener('DOMContentLoaded', function () {
             <input type="text" id="cf-name" name="nom" autocomplete="name" required>
           </div>
           <div class="form-row">
-            <label for="cf-phone">Téléphone</label>
-            <input type="tel" id="cf-phone" name="telephone" autocomplete="tel" required>
-          </div>
-          <div class="form-row">
-            <label for="cf-email">E-mail (facultatif)</label>
-            <input type="email" id="cf-email" name="email" autocomplete="email">
-          </div>
-          <div class="form-row">
-            <label for="cf-dept">Département</label>
-            <select id="cf-dept" name="departement">
-              <option value="Paris">Paris</option>
-              <option value="Seine-et-Marne">Seine-et-Marne</option>
-              <option value="Yvelines">Yvelines</option>
-              <option value="Essonne">Essonne</option>
-              <option value="Hauts-de-Seine">Hauts-de-Seine</option>
-              <option value="Seine-Saint-Denis">Seine-Saint-Denis</option>
-              <option value="Val-de-Marne">Val-de-Marne</option>
-              <option value="Val-d'Oise">Val-d'Oise</option>
-            </select>
+            <label for="cf-contact">Téléphone ou e-mail</label>
+            <input type="text" id="cf-contact" name="telephone_ou_email" required placeholder="Pour vous recontacter" autocapitalize="off" spellcheck="false">
+            <small class="form-hint" id="cf-contact-err" hidden>Indiquez un numéro de téléphone ou une adresse e-mail valide.</small>
           </div>
           <div class="form-row">
             <label for="cf-city">Commune</label>
             <input type="text" id="cf-city" name="commune" autocomplete="address-level2" required>
           </div>
           <div class="form-row">
-            <label for="cf-surface">Surface approximative (m²)</label>
-            <input type="number" id="cf-surface" name="surface" min="0" inputmode="numeric">
-          </div>
-          <div class="form-row">
-            <label for="cf-message">Votre message</label>
-            <textarea id="cf-message" name="message" rows="4" placeholder="Nombre de pièces, état du logement ou des locaux, date souhaitée..."></textarea>
+            <label for="cf-message">Votre message (facultatif)</label>
+            <textarea id="cf-message" name="message" rows="3" placeholder="Surface, état du logement ou des locaux, date souhaitée..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Envoyer ma demande de devis</button>
           <p class="form-note">Vos informations servent uniquement à répondre à votre demande. Voir notre <a href="/politique-de-confidentialite" class="text-link">politique de confidentialité</a>.</p>

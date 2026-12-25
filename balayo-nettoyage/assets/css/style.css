@@ -936,6 +936,21 @@ body.no-scroll {
   align-self: flex-start;
 }
 
+.form-hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: #b3261e;
+}
+
+.form-hint[hidden] {
+  display: none;
+}
+
+.contact-form [aria-invalid="true"] {
+  border-color: #b3261e;
+}
+
 .form-note {
   margin: 0;
   font-size: 0.85rem;
