@@ -385,14 +385,47 @@
     <div class="container">
       <div class="cta-final">
         <h2>Un devis pour un nettoyage à Noisy-le-Grand ?</h2>
-        <p>Indiquez votre adresse, la surface et le type de ménage : vous recevez rapidement un devis gratuit et sans engagement.</p>
-        <div class="cta-row">
-          <a href="/contact" class="btn btn-light">Recevoir mon devis gratuit</a>
-          <a href="tel:0786438005" class="phone-link">
-            <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Ou téléphonez au 07 86 43 80 05
-          </a>
+        <p>Laissez votre nom et votre numéro : nous vous rappelons pour un devis gratuit, sans obligation.</p>
+        <div class="rappel">
+          <form class="rappel-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="077a16c6-12c8-4e26-9a6e-1c032449a65b">
+            <input type="hidden" name="subject" value="Demande de rappel - Balayo Nettoyage">
+            <input type="hidden" name="from_name" value="Site Balayo Nettoyage">
+            <input type="hidden" name="page" value="">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <label><span>Votre nom</span><input type="text" name="nom" autocomplete="name" required></label>
+            <label><span>Votre téléphone</span><input type="tel" name="telephone" autocomplete="tel" inputmode="tel" required></label>
+            <label><span>Votre commune</span><input type="text" name="commune" autocomplete="address-level2" required></label>
+            <button type="submit" class="btn btn-light">Être rappelé gratuitement</button>
+            <small class="form-hint" hidden>Indiquez un numéro de téléphone valide.</small>
+          </form>
+          <p class="rappel-ok" hidden>Merci ! Nous vous rappelons très rapidement.</p>
+          <p class="rappel-ko" hidden>L'envoi n'a pas abouti. Réessayez ou appelez le <a href="tel:0786438005">07 86 43 80 05</a>.</p>
+          <p class="rappel-note">Gratuit et sans engagement. Ou appelez le <a href="tel:0786438005">07 86 43 80 05</a> · <a href="/contact">devis détaillé</a></p>
         </div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  if (window.__rappel || !window.fetch) return; window.__rappel = true;
+  document.querySelectorAll('.rappel-form').forEach(function (form) {
+    var tel = form.querySelector('input[name=telephone]'), err = form.querySelector('.form-hint');
+    var ok = form.parentNode.querySelector('.rappel-ok'), ko = form.parentNode.querySelector('.rappel-ko');
+    function telOk() { return tel.value.replace(/[^0-9]/g, '').length >= 9; }
+    tel.addEventListener('input', function () { if (telOk()) { err.hidden = true; tel.removeAttribute('aria-invalid'); } });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!telOk()) { err.hidden = false; tel.setAttribute('aria-invalid', 'true'); tel.focus(); return; }
+      form.querySelector('input[name=page]').value = location.pathname;
+      var data = new FormData(form), btn = form.querySelector('button');
+      btn.disabled = true; form.hidden = true; ok.hidden = false;
+      fetch(form.action, { method: 'POST', headers: {'Accept': 'application/json'}, body: data, keepalive: true })
+        .then(function (r) { return r.json(); }).then(function (d) {
+          if (d.success !== true) throw new Error('envoi');
+          if (window.balayoConv) window.balayoConv('form');
+        }).catch(function () { ok.hidden = true; ko.hidden = false; form.hidden = false; btn.disabled = false; });
+    });
+  });
+});
+</script>
       </div>
     </div>
   </section>

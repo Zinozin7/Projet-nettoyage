@@ -157,6 +157,15 @@ SITUATIONS = [
         "lead": "Tri, débarras, nettoyage et désinfection d'un logement très encombré, en toute discrétion et sans jugement. À la demande de la personne, d'un proche, d'un bailleur ou d'un syndic.",
         "reassurance": [("shield", "Discrétion, sans jugement"), ("users", "Familles, bailleurs, syndics")],
         "pro": False, "ai": False,
+        "rappel": True,
+        "bloc": """  <section class="diog-band">
+    <div class="container diog-grid">
+      <div><strong>Sans jugement</strong><span>Ce n'est jamais une question de propreté personnelle. Nous sommes là pour aider.</span></div>
+      <div><strong>Discrétion</strong><span>Nous restons discrets vis-à-vis du voisinage, du premier appel à la fin de l'intervention.</span></div>
+      <div><strong>Rien n'est jeté sans accord</strong><span>Le tri se fait avec la personne ou ses proches avant toute évacuation.</span></div>
+      <div><strong>Devis gratuit</strong><span>Un simple appel pour faire le point, sans engagement.</span></div>
+    </div>
+  </section>""",
         "intro_titre": "Bien plus qu'un grand ménage",
         "intro": [
             "Le syndrome de Diogène se traduit par une accumulation importante d'objets, de déchets ou de saletés dans un logement, souvent liée à l'isolement. Ce n'est jamais une question de propreté personnelle, et la situation devient vite impossible à gérer seul.",
@@ -177,9 +186,13 @@ SITUATIONS = [
              "Cela dépend du volume et de l'état du logement : de une journée à plusieurs interventions. La durée est estimée lors du devis."),
             ("Les objets sont-ils tous jetés ?",
              "Non. Les objets à conserver sont triés avec la personne ou ses proches avant toute évacuation."),
+            ("Je suis un proche : puis-je faire la demande à la place de la personne ?",
+             "Oui. Beaucoup de demandes viennent d'un enfant, d'un frère ou d'une sœur, d'un tuteur. Nous en parlons d'abord avec vous, puis nous organisons l'intervention dans le respect de la personne."),
+            ("Faut-il avoir honte d'appeler ?",
+             "Non. Ces situations sont plus fréquentes qu'on ne le pense et ne sont jamais une question de propreté personnelle. Notre rôle est d'aider, sans jugement."),
         ],
         "cta_titre": "Une situation difficile à gérer ?",
-        "cta_texte": "Appelez-nous ou décrivez la situation en quelques mots : nous vous répondons avec discrétion et un devis gratuit.",
+        "cta_texte": "Laissez simplement votre nom et votre numéro : nous vous rappelons avec discrétion, sans jugement.",
     },
     {
         "path": "/nettoyage-terrasse",
@@ -307,7 +320,8 @@ def situation_page(s):
         reassurance = s["reassurance"] + [OFFRE[0]]
     autres = _liens(s["pro"], path)
     body = f"""{breadcrumb_html(crumbs)}
-{hero(s['eyebrow'], s['h1'], s['lead'], reassurance[:3], path=path, **glass)}
+{hero(s['eyebrow'], s['h1'], s['lead'], reassurance[:3], path=path, rappel=s.get('rappel', False), **glass)}
+{s.get('bloc', '')}
 
   <section class="section-tint">
     <div class="container split">

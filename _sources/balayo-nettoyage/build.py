@@ -10,6 +10,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from layout import (  # noqa: E402
+    rappel_form,
     PHONE, PHONE_TEL, P_AI, P_ZONES, icon, check_list, section_head, faq_block, faq_schema,
     cta_final, breadcrumb_html, breadcrumb_schema, business_schema, service_schema, page,
 )
@@ -94,7 +95,7 @@ def ai_box(titre="Vous ne payez que la moitié", texte=None, etapes=True, alt=Tr
   </section>"""
 
 
-def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=None):
+def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=None, rappel=False):
     v = visuel(path, alt)
     if v is None:
         image = False
@@ -113,10 +114,10 @@ def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=N
         <span class="eyebrow">{eyebrow}</span>
         <h1>{h1_html(h1)}</h1>
         <p class="lead">{lead}</p>
-        <div class="cta-row">
+        {rappel_form(clair=True) if rappel else f'''<div class="cta-row">
           <a href="/contact" class="btn btn-primary">Demander un devis gratuit</a>
           <a href="tel:{PHONE_TEL}" class="btn btn-outline">Appeler le {PHONE}</a>
-        </div>
+        </div>'''}
         <ul class="hero-reassurance">
 {items}
         </ul>

@@ -2012,3 +2012,40 @@ h3 { font-weight: 700; }
 
 /* Mobile : les boutons flottants (appel, WhatsApp) ne cachent plus le bas du pied de page */
 @media (max-width: 900px) { .site-footer { padding-bottom: 120px; } }
+
+/* ===================== FORMULAIRE DE RAPPEL ===================== */
+.rappel { max-width: 760px; margin: 0 auto; }
+.rappel-form { display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 10px; align-items: end; text-align: left; }
+.rappel-form label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; font-weight: 600; color: rgba(255,255,255,.9); }
+.rappel-form input { width: 100%; min-height: 48px; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.35); background: #fff; color: var(--title); font: inherit; font-size: 1rem; }
+.rappel-form input:focus { outline: 3px solid rgba(108,201,245,.6); outline-offset: 1px; }
+.rappel-form .btn { min-height: 48px; white-space: nowrap; }
+.rappel-form [aria-invalid="true"] { border-color: #e04848; }
+.rappel-form .form-hint { grid-column: 1 / -1; color: #ffd0d0; }
+.rappel-ok, .rappel-ko { font-weight: 700; padding: 14px 16px; border-radius: 10px; margin: 0 auto !important; }
+.rappel-ok { background: rgba(111,174,47,.22); color: #fff !important; }
+.rappel-ko { background: rgba(224,72,72,.25); color: #fff !important; }
+.rappel-note { font-size: .85rem; margin: 12px auto 0 !important; color: rgba(255,255,255,.8) !important; }
+.rappel-note a { color: #fff; text-decoration: underline; }
+/* Version claire (en haut de page) */
+.rappel-clair { margin: 8px 0 18px; max-width: none; background: #fff; border: 1px solid var(--line, #dfe7f0); border-radius: var(--radius-sm, 14px); padding: 16px; box-shadow: 0 10px 30px rgba(10,40,80,.08); }
+.rappel-clair .rappel-form { grid-template-columns: repeat(3, 1fr); }
+.rappel-clair .rappel-form label { color: var(--title); }
+.rappel-clair .rappel-form input { border-color: #cfd9e5; }
+.rappel-clair .rappel-form .btn { grid-column: 1 / -1; }
+.rappel-clair .rappel-form .form-hint { color: #c62828; }
+.rappel-clair .rappel-ok { background: #eaf6e0; color: #2f5d0e !important; }
+.rappel-clair .rappel-ko { background: #fdecec; color: #a12727 !important; }
+.rappel-clair .rappel-note { color: var(--muted) !important; text-align: left; }
+.rappel-clair .rappel-note a { color: var(--sky-dark); }
+@media (max-width: 760px) {
+  .rappel-form, .rappel-clair .rappel-form { grid-template-columns: 1fr; }
+}
+/* Bandeau rassurant Diogène */
+.diog-band { padding: 8px 0 48px; }
+.diog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.diog-grid > div { background: #fff; border: 1px solid #dfe7f0; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 6px; }
+.diog-grid strong { color: var(--title); }
+.diog-grid span { color: var(--muted); font-size: .95rem; }
+@media (max-width: 900px) { .diog-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .diog-grid { grid-template-columns: 1fr; } }

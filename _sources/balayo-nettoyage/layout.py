@@ -105,19 +105,63 @@ def faq_schema(items):
     }
 
 
-def cta_final(title, text="Dites-nous le type de lieu, la surface et la commune : nous revenons vers vous avec un devis gratuit, sans obligation."):
+RAPPEL_JS = """<script>
+document.addEventListener('DOMContentLoaded', function () {
+  if (window.__rappel || !window.fetch) return; window.__rappel = true;
+  document.querySelectorAll('.rappel-form').forEach(function (form) {
+    var tel = form.querySelector('input[name=telephone]'), err = form.querySelector('.form-hint');
+    var ok = form.parentNode.querySelector('.rappel-ok'), ko = form.parentNode.querySelector('.rappel-ko');
+    function telOk() { return tel.value.replace(/[^0-9]/g, '').length >= 9; }
+    tel.addEventListener('input', function () { if (telOk()) { err.hidden = true; tel.removeAttribute('aria-invalid'); } });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!telOk()) { err.hidden = false; tel.setAttribute('aria-invalid', 'true'); tel.focus(); return; }
+      form.querySelector('input[name=page]').value = location.pathname;
+      var data = new FormData(form), btn = form.querySelector('button');
+      btn.disabled = true; form.hidden = true; ok.hidden = false;
+      fetch(form.action, { method: 'POST', headers: {'Accept': 'application/json'}, body: data, keepalive: true })
+        .then(function (r) { return r.json(); }).then(function (d) {
+          if (d.success !== true) throw new Error('envoi');
+          if (window.balayoConv) window.balayoConv('form');
+        }).catch(function () { ok.hidden = true; ko.hidden = false; form.hidden = false; btn.disabled = false; });
+    });
+  });
+});
+</script>"""
+
+
+def rappel_form(clair=False):
+    """Formulaire court « On vous rappelle » : nom, téléphone, commune."""
+    return f"""<div class="rappel{' rappel-clair' if clair else ''}">
+          <form class="rappel-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="077a16c6-12c8-4e26-9a6e-1c032449a65b">
+            <input type="hidden" name="subject" value="Demande de rappel - Balayo Nettoyage">
+            <input type="hidden" name="from_name" value="Site Balayo Nettoyage">
+            <input type="hidden" name="page" value="">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <label><span>Votre nom</span><input type="text" name="nom" autocomplete="name" required></label>
+            <label><span>Votre téléphone</span><input type="tel" name="telephone" autocomplete="tel" inputmode="tel" required></label>
+            <label><span>Votre commune</span><input type="text" name="commune" autocomplete="address-level2" required></label>
+            <button type="submit" class="btn {'btn-primary' if clair else 'btn-light'}">Être rappelé gratuitement</button>
+            <small class="form-hint" hidden>Indiquez un numéro de téléphone valide.</small>
+          </form>
+          <p class="rappel-ok" hidden>Merci ! Nous vous rappelons très rapidement.</p>
+          <p class="rappel-ko" hidden>L'envoi n'a pas abouti. Réessayez ou appelez le <a href="tel:{PHONE_TEL}">{PHONE}</a>.</p>
+          <p class="rappel-note">Gratuit et sans engagement. Ou appelez le <a href="tel:{PHONE_TEL}">{PHONE}</a> · <a href="/contact">devis détaillé</a></p>
+        </div>
+{RAPPEL_JS}"""
+
+
+def cta_final(title, text="Laissez votre nom et votre numéro : nous vous rappelons pour un devis gratuit, sans obligation."):
+    # Les anciens textes « Indiquez la surface… » ne collent plus à un formulaire en 3 cases.
+    if text.startswith(("Indiquez", "Décrivez")):
+        text = "Laissez votre nom et votre numéro : nous vous rappelons pour un devis gratuit, sans obligation."
     return f"""  <section>
     <div class="container">
       <div class="cta-final">
         <h2>{title}</h2>
         <p>{text}</p>
-        <div class="cta-row">
-          <a href="/contact" class="btn btn-light">Recevoir mon devis gratuit</a>
-          <a href="tel:{PHONE_TEL}" class="phone-link">
-            {icon("phone")}
-            Ou téléphonez au {PHONE}
-          </a>
-        </div>
+        {rappel_form()}
       </div>
     </div>
   </section>"""
