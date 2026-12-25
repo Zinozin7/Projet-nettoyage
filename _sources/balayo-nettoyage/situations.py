@@ -14,7 +14,7 @@ SITUATIONS = [
     {
         "path": "/nettoyage-appartement",
         "nav": "Nettoyage d'appartement",
-        "title": "Nettoyage d'appartement : −50 % avec l'avance immédiate | Balayo",
+        "title": "Nettoyage d'appartement en Île-de-France : −50 % | Balayo",
         "description": f"Nettoyage complet d'appartement en Île-de-France : cuisine, salle de bains, sols. Studio de 20 m² : {PRIX_PLEIN}, vous payez {PRIX_AI} avec l'avance immédiate.",
         "eyebrow": "Particuliers · appartements",
         "h1": "Nettoyage d'appartement",
@@ -184,7 +184,7 @@ SITUATIONS = [
     {
         "path": "/nettoyage-terrasse",
         "nav": "Nettoyage de terrasse",
-        "title": "Nettoyage de terrasse : −50 % avec l'avance immédiate | Balayo",
+        "title": "Nettoyage de terrasse en Île-de-France : −50 % | Balayo",
         "description": "Nettoyage de terrasse en Île-de-France : haute pression adaptée au support, démoussage, joints, traitement anti-mousse. Particuliers : moitié prix avec l'avance immédiate. Devis gratuit.",
         "eyebrow": "Extérieurs · particuliers et professionnels",
         "h1": "Nettoyage de terrasse",

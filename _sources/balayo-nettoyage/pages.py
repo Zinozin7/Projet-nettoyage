@@ -199,7 +199,7 @@ def particuliers():
 {cta_final("Un devis pour le ménage de votre logement ?", "Indiquez votre commune, la surface et le type de ménage souhaité : nous vous répondons avec un devis gratuit et sans engagement.")}
 """
     schemas = [business_schema(), service_schema("Ménage à domicile pour particuliers", "Île-de-France"), breadcrumb_schema(crumbs), faq_schema(faq)]
-    write(path, page(path, "Ménage à domicile : −50 % avec l'avance immédiate | Balayo",
+    write(path, page(path, "Ménage à domicile en Île-de-France : −50 % | Balayo",
                      f"Ménage à domicile et remise en état en Île-de-France. Studio de 20 m² : {PRIX_PLEIN}, vous ne payez que {PRIX_AI} avec l'avance immédiate. Devis gratuit.",
                      body, schemas))
 
