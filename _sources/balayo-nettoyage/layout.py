@@ -196,8 +196,8 @@ def service_schema(name, area):
         "name": name,
         "serviceType": "Nettoyage et ménage",
         "areaServed": area,
-        "provider": {"@id": SITE + "/#entreprise", "@type": "LocalBusiness", "name": BRAND,
-                     "telephone": PHONE_INTL, "url": SITE},
+        # Fournisseur complet (adresse comprise) : un LocalBusiness sans adresse est une erreur pour Google.
+        "provider": {k: v for k, v in business_schema().items() if k not in ("@context", "areaServed", "description")},
     }
 
 
