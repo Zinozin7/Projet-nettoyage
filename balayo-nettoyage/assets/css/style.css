@@ -1924,6 +1924,12 @@ h3 { font-weight: 700; }
 .cookie-banner a { color: var(--primary); text-decoration: underline; }
 .cookie-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
 .cookie-actions .btn { padding: 10px 18px; }
+@media (max-width: 640px) {
+  .cookie-banner { left: 8px; right: 8px; bottom: 8px; padding: 10px 12px; font-size: .8rem; line-height: 1.35; border-radius: 12px; }
+  .cookie-banner p { margin: 0 0 8px; }
+  .cookie-actions { flex-wrap: nowrap; gap: 8px; }
+  .cookie-actions .btn { flex: 1 1 0; width: auto; min-width: 0; padding: 8px 10px; font-size: .9rem; min-height: 40px; }
+}
 
 /* Téléphone : le texte, le prix et les boutons d'abord, la photo ensuite (16 déc. 2026) */
 @media (max-width: 900px) {
