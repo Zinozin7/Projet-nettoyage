@@ -84,6 +84,10 @@
   window.balayoActiverSuivi = function () {
     if (charge || !accord()) return;
     charge = true;
+    // Mode consentement de Google (signaux exigés pour les visiteurs européens) :
+    // la balise n'est chargée qu'après « Accepter », on transmet donc l'accord donné.
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     gtag('js', new Date());
     gtag('config', C.id);
     var s = document.createElement('script');
