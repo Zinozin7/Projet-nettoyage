@@ -165,7 +165,6 @@ def particuliers():
         ("drop", "Après un dégât des eaux", "Nettoyage et assainissement des pièces touchées, une fois la fuite réparée.", "/nettoyage-apres-degat-des-eaux"),
         ("flame", "Après un incendie", "Suie, fumée et odeurs : nettoyage des surfaces après un départ de feu.", "/nettoyage-apres-incendie"),
         ("box", "Logement Diogène", "Débarras et nettoyage d'un logement très encombré, avec discrétion.", "/nettoyage-diogene"),
-        ("box", "Débarras", "Maison, appartement, cave, grenier, succession : tri, évacuation et nettoyage des lieux vidés.", "/debarras"),
         ("leaf", "Terrasse et extérieurs", "Dalles, carrelage, pierre, béton ou bois : mousse et salissures retirées, joints compris.", "/nettoyage-terrasse"),
     ]
     body = f"""{breadcrumb_html(crumbs)}
@@ -222,7 +221,6 @@ def professionnels():
         ("shop", "Commerces et cabinets", "Boutiques, agences, cabinets médicaux : des locaux propres avant l'arrivée des clients.", "/entretien-de-locaux-professionnels"),
         ("building", "Copropriétés", "Halls, escaliers, paliers et parties communes, à la demande du syndic.", None),
         ("sparkle", "Fin de chantier", "Poussière de travaux, traces de peinture et de plâtre retirées avant la livraison.", "/nettoyage-de-fin-de-chantier"),
-        ("box", "Débarras de locaux", "Bureaux, commerces, archives : locaux vidés, encombrants évacués et lieux nettoyés.", "/debarras"),
         ("leaf", "Terrasses et cours", "Terrasses de restaurant, cours d'immeuble, abords de commerce : sols extérieurs remis au propre.", "/nettoyage-terrasse"),
     ]
     formules = [
@@ -437,7 +435,6 @@ def contact():
               <option data-for="Particulier">Après dégât des eaux</option>
               <option data-for="Particulier">Après incendie</option>
               <option data-for="Particulier">Logement Diogène</option>
-              <option>Débarras</option>
               <option data-for="Professionnel">Bureaux ou locaux</option>
               <option data-for="Professionnel">Commerce ou cabinet</option>
               <option data-for="Professionnel">Parties communes</option>
