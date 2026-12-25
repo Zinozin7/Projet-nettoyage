@@ -14,7 +14,7 @@ SITUATIONS = [
     {
         "path": "/nettoyage-appartement",
         "nav": "Nettoyage d'appartement",
-        "title": "Nettoyage d'appartement en Île-de-France : −50 % avec l'avance immédiate | Balayo",
+        "title": "Nettoyage d'appartement : −50 % avec l'avance immédiate | Balayo",
         "description": f"Nettoyage complet d'appartement en Île-de-France : cuisine, salle de bains, sols. Studio de 20 m² : {PRIX_PLEIN}, vous payez {PRIX_AI} avec l'avance immédiate.",
         "eyebrow": "Particuliers · appartements",
         "h1": "Nettoyage d'appartement",
@@ -48,7 +48,7 @@ SITUATIONS = [
     {
         "path": "/remise-en-etat-logement",
         "nav": "Remise en état avant état des lieux",
-        "title": "Remise en état de logement avant état des lieux ou déménagement | Balayo",
+        "title": "Remise en état de logement avant état des lieux | Balayo",
         "description": f"Remise en état de logement avant un état des lieux, un déménagement ou une vente en Île-de-France. Particuliers : vous ne payez que la moitié avec l'avance immédiate.",
         "eyebrow": "Déménagement · état des lieux · vente",
         "h1": "Remise en état de logement avant état des lieux",
@@ -116,7 +116,7 @@ SITUATIONS = [
     {
         "path": "/nettoyage-apres-incendie",
         "nav": "Nettoyage après incendie",
-        "title": "Nettoyage après incendie : suie et odeurs de fumée en Île-de-France | Balayo",
+        "title": "Nettoyage après incendie : suie et odeurs de fumée | Balayo",
         "description": "Nettoyage après incendie en Île-de-France : suie, odeur de fumée, eau d'extinction. Logements, copropriétés et locaux professionnels. Devis gratuit.",
         "eyebrow": "Sinistre · suie · fumée",
         "h1": "Nettoyage après incendie",
@@ -150,7 +150,7 @@ SITUATIONS = [
     {
         "path": "/nettoyage-diogene",
         "nav": "Nettoyage Diogène",
-        "title": "Nettoyage de logement Diogène en Île-de-France, en toute discrétion | Balayo",
+        "title": "Nettoyage de logement Diogène, en toute discrétion | Balayo",
         "description": "Nettoyage Diogène en Île-de-France : tri, débarras, nettoyage et désinfection d'un logement très encombré, en toute discrétion et sans jugement. Devis gratuit.",
         "eyebrow": "Logement encombré · discrétion",
         "h1": "Nettoyage Diogène",
@@ -184,7 +184,7 @@ SITUATIONS = [
     {
         "path": "/nettoyage-terrasse",
         "nav": "Nettoyage de terrasse",
-        "title": "Nettoyage de terrasse en Île-de-France : dalles, bois, pierre | Balayo",
+        "title": "Nettoyage de terrasse : −50 % avec l'avance immédiate | Balayo",
         "description": "Nettoyage de terrasse en Île-de-France : haute pression adaptée au support, démoussage, joints, traitement anti-mousse. Particuliers : moitié prix avec l'avance immédiate. Devis gratuit.",
         "eyebrow": "Extérieurs · particuliers et professionnels",
         "h1": "Nettoyage de terrasse",
@@ -221,7 +221,7 @@ SITUATIONS = [
     {
         "path": "/entretien-de-locaux-professionnels",
         "nav": "Entretien de locaux professionnels",
-        "title": "Entretien de locaux professionnels et de bureaux en Île-de-France | Balayo",
+        "title": "Entretien de locaux professionnels et de bureaux | Balayo",
         "description": "Entretien de bureaux, commerces et cabinets en Île-de-France : passage ponctuel ou régulier, au moment qui vous arrange. Facture à chaque passage. Devis gratuit.",
         "eyebrow": "Professionnels · bureaux, commerces, cabinets",
         "h1": "Entretien de locaux professionnels",

@@ -7,7 +7,7 @@ def _ville(slug, nom, cp, dept_slug, dept_nom, dept_dans, **k):
     d = {
         "slug": slug, "nom": nom, "cp": cp,
         "dept_slug": dept_slug, "dept_nom": dept_nom, "dept_dans": dept_dans,
-        "title": f"Ménage et nettoyage à {nom} ({cp}) : −50 % avec l'avance immédiate | Balayo",
+        "title": f"Ménage et nettoyage à {nom} ({cp}) : −50 % | Balayo",
         "h1": f"Entreprise de nettoyage à {nom}",
         "alt": "",
         "exemples_titre": f"Trois interventions types à {nom}",

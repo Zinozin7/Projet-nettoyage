@@ -16,7 +16,7 @@ def _faq_ai(dans):
 
 SEINE_ET_MARNE = {
     "slug": "seine-et-marne", "nom": "Seine-et-Marne", "dans": "en Seine-et-Marne", "numero": "77",
-    "title": "Entreprise de nettoyage en Seine-et-Marne (77) : ménage et bureaux | Balayo",
+    "title": "Entreprise de nettoyage en Seine-et-Marne (77) | Balayo",
     "description": "Entreprise de nettoyage basée à Lagny-sur-Marne : ménage à domicile, remise en état et entretien de bureaux en Seine-et-Marne. Particuliers : −50 % avec l'avance immédiate.",
     "eyebrow": "Seine-et-Marne · notre département d'origine",
     "h1": "Entreprise de nettoyage en Seine-et-Marne (77)",
@@ -56,7 +56,7 @@ SEINE_ET_MARNE = {
 
 PARIS = {
     "slug": "paris", "nom": "Paris", "dans": "à Paris", "numero": "75",
-    "title": "Entreprise de nettoyage à Paris (75) : ménage et bureaux | Balayo",
+    "title": "Entreprise de nettoyage à Paris (75) | Balayo",
     "description": "Ménage à domicile, remise en état d'appartement et entretien de bureaux à Paris. Particuliers : vous ne payez que la moitié avec l'avance immédiate. Devis gratuit.",
     "eyebrow": "Paris · appartements et bureaux",
     "h1": "Entreprise de nettoyage à Paris (75)",
@@ -91,7 +91,7 @@ PARIS = {
 
 YVELINES = {
     "slug": "yvelines", "nom": "Yvelines", "dans": "dans les Yvelines", "numero": "78",
-    "title": "Entreprise de nettoyage dans les Yvelines (78) : ménage et bureaux | Balayo",
+    "title": "Entreprise de nettoyage dans les Yvelines (78) | Balayo",
     "description": "Ménage à domicile, remise en état et entretien de bureaux dans les Yvelines. Particuliers : −50 % avec l'avance immédiate. Devis gratuit.",
     "eyebrow": "Yvelines · maisons et bureaux",
     "h1": "Entreprise de nettoyage dans les Yvelines (78)",
@@ -126,7 +126,7 @@ YVELINES = {
 
 ESSONNE = {
     "slug": "essonne", "nom": "Essonne", "dans": "en Essonne", "numero": "91",
-    "title": "Entreprise de nettoyage en Essonne (91) : ménage et bureaux | Balayo",
+    "title": "Entreprise de nettoyage en Essonne (91) | Balayo",
     "description": "Ménage à domicile, remise en état de logement et entretien de bureaux en Essonne. Particuliers : vous ne payez que la moitié avec l'avance immédiate. Devis gratuit.",
     "eyebrow": "Essonne · pavillons et bureaux",
     "h1": "Entreprise de nettoyage en Essonne (91)",
@@ -161,7 +161,7 @@ ESSONNE = {
 
 HAUTS_DE_SEINE = {
     "slug": "hauts-de-seine", "nom": "Hauts-de-Seine", "dans": "dans les Hauts-de-Seine", "numero": "92",
-    "title": "Entreprise de nettoyage dans les Hauts-de-Seine (92) : bureaux et ménage | Balayo",
+    "title": "Entreprise de nettoyage dans les Hauts-de-Seine (92) | Balayo",
     "description": "Entretien de bureaux, ménage à domicile et remise en état dans les Hauts-de-Seine. Particuliers : −50 % avec l'avance immédiate. Devis gratuit.",
     "eyebrow": "Hauts-de-Seine · bureaux et appartements",
     "h1": "Entreprise de nettoyage dans les Hauts-de-Seine (92)",
@@ -196,7 +196,7 @@ HAUTS_DE_SEINE = {
 
 SEINE_SAINT_DENIS = {
     "slug": "seine-saint-denis", "nom": "Seine-Saint-Denis", "dans": "en Seine-Saint-Denis", "numero": "93",
-    "title": "Entreprise de nettoyage en Seine-Saint-Denis (93) : ménage et bureaux | Balayo",
+    "title": "Entreprise de nettoyage en Seine-Saint-Denis (93) | Balayo",
     "description": "Ménage à domicile, remise en état et entretien de bureaux en Seine-Saint-Denis, de Noisy-le-Grand à Montreuil. Particuliers : −50 % avec l'avance immédiate.",
     "eyebrow": "Seine-Saint-Denis · secteur prioritaire",
     "h1": "Entreprise de nettoyage en Seine-Saint-Denis (93)",
@@ -234,7 +234,7 @@ SEINE_SAINT_DENIS = {
 
 VAL_DE_MARNE = {
     "slug": "val-de-marne", "nom": "Val-de-Marne", "dans": "dans le Val-de-Marne", "numero": "94",
-    "title": "Entreprise de nettoyage dans le Val-de-Marne (94) : ménage et bureaux | Balayo",
+    "title": "Entreprise de nettoyage dans le Val-de-Marne (94) | Balayo",
     "description": "Ménage à domicile, remise en état et entretien de bureaux dans le Val-de-Marne : Créteil, Vincennes, Saint-Maur-des-Fossés. Particuliers : −50 % avec l'avance immédiate.",
     "eyebrow": "Val-de-Marne · secteur prioritaire",
     "h1": "Entreprise de nettoyage dans le Val-de-Marne (94)",
@@ -273,7 +273,7 @@ VAL_DE_MARNE = {
 
 VAL_D_OISE = {
     "slug": "val-d-oise", "nom": "Val-d'Oise", "dans": "dans le Val-d'Oise", "numero": "95",
-    "title": "Entreprise de nettoyage dans le Val-d'Oise (95) : ménage et bureaux | Balayo",
+    "title": "Entreprise de nettoyage dans le Val-d'Oise (95) | Balayo",
     "description": "Ménage à domicile, remise en état et entretien de bureaux dans le Val-d'Oise. Particuliers : vous ne payez que la moitié avec l'avance immédiate. Devis gratuit.",
     "eyebrow": "Val-d'Oise · sur rendez-vous",
     "h1": "Entreprise de nettoyage dans le Val-d'Oise (95)",

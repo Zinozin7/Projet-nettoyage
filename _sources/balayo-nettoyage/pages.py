@@ -199,7 +199,7 @@ def particuliers():
 {cta_final("Un devis pour le ménage de votre logement ?", "Indiquez votre commune, la surface et le type de ménage souhaité : nous vous répondons avec un devis gratuit et sans engagement.")}
 """
     schemas = [business_schema(), service_schema("Ménage à domicile pour particuliers", "Île-de-France"), breadcrumb_schema(crumbs), faq_schema(faq)]
-    write(path, page(path, "Ménage à domicile en Île-de-France : −50 % avec l'avance immédiate | Balayo",
+    write(path, page(path, "Ménage à domicile : −50 % avec l'avance immédiate | Balayo",
                      f"Ménage à domicile et remise en état en Île-de-France. Studio de 20 m² : {PRIX_PLEIN}, vous ne payez que {PRIX_AI} avec l'avance immédiate. Devis gratuit.",
                      body, schemas))
 
@@ -257,7 +257,7 @@ def professionnels():
 {cta_final("Un devis pour l'entretien de vos locaux ?", "Décrivez vos locaux, la surface et la fréquence souhaitée : nous vous répondons avec un devis gratuit et sans engagement.")}
 """
     schemas = [business_schema(), service_schema("Nettoyage de bureaux et de locaux professionnels", "Île-de-France"), breadcrumb_schema(crumbs), faq_schema(faq)]
-    write(path, page(path, "Nettoyage de bureaux et locaux professionnels en Île-de-France | Balayo",
+    write(path, page(path, "Nettoyage de bureaux et locaux professionnels | Balayo",
                      "Nettoyage de bureaux, commerces, cabinets et parties communes en Île-de-France. Passage ponctuel ou régulier, au moment qui vous arrange. Devis gratuit.",
                      body, schemas))
 
@@ -333,7 +333,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>"""
     schemas = [business_schema(), breadcrumb_schema(crumbs), faq_schema(faq)]
-    write(path, page(path, "Avance immédiate du crédit d'impôt : −50 % sur votre ménage | Balayo",
+    write(path, page(path, "Avance immédiate : −50 % sur votre ménage | Balayo",
                      "Avance immédiate du crédit d'impôt : vous ne payez que 50 % de votre ménage à domicile, sans avance de frais. Calculez ce qui reste à votre charge.",
                      body, schemas, extra_head=extra))
 
