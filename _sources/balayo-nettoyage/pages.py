@@ -470,6 +470,7 @@ def contact():
           <li>{icon("phone")}<a href="tel:{PHONE_TEL}" class="text-link">{PHONE}</a></li>
           <li>{icon("pin")}<span>Siège : 28 avenue de la Victoire, 77400 Lagny-sur-Marne</span></li>
           <li>{icon("home")}<span>Intervention dans toute l'Île-de-France</span></li>
+          <li>{icon("clock")}<span>Tous les jours, de 8h à 20h</span></li>
         </ul>
         <div style="margin-top:36px;">
           <h3>Pour un devis précis, indiquez-nous</h3>

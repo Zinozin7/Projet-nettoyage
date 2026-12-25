@@ -147,7 +147,8 @@ def rappel_form(clair=False):
           </form>
           <p class="rappel-ok" hidden>Merci ! Nous vous rappelons très rapidement.</p>
           <p class="rappel-ko" hidden>L'envoi n'a pas abouti. Réessayez ou appelez le <a href="tel:{PHONE_TEL}">{PHONE}</a>.</p>
-          <p class="rappel-note">Gratuit et sans engagement. Ou appelez le <a href="tel:{PHONE_TEL}">{PHONE}</a> · <a href="/contact">devis détaillé</a></p>
+          <p class="rappel-note">Vos coordonnées restent confidentielles · Sans engagement · Appel non surtaxé</p>
+          <p class="rappel-note">Tous les jours, 8h–20h : <a href="tel:{PHONE_TEL}">{PHONE}</a> · <a href="/contact">devis détaillé</a></p>
         </div>
 {RAPPEL_JS}"""
 
@@ -230,6 +231,11 @@ def business_schema(area=None):
             "addressCountry": "FR",
         },
         "areaServed": area or ["Île-de-France"],
+        "openingHoursSpecification": [{
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "08:00", "closes": "20:00",
+        }],
     }
 
 
@@ -241,7 +247,7 @@ def service_schema(name, area):
         "serviceType": "Nettoyage et ménage",
         "areaServed": area,
         # Fournisseur complet (adresse comprise) : un LocalBusiness sans adresse est une erreur pour Google.
-        "provider": {k: v for k, v in business_schema().items() if k not in ("@context", "areaServed", "description")},
+        "provider": {k: v for k, v in business_schema().items() if k not in ("@context", "areaServed", "description", "openingHoursSpecification")},
     }
 
 
@@ -366,6 +372,7 @@ def footer():
         <ul class="footer-contact">
           <li>{icon("phone")}<a href="tel:{PHONE_TEL}">{PHONE}</a></li>
           <li>{icon("pin")}<span>Île-de-France</span></li>
+          <li>{icon("clock")}<span>Tous les jours, 8h–20h</span></li>
         </ul>
         <a href="/contact" class="btn btn-outline" style="margin-top:16px;">Demander un devis</a>
       </div>

@@ -174,7 +174,7 @@ SITUATIONS = [
         "liste_titre": "Ce que comprend l'intervention",
         "liste": ["Tri des objets avec la personne ou ses proches", "Débarras et évacuation des déchets", "Nettoyage complet des pièces", "Cuisine et sanitaires désinfectés", "Traitement des odeurs", "Remise en état avant relogement, vente ou location"],
         "etapes": [
-            ("Échange discret", "Nous échangeons sur la situation et les urgences, puis établissons un devis gratuit."),
+            ("Échange et visite technique", "Nous échangeons sur la situation, puis venons voir le logement lors d'une visite technique, avec discrétion. Le devis gratuit est établi sur place ou juste après."),
             ("Tri et débarras", "Tri des objets à garder, évacuation des déchets en filière adaptée."),
             ("Nettoyage", "Sols, surfaces, cuisine et sanitaires nettoyés et désinfectés."),
             ("Suivi", "Une ou plusieurs interventions selon l'ampleur, jusqu'à un logement sain."),
@@ -182,8 +182,10 @@ SITUATIONS = [
         "faq": [
             ("Qui peut demander l'intervention ?",
              "La personne concernée, un proche, un tuteur, un bailleur ou un syndic. Nous restons discrets vis-à-vis du voisinage."),
+            ("Faut-il une visite avant le devis ?",
+             "Oui. Pour ce type d'intervention, nous faisons toujours une visite technique du logement : c'est ce qui permet un devis juste et une intervention bien préparée."),
             ("Combien de temps dure l'intervention ?",
-             "Cela dépend du volume et de l'état du logement : de une journée à plusieurs interventions. La durée est estimée lors du devis."),
+             "Cela dépend du volume et de l'état du logement : de une journée à plusieurs interventions. La durée est estimée lors de la visite technique."),
             ("Les objets sont-ils tous jetés ?",
              "Non. Les objets à conserver sont triés avec la personne ou ses proches avant toute évacuation."),
             ("Je suis un proche : puis-je faire la demande à la place de la personne ?",
