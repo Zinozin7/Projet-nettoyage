@@ -13,14 +13,13 @@ GENERIQUE = ("/assets/img/photos/hero-accueil.jpg", 1600, 1200,
 PAGES = {
     "/nettoyage-diogene": ("/assets/img/photos/nettoyage-diogene-avant.jpg", 1408, 768,
                            "Pièce encombrée de vêtements, de sacs et de bouteilles avant un nettoyage Diogène"),
-    "/debarras": ("/assets/img/photos/nettoyage-diogene-avant.jpg", 1408, 768,
-                  "Pièce encombrée de vêtements, de sacs et de bouteilles avant un débarras par Balayo"),
 }
 
 
 # Pages professionnelles : pas de photo tant qu'il n'y a pas de vraie photo de locaux pro
 # (la photo four/chauffe-eau est une intervention chez un particulier).
-SANS_PHOTO = {"/nettoyage-terrasse", "/nettoyage-professionnels", "/entretien-de-locaux-professionnels", "/nettoyage-de-fin-de-chantier"}
+# Débarras : pas de photo tant qu'il n'y a pas de vraie photo de débarras.
+SANS_PHOTO = {"/debarras", "/nettoyage-terrasse", "/nettoyage-professionnels", "/entretien-de-locaux-professionnels", "/nettoyage-de-fin-de-chantier"}
 
 
 def visuel(path, alt_defaut):
