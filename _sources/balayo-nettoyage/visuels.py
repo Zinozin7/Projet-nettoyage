@@ -13,6 +13,8 @@ GENERIQUE = ("/assets/img/photos/hero-accueil.jpg", 1600, 1200,
 PAGES = {
     "/nettoyage-diogene": ("/assets/img/photos/nettoyage-diogene-avant.jpg", 1408, 768,
                            "Pièce encombrée de vêtements, de sacs et de bouteilles avant un nettoyage Diogène"),
+    "/debarras": ("/assets/img/photos/nettoyage-diogene-avant.jpg", 1408, 768,
+                  "Pièce encombrée de vêtements, de sacs et de bouteilles avant un débarras par Balayo"),
 }
 
 
