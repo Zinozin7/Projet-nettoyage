@@ -54,7 +54,10 @@ def head():
       window.clarity('consent');
     }}
   }};
+  // Comptage sans cookie (GoatCounter) de chaque contact, pour tous les visiteurs.
+  var NOMS = {{ tel: 'telephone', wa: 'whatsapp', form: 'formulaire' }};
   window.balayoConv = function (k) {{
+    try {{ if (window.goatcounter && window.goatcounter.count && NOMS[k]) window.goatcounter.count({{ path: 'contact-' + NOMS[k], title: 'Contact depuis ' + location.pathname, event: true }}); }} catch (e) {{}}
     if (!accord() || !C.l[k]) return;
     window.balayoActiverSuivi();
     gtag('event', 'conversion', {{ send_to: C.id + '/' + C.l[k] }});
@@ -113,7 +116,7 @@ def texte_confidentialite():
       <p>Avec votre accord uniquement, nous utilisons aussi Microsoft Clarity (Microsoft Ireland Operations Limited) pour comprendre comment le site est utilisé : pages consultées, défilement, clics, sous forme de statistiques et d'enregistrements anonymes de navigation. Les textes saisis dans les formulaires sont masqués et ne sont jamais enregistrés. Ces cookies sont conservés 13 mois au maximum.</p>""" if CLARITY_ID else "") + """
 """ + ("""
       <h3>Statistiques de visites sans cookie</h3>
-      <p>Nous comptons les visites avec GoatCounter, un outil de mesure d'audience anonyme qui ne dépose aucun cookie, sans suivi d'un site à l'autre ni croisement avec d'autres données, et sert seulement à nos statistiques. Ces données sont conservées 25 mois au maximum. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre consentement. Vous pouvez néanmoins vous y opposer : <button type="button" class="btn btn-outline" id="goat-optout">Ne pas être compté sur ce site</button> <span id="goat-etat"></span></p>
+      <p>Nous comptons les visites avec GoatCounter, un outil de mesure d'audience anonyme qui ne dépose aucun cookie, sans suivi d'un site à l'autre ni croisement avec d'autres données, et sert seulement à nos statistiques (pages vues et nombre de clics sur les boutons d'appel, de WhatsApp et d'envoi du formulaire). Ces données sont conservées 25 mois au maximum. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre consentement. Vous pouvez néanmoins vous y opposer : <button type="button" class="btn btn-outline" id="goat-optout">Ne pas être compté sur ce site</button> <span id="goat-etat"></span></p>
       <script>
       (function () {
         var b = document.getElementById('goat-optout'), e = document.getElementById('goat-etat');

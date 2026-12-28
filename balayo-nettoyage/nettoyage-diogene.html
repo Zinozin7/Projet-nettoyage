@@ -198,7 +198,10 @@
       window.clarity('consent');
     }
   };
+  // Comptage sans cookie (GoatCounter) de chaque contact, pour tous les visiteurs.
+  var NOMS = { tel: 'telephone', wa: 'whatsapp', form: 'formulaire' };
   window.balayoConv = function (k) {
+    try { if (window.goatcounter && window.goatcounter.count && NOMS[k]) window.goatcounter.count({ path: 'contact-' + NOMS[k], title: 'Contact depuis ' + location.pathname, event: true }); } catch (e) {}
     if (!accord() || !C.l[k]) return;
     window.balayoActiverSuivi();
     gtag('event', 'conversion', { send_to: C.id + '/' + C.l[k] });
