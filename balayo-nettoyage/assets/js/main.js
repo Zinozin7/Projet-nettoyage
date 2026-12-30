@@ -93,3 +93,22 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+
+/* Photo du haut : un clic l'ouvre en grand (sinon le lien ouvre l'image seule). */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest(".hero-zoom");
+  if (!a || typeof HTMLDialogElement !== "function") return;
+  e.preventDefault();
+  var d = document.querySelector(".zoom-dialog");
+  if (!d) {
+    d = document.createElement("dialog");
+    d.className = "zoom-dialog";
+    d.innerHTML = '<button type="button" class="zoom-close" aria-label="Fermer">×</button><img alt="">';
+    d.addEventListener("click", function () { d.close(); });
+    document.body.appendChild(d);
+  }
+  var img = d.querySelector("img");
+  img.src = a.getAttribute("href");
+  img.alt = (a.querySelector("img") || {}).alt || "";
+  d.showModal();
+});

@@ -2049,3 +2049,11 @@ h3 { font-weight: 700; }
 .diog-grid span { color: var(--muted); font-size: .95rem; }
 @media (max-width: 900px) { .diog-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .diog-grid { grid-template-columns: 1fr; } }
+
+/* Photo du haut cliquable : agrandissement */
+.hero-zoom { display: block; position: relative; cursor: zoom-in; }
+.zoom-hint { position: absolute; top: 12px; right: 12px; padding: 6px 12px; border-radius: 999px; background: rgba(11, 47, 82, 0.78); color: #fff; font-size: 0.82rem; font-weight: 600; pointer-events: none; }
+.zoom-dialog { padding: 0; border: 0; background: transparent; max-width: 96vw; max-height: 92vh; cursor: zoom-out; }
+.zoom-dialog::backdrop { background: rgba(5, 20, 38, 0.88); }
+.zoom-dialog img { display: block; max-width: 96vw; max-height: 92vh; width: auto; height: auto; border-radius: 12px; }
+.zoom-close { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; color: #0b2f52; font-size: 26px; line-height: 1; cursor: pointer; }

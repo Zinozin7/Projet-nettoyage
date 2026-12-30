@@ -105,7 +105,7 @@ def hero(eyebrow, h1, lead, reassurance, image=True, alt="", glass=GLASS, path=N
     items = "\n".join(f"          <li>{icon(i)}{t}</li>" for i, t in reassurance)
     media = f"""
       <div class="hero-media{' is-wide' if large else ''}">
-        <img src="{src}" alt="{alt}" width="{w}" height="{h}" fetchpriority="high">{carte}
+        <a href="{src}" class="hero-zoom" aria-label="Agrandir la photo : {alt}"><img src="{src}" srcset="{src[:-4]}-800.jpg 800w, {src[:-4]}-1200.jpg 1200w, {src} {w}w" sizes="(max-width: 900px) 92vw, 560px" alt="{alt}" width="{w}" height="{h}" fetchpriority="high"><span class="zoom-hint">Voir en grand</span></a>{carte}
       </div>""" if image else ""
     solo = "" if image else " hero-grid-solo"
     return f"""  <section class="hero">
